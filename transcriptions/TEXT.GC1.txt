@@ -62,7 +62,7 @@ xxiiij. {IN1.} Dela batalla q<ue> huuo erc<u>les co<n>los çe<n>tauros.
 xx.v<<o>>. {IN1.} Inçide<n>t como pirr<us> p<er>dio el seso.
 xxvij. {IN1.} Del linatge d<e>los çe<n>tauros. & por q<ue> huuiero<n> aq<ue>sti no<m>bre. & co-
 mo erc<u>les los mato.
-xxviij<<o>>. {IN1.} Dela batalla q<ue> erc<u>les huuo co<n>los d<e>laçedemonia.
+xxviij<<o>>. {IN1.} Dela batalla q<ue> erc<u>les huuo co<n>los d<e>[ ]laçedemonia.
 xx.ix. {IN1.} Inçide<n>t como teseo fue fijo de egeo rey de athenas.
 xxx<<a>>. {IN1.} Como erc<u>les <con>quirio & ui<n>çio las amazo<n>as.
 xxx<<a>>i. {IN1.} Del linatge q<ue> fue deanira muger de ercules.
@@ -306,7 +306,7 @@ cc.xx.v<<o>>. {IN1.} Como un solo cauall<er>o espanyol ui<n>cio .x. cauall<er>os
 cc.xx.vj. {IN1.} Como claudio apio se leuo e<n>los fechos q<ue> fizo e<n> Espanya.
 cc.xxvj. {IN1.} Dela fuerça & pod<er> q<ue> luçena auia e<n> aq<ue>l t<iem>po.
 cc.xx.vij. {IN1.} Como los de luçe<n>a ui<n>çiero<n> alos ro<m>anos e<n> batalla. & d<e>las uitup<er>o-
-sas paz(^e)[e]es q<ue>los ro<m>anos fiziero<n> co<n> ellos.
+sas pazes q<ue>los ro<m>anos fiziero<n> co<n> ellos.
 cc.xx.viij<<o>>. {IN1.} Como s<er>gio galba fue echado todo desnudo & ligado e<n>tre s<us> e-
 nemigos ala puerta d<e>la çiudat de luçe<n>a
 cc.xx.viij<<o>>. {IN1.} Como iunio bruto ui<n>çio los luçitanie<n>os & los gallegos e<n> batalla.
@@ -341,12 +341,12 @@ mas muyt gra<n>des d<e>l fuego.
 cc.xxx<<a>>vj. {IN1.} Como retorno sçipio<n> e<n> ro<m>a ap<re>s la desţrucţio<n> de luçena. {RUB. Sigue se
 el .viij<<o>>. lib<r><<o>> d<e>las gestas de gayo crispo salustio uaro<n> illustre de iug<ur>-
 ta rey d<e>los numidienos. en<e>l q<u><<a>>l se <con>tienen .xc.j. capitoles segunt +}
-cc.xxx<<a>>.viij<<o>>. {IN2.} Prim<er>am<en>t se sigue el p<ro>emio d<e>l p<re>se<n>t l ib<r><<o>>. {RUB. se siguen por orden.}
+cc.xxx<<a>>.viij<<o>>. {IN2.} Prim<er>am<en>t se sigue el p<ro>emio d<e>l p<re>se<n>t lib<r><<o>>. {RUB. se siguen por orden.}
 cc.xxx<<a>>.ix. {IN1.} Como feneçe el p<ro>emio & comie<n>ça el t<r><<a>>ctado.
 cc.xxx<<a>>.ix. {IN1.} Del nasçimie<n>to & d<e>la iuue<n>tut de iug<ur>ta. & d<e>los estudio<<s>> & costu<m>b<r><<e>>s de aq<ue>l.
 cc.xl<<a>>. {IN1.} Dela inuidia de massipissa rey de numidia <con><tr><<a>> iug<ur>ta. & d<e>los fra<us>
 manp<re>sos <con><tr><<a>> el.
-cc.xL<<a>>. {IN1.} Dela u<<i>><r>tut & d<e>los estudios de iug<ur>ta e<n>la batalla in huma<n>tina.
+cc.xL<<a>>. {IN1.} Dela u<<i>><r>tut & d<e>los estudios de iug<ur>ta e<n>la batalla inhuma<n>tina.
 cc.xL<<a>>.j<<o>>. {IN1.} Let<r><<a>>s de publio sçipio<n> e<n>uiadas a massipissa rey de numidia d<e>la
 loor & come<n>daçion de iug<ur>ta.}
 [fol. 6r]
@@ -436,7 +436,7 @@ cc[lxvi] {IN1.} Dela ymagi<n>açion de met<e>llo & de iug<ur>ta. & d<e>l segu<n>
 gurta fecho al <con>sul. & como se<n> penidio & torno e<n> rebellio<n>.
 cc.[lxvii] {IN1.} De gayo maurio & d<e>los estudios & u<<i>><r>tudes de aq<ue>l.
 cc.Lx.viij. {IN1.} Dela missio<n> o e<n>uiamie<n>to al <con>sul por maurio q<ue> dema<n>da<<s>> el <con>sulado.
-cc.Lx.viij<<o>>. {IN1.} Dela subornaçio<n> de gauda d<e>la sa<n>gre real d<e>los n umidie<n>os. & d<e>lo<<s>>
+cc.Lx.viij<<o>>. {IN1.} Dela subornaçio<n> de gauda d<e>la sa<n>gre real d<e>los numidie<n>os. & d<e>lo<<s>>
 otros cauall<er>os a obten<er> el <con>sulado de maurio.
 cc.Lx<<a>>.viij<<o>>. {IN1.} Delas cosas fechas por iugurta & d<e>la rebellio<n> d<e>la çiudat uacta fe-
 cha por los çiudada<n>os
@@ -498,7 +498,7 @@ cc.x[c] {IN2.} Prim<er>am<en>t como quinto s<er>torio p<ar>tie<n>do de ro<m>a & 
 nya fue fecho capitan & fizo g<r><<a>>ndes fechos de armas.
 cc.xc<<a>>[i] {IN1.} Dela t<ie>rra & d<e>l linatge do<n> p<ar>tio qui<n>to s<er>torio. & d<e>las cosas q<ue>le acaesçie-
 ro<n> en<e>l su come<n>c[']amie<n>to.
-cc.xc<<a>>[iv] {IN1.} Como los espanyoles d<e>la p<ro>uinçia de susitania dema<n>daro<n> por capi-
+cc.xc<<a>>[iv] {IN1.} Como los espanyoles d<e>la p<ro>uinçia de (s)[l]usitania dema<n>daro<n> por capi-
 ta<n> a s<er>torio por la bue<n>a fama q<ue> auie<n> oydo d<e>l.
 ccxc<<a>>vj {IN1.} Del g<r><<a>>nt auisamie<n>to & sotileza q<ue> s<er>torio tuuo e<n> <con>q<ue>rir los araq<u><<i>>tanos
 cc.xc<<a>>ix {IN1.} Del ergull q<ue> huuo metello ue<n>çido .j<<a>>. uegada s<er>torio. & d<e>la magnani-
@@ -1112,7 +1112,7 @@ fra<n>cos. & aun el p<a>p<<a>> fue ap<re>s p<er>so<n>alm<en>t e<n> fra<n>çia. &
 s<us> fijos & la suçcessio<n> de aq<ue>llos e<n> reyes d<e>los fra<n>cos. & les dio la b<e>nediçio<n>
 & como pipi<n>o fue e<n> ytalia. & <com>batio <con><tr><<a>> astulfo. & d<e>la muert de astulfo.
 [dlxxviii] {IN1.} Del regno de desid<er>io çaguero rey d<e>los lo<n>gobardos.
-[dlxxvix] {IN1.} De <con>sta<n>ti<n>o inuasor d<e>la egl<es>ia ro<m>ana. & como por ayuda de desid<er>io
+[dlxxix] {IN1.} De <con>sta<n>ti<n>o inuasor d<e>la egl<es>ia ro<m>ana. & como por ayuda de desid<er>io
 rey d<e>los lo<n>gobardos <con>sta<n>ti<n>o fue despuesto. & d<e>l <con>çilio çelebrado en
 ro<m>a por stefano p<a>p<<a>> .iij<<o>>.
 dLxx[x]<<a>> {IN1.} Como muerto s<er>gio arçeuispe de raue<n>na migel symo<n>iaco i<n>ua-
@@ -1617,7 +1617,7 @@ ra dela mar africana. & leua-
 ua<n> uaxiellos de un fust caua-
 dos en medio en man<er>a de bar-
 cas q<ue> so<n> dichos en uocable gri-
-ego. monoxilos q<ue> quiere ta<n>to
+ego. {GRK. monoxilos} q<ue> quiere ta<n>to
 dezir como un solo fust. & tira-
 ua<n> los con cuerdas. & q<u><<a>>ndo fa-zie}
 {CB2.
@@ -1634,7 +1634,7 @@ a q<ue> fueron ala fue<n>t de ebro. &
 aqui habitaro<n> la mayor p<ar>ti-
 da. & fiziero<n> cabo de si mismos
 enla dicha fue<n>t. & como p<r><<i>>me-
-rame<n>t se clamasse<n>t appelli<n>o<<s>>
+rame<n>t se clamasse<n>(t) appelli<n>o<<s>>
 de aq<ue>lla ora adelant. se clama-
 ron yberos por la habitaţion
 dela fue<n>t de ebro. & aun oy do
@@ -2213,7 +2213,7 @@ siesen reparar lur errada & la
 desonor que hauien reçebido.
 & que no deuie<n> <con>se<n>tir que un
 moço que no sabie<n> de quien
-se era fillo los uençiese & los de
+se era fillo los uençiese & los de-
 so<n>rrase asi uitup<er>osam<en>t. Et ya
 sea q<ue> el se clamas su fillo emp<er>o
 que no lo era ni era uerdat. &
@@ -3825,7 +3825,7 @@ de salonich deuallaro<n> en tier-
 ra & el Rey & las ge<n>tes d<e>la tie-
 rra qua<n>do lo supiero<n> huuie-
 ro<n> ne grant plazer. & sallie-
-ron los arreçebir. & aculliero<n>
+ron los a[ ]rreçebir. & aculliero<n>
 los muyt honorableme<n>t. &
 al Rey peleo peso mucho de co-
 raço<n> p<er>o mo<n>straua<n>de bue<n>a ca-ra.}
@@ -3909,7 +3909,7 @@ lla que sabie de que ramo ue-
 nie la ma(^??)[^lau]tia. & de<n>tro a poco<<s>>
 dias ella lo huuo guarido. Et
 q<u><<a>>ndo fue guarido. el quiso dar
-a medea grandes don(^e)[^o]s. ensatis-
+a medea grandes don(^e)[^o]s. en[ ]satis-
 façio<n> de su cura. mas ella nolo<<s>>
 quiso tomar. ante p<ro>puso e<n> su
 coraço<n> de fazer una gra<n>t cruel-
@@ -4275,7 +4275,7 @@ eran muchos hauie<n> gra<n>t pod<er>
 & eran de gra<n>t linatge. & atreui-
 anse mucho porel pod<er> que ha-
 uie<n> & no querien obedir en res
-a ercules nile conosçia<n> ne<n>gu<n>a
+a ercules ni le conosçia<n> ne<n>gu<n>a
 melloria ni se dexaua<n> de fazer
 porel todo lo que se querie<n>. o fu-
 esse bie<n> fecho. o mal fecho. Et er-
@@ -4353,7 +4353,7 @@ Et ercules fizo sus fijos en a-
 q<ue>lla infanta & de aq<ue>sti casami-
 e<n>to se leua<n>to la razo<n> segunt
 q<ue> oyredes adelant por q<ue> huuo
-ercules a pelear co<n>los dela çedo-
+ercules a pelear co<n>los de[ ]la( )çedo-
 monia. & aquesto co<n>teçio por
 q<ue> el se detuuo mucho dela tierra
 por la co<n>tie<n>da que hauie co<n>los
@@ -4516,7 +4516,7 @@ mor que luego de p<re>sent no
 guardo por otra cosa sino como
 la podrie hauer & todos los que
 eran enlas bodas le conoçiero<n>
-luego lo que hauie encoraçon
+luego lo que hauie en[ ]coraçon
 de fazer emp<er>o nolende dixiero<n>
 ne<n>guna cosa & enrito se apar-
 to consus çe<n>tauros & faulo co-
@@ -38531,7 +38531,7 @@ los hombres ualie<n>tes & ardido<<s>>}
 {CB2.
 de tomar sueldo & de yr con<e>l
 & el senado nole <con>trastaua e<n>
-cosa ninguna q<ue> fizies nile o-
+cosa ninguna q<ue> fizies ni le o-
 saua denegar ninguna cosa.
 Et el pueblo muyt alegre le
 auia decreto el supplimie<n>to &
