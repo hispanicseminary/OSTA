@@ -7363,7 +7363,7 @@ la calonia .lx. s<ueldo>s & el otro
 no<n> peyte nada. {RUB. De calde-
 ra traher gleras.}
 {IN2.} (n)[N]uyl o<m>e q<ue> ha traer gle-
-ras dela caldera. ela-
+ras dela caldera. el[ ]a-
 goa deue ser feruie<n>t. & las
 gleras deue<n> ser .ix. ligadas
 con un trapo de lino. & li-
@@ -9017,7 +9017,7 @@ lano o uillano co<n> fidalgo
 en tal passo an alça ala cort
 por fuero.}
 [fol. 69v]
-{HD. [^2#Secundus liber]}
+{HD. {LAT. [^2#Secundus liber]}}
 {CB2.
 {LAT. {IN2.} [I]N dei no<m>i<n>e.} Sepan todos
 aq<ue>yllos qui son & q<u><<i>> so<n>
@@ -14612,25 +14612,25 @@ co<m>pte da barçalona dios aya
 su alma. amen
 {LAT. {IN2.} [A]nno d<omi>ni .M<<o>>.L<<o>>.iiij<<o>>. obijt
 rex Garssias pampilonen-
-sis in athaporca.
-{IN2.} [A]nno .M<<o>>.Lxx<<o>>.vj<<o>>. obijt Rex sa<n>-
-cius filius ei<us> in peynale<n>
-{IN2.} [A]nno d<omi>ni .M<<o>>.c<<o>>.iiij<<o>>.v<<o>>. k<a>l<enda>s oc-
+sis in athaporca.}
+{LAT. {IN2.} [A]nno .M<<o>>.Lxx<<o>>.vj<<o>>. obijt Rex sa<n>-
+cius filius ei<us> in peynale<n>}
+{LAT. {IN2.} [A]nno d<omi>ni .M<<o>>.c<<o>>.iiij<<o>>.v<<o>>. k<a>l<enda>s oc-
 tobris obijt petr<us> filius il-
 luxtrissimus rex pa<m>pilon<ensis> et
 aragone<n>sis q<u><<i>> in eleuat<i>o<n>e sua
-for<um> iurauit et co<n>firmauit.
-{IN2.} [A]nno .M<<o>>.c<<o>>.xxx<<o>>.iiij<<o>>.vij<<o>>. Jd<us>
+for<um> iurauit et co<n>firmauit.}
+{LAT. {IN2.} [A]nno .M<<o>>.c<<o>>.xxx<<o>>.iiij<<o>>.vij<<o>>. Jd<us>
 sete[m]bris obijt strenuissime
 memorie aldefonsus frater
-ei<us> rex pa<m>pilon<ensis> & aragone<n>sis.
-{IN2.} [A]nno .M<<o>>.c<<o>>.L<<o>>.vj<<o>>. k<a>l<enda>s dece<m>bris
+ei<us> rex pa<m>pilon<ensis> & aragone<n>sis.}
+{LAT. {IN2.} [A]nno .M<<o>>.c<<o>>.L<<o>>.vj<<o>>. k<a>l<enda>s dece<m>bris
 obijt bo<n>e memorie. Garssi-
-as rex pa<m>pilon<ensis> apud lorca<m>.
-{IN2.} [A]nno .M<<o>>.c<<o>>.lxx<<o>>.ix<<o>>. Nonas
+as rex pa<m>pilon<ensis> apud lorca<m>.}
+{LAT. {IN2.} [A]nno .M<<o>>.c<<o>>.lxx<<o>>.ix<<o>>. Nonas
 augusti obijt Sa<n>cia illustris
-Regina Nauarre.
-[A]nno .M<<o>>.c<<o>>.xc<<o>>.iiij<<o>>. obijt pie
+Regina Nauarre.}
+{LAT. {IN2.} [A]nno .M<<o>>.c<<o>>.xc<<o>>.iiij<<o>>. obijt pie
 recordadat<i>o<n>is. sa<n>ct<ius> illustrix
 rex nauarre vir magne sapie<n>-
 cie .v<<o>>. k<a>l<enda>s Julii q<u><<i>> in eleuat<i>o<n>e
@@ -14646,8 +14646,8 @@ tris regis Sancij & regine san-
 cie. fili<us> mire fortitudinis. q<u><<i>> a-
 pud tutelam expirauit q<u><<i>> iac<et>
 apud rossideua[^l]lem qui i<n> ele-
-uat<i>o<n>e sua for<um> iurauit & <con>firm<<a>>-ujt
-{IN2.} [A]nno d<omi>ni .M<<o>>. .cc<<o>>.L<<o>>.
+uat<i>o<n>e sua for<um> iurauit & <con>firm<<a>>-ujt}
+{LAT. {IN2.} [A]nno d<omi>ni .M<<o>>. .cc<<o>>.L<<o>>.
 .iij<<o>>. Octauo id<us> Julij obijt
 apud pa<m>pilona<m> dign<us> memo-
 ria. Teheobald<us> serenissimus
@@ -14656,15 +14656,15 @@ nus ca<m>panie atque brie cu<ius>
 corpus Pa<m>pilone co<n>ditu<m> est
 honorifica sepultura q<u><<i>> i<n> eleua-
 t<i>o<n>e sua foru<m> iurauit & co<n>fir-
-mauit & meliorauit.
-{IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.L<<o>>.vj<<o>>. Secu<n>-
+mauit & meliorauit.}
+{LAT. {IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.L<<o>>.vj<<o>>. Secu<n>-
 do Jd<us> ap<r><<i>>l<is> obijt apud pri-
 uignu<m> pie recordato<n>is mar-
 garita illustrissima regina
 Nauarre. & comitissa ca<m>panie
 atq<ue> brie cui<us> corp<us> apud clara<m>-
-ualle<m> co<n>dit<us> uen<er>anter.
-{IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.lxx<<o>>. Nonas
+ualle<m> co<n>dit<us> uen<er>anter.}
+{LAT. {IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.lxx<<o>>. Nonas
 dece<m>bris obijt apud trapa-
 na<m> strenuissime memorie.
 Teobald<us> Secu<n>d<us> illust<r><<i>>ssim<us>
@@ -14674,16 +14674,16 @@ rex Nauarre. & comes palatin<us>}}
 corpo honore dignu<m> apud
 p<r><<i>>uignu<m> ho[no]rifice req<u><<i>>escit
 qui i<n> eleuat<i>o<n>e sua for<um> iura-
-uit et confirmauit
-{IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.lxxi<<o>>.xv<<o>>.
+uit et confirmauit}
+{LAT. {IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.lxxi<<o>>.xv<<o>>.
 k<a>l<enda>s madij obijt apud
 yeras recolende memorie
 Elisabet serenissima regina
 Nauarre. & comitissa ca<m>pa-
 nie atq<ue> brie c<uius> corp<us> iacet
 in monasterio quod barra
-nu<n>cupat<ur> nobilit<er> adornatu<m>
-{IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.lxx<<o>>.iiij<<o>>.
+nu<n>cupat<ur> nobilit<er> adornatu<m>}
+{LAT. {IN2.} [A]nno d<omi>ni .M<<o>>.cc<<o>>.lxx<<o>>.iiij<<o>>.
 .xj<<o>> k<a>l<enda>s augustij obijt
 apud Pa[m]pilona<m> pie recorda-
 t<i>onis Henrricus serenissi-

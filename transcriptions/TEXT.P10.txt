@@ -11176,9 +11176,9 @@ ujene a[ ]saber en vanda en faxa en palo
 {=DIAG. diuersidad de colores}
 ¶ Ay otras gujsas en que las armas partir se pue-
 den. asi como en quarteles que en lengua fra<n>-
-çesa se llama quartele en giron(~)es que se dize
-girone çeñjdo que se llama flauxe estacado que
-se llama xaquete. losado que se llama losange
+çesa se llama {FRN. quartele} en giron(~)es que se dize
+{FRN. girone} çeñjdo que se llama {FRN. flauxe} estacado que
+se llama {FRN. xaquete.} losado que se llama {FRN. losange}
 Asi mesmo puede aver enel escudo cabeça o pu<n>-
 ta. Para lo qua(~)l es de tomar tal regla que la
 parte mayor del escudo se deue llamar canpo

@@ -2248,7 +2248,7 @@ munidat aquell quila
 defiende et la ma<n>tiene
 armado et la ha auida
 por defenssion de aq<ue>ll-
-las antes avn aquell
+(l)as antes avn aquell
 qui amonesta ala ma<n>-
 cebia et que muestra a
 los otros camino de
@@ -2274,7 +2274,7 @@ los otros por que ellos
 son assi como aquel que
 serua(<n>) la nao conel thimo<n>
 {IN1.} Sant agostin. {RUB. agustin<us>}
-enel libro de oficiis capi-tulo}
+enel libro {LAT. de oficiis} capi-tulo}
 [fol. 129r]
 {CB2.
 .xxii. que poco apro-
@@ -2494,8 +2494,8 @@ cebido babtismo son
 aiustados por vn sp<irit>u
 et son assin como vn
 cuerpo.
-{IN1.} Scripto es en actu
-apostolorum capitu-
+{IN1.} Scripto es en {LAT. actu
+apostolorum} capitu-
 lo .iiii. faulando que
 alla endo no ha car-
 dat no es verdadera
@@ -2511,8 +2511,7 @@ regnar los Reyes et
 aquellos qui fazen la<<s>>
 leyes iutgan verdade-rament}
 {CB2.
-por mi {RUB: probably a representation of the
-beginning of the following line. Jeyese}
+por mi {RUB: Jeyese}
 {IN1.} Leye se enlos.
 prouerbios de salamo<n>
 capitulo .xvii. que aq<ue>l-
@@ -2600,7 +2599,7 @@ de egualdat esto es
 poderoso sobre las co-
 sas diuinales et hu-
 manales segunt que
-dize iesoph<us> por que
+dize i(e)[o]s(o)[e]ph<us> por que
 ha gouernar el pue-
 blo son necessarias
 leyes iustas segunt
@@ -2846,8 +2845,8 @@ es bassa et sostenimie<n>-to}
 {CB2.
 del pueblo por esta
 paraula estiga et non-
-brasse en griego basile-
-as que quiere dezir ba-
+brasse en griego {GRK. basile-
+as} que quiere dezir ba-
 ssa tanto como es sos-
 tenimiento de pueblo
 et es nombre que perte-
@@ -2867,7 +2866,7 @@ to a lazerio a cura et
 no art en medio et
 a<n>ssia et no sta ocçioso}
 {IN1.} Sant agostin libro
-iii. ad xp<isti>anorum di-
+iii. {LAT. ad xp<isti>anorum} di-
 çe los Reyes serua[<n>] a
 dios enesto si en lur
 Regno mandan q<ue>l
@@ -2966,7 +2965,7 @@ de dios capitulo .xx.iiii
 Reconta et dize que o-
 rati poeta dixo enel dic-
 tado que fizo clamado
-carmelititum a repren-
+{LAT. carmelititum} a repren-
 der los principes O tu
 prinçep consello te et
 prego te que non faga<<s>>
@@ -3102,7 +3101,7 @@ deue et deue comedir la p<er>-
 sona la qual quieren dar
 et deue iutgar quien es
 aquell aqui es dado. {RUB. se-necha. +}
-{IN2: Same initial S begins Sobre in next line also.} SEneca {RUB.}
+{IN2: Same initial S also begins Sobre in next line.} SEneca {RUB.}
 Sobre esto posayde vn
 exemplo de alexandre q<ue>
 dio vna ciudat a vn hon-
@@ -3209,7 +3208,7 @@ ro libro de cons-
 solaçion capitulo .iiij.
 Recontando como di-
 xo platon quela comu-
-nidat empeceria asseyer
+nidat empeceria a[ ]sseyer
 bienauenturada si la re-gian}
 [fol. 136r]
 {CB2.
@@ -3233,7 +3232,7 @@ tat et por esto dauid en
 si mismo tenia uaban
 profecta et sadoch cleri-
 gos. {RUB. Geyesse}
-{IN1.} (GEesse)[Leyesse] enel libro de
+{IN1.} (G)[L]Eesse) enel libro de
 los Reyes capitulo .iij.
 que salamon demando
 a dios sauieza por Regir
@@ -3258,8 +3257,8 @@ et sta assentado en ca-
 dira de iutge que da
 semtemcias et peruer-
 tece los iudicos. {RUB. Ge-yese +}
-{IN1.} (GEesse)[Leyese] {RUB.}
-enel libro de vtromimi
+{IN1.} (G)[L]Eesse {RUB.}
+enel libro de( )vtromimi
 capitulo .xvii. quel pri<n>-
 çep luego sea corona-
 do et aura Recebida
@@ -3532,7 +3531,7 @@ ter ala sentencia de ius-
 tiçia con sus subditos
 en vno. {RUB. vtromio.}
 {IN1.} Scripto es enel libro
-de vtronini capitulo.
+de( )vtronini capitulo.
 xvii. quel primcep no<n>
 deue enclinar ala part
 derecha ni ala part sini-
@@ -4034,7 +4033,7 @@ lo seruiçio de dios.
 cessar que enell domin-
 go çessasen pleytos de
 cort iudiçiales et aq<ue>sto
-fizo por que ih<es>u xp<ist>to res-
+fizo por que ih<es>u xp<ist>o res-
 suscita en domingo.
 {IN1.} Scripto es eclesiasti-
 (asti)çi primero libro. cap-
@@ -4071,7 +4070,7 @@ quellos en guisa que
 los faga honor et Re-
 uerençia. {RUB. Jeyesse.}
 {IN1.} LEyese.
-enel libro de vtronu-
+enel libro de( )vtronu-
 mi capitulo .xviij<<o>>. que
 nuestro senyor dios
 declara et de qual et de
@@ -4102,7 +4101,7 @@ humilitat dize que .iiii.
 maneras hia de iudico
 de verdat et de mal que-
 rençia et de temor et de
-amor carnal. {RUB. berdard<us>}
+amor carnal. {RUB. bernard<us>}
 {IN1.} Dela pri(n)[m]era mane-
 ra dize ih<es>u xp<ist>o enel eua<n>-
 gelio de sant ioh<a>n capi-
@@ -4180,10 +4179,10 @@ si a par por daniel ca<pitul><<o>> .xiij<<o>>
 de susanya. {RUB. graçiano.}
 {IN1.} GRaçiano enel decre-
 to .xi<<o>>. causa q<ue> .iii<<o>>. enel ca<pitul><<o>>
-que dize si prouideat et-
-c<etera>. que en .iiij. maneras}
+que dize {LAT. si prouideat et-
+c<etera>.} que en .iiij. maneras}
 {CB2.
-se perteneçen iudiçios p<r><<i>>
+se perteneçen iudiçios p<r><<i>>-
 mera por temer por ma-
 la uolumtat por amor
 et por cupiditat por que
@@ -4200,7 +4199,7 @@ yo non sabia diligent-
 mientre la buscaua et la
 disputaua. {RUB. eclesiatici}
 {IN1.} Scripto es.
-enel libro de vtrominni
+enel libro de( )vtrominni
 capitulo primero dizie<n>-
 do alos iutges assi perte-
 nece alos pocos como
@@ -4863,7 +4862,7 @@ nes temporales a per-
 der por Ropia et por
 ladroniçios. {RUB. gregorius}
 {IN1.} Item el mismo en<e>l
-dialogorum dize de
+{LAT. dialogorum} dize de
 vno ortolano que ma<n>-
 do a vna sierpe quele
 catasse vn perriello del
@@ -5120,7 +5119,7 @@ v<<o>>. capitulo dize por la
 duenya buena es teni-
 da criar sus fiios
 {IN1.} Sant gregorio enel li-
-bro clamado dialogoru<m>
+bro clamado {LAT. dialogoru<m>}
 capitulo .xvii. dize vn
 moc[']o fue o ninyo de .v<<o>>
 anyos el qual malde-
@@ -5514,7 +5513,7 @@ enlas dichas espistolas
 et tractados lo demostra-
 ron. {RUB. gregorius.}
 {IN1.} Sant gregorio enel.
-iiii. libro dialogorum
+iiii. libro {LAT. dialogorum}
 faulando de aquella
 moça por nombre mus-sa}
 {CB2.
@@ -5918,7 +5917,7 @@ iii<<o>>. dize empero axis
 saluara quasi por fue-
 go. {RUB. sant gregorio.}
 {IN1.} Sant gregorio en
-el .iiii<<o>>. libro dialogoru<m>}
+el .iiii<<o>>. libro {LAT. dialogoru<m>}}
 {CB2.
 capitulo .xxxv. Dize
 en medio delos çielos
@@ -9259,7 +9258,7 @@ del hombre. {BLNK.}
 {BLNK.}
 {BLNK.}
 {IN2.} Sant gregorio enel.
-ii. libro dialogorum
+ii. libro {LAT. dialogorum}
 capitulo .xxiii. dize que
 adalgunos sole nascer
 nobleça de linage inno-
@@ -14322,7 +14321,7 @@ dar que no offienda
 a dios et deue lo ama<n>-
 sar de acabada iusticia}
 {IN2.} Scripto es enel li<br><<o>>
-de vtronumi ca<pitul><<o>>
+de( )vtronumi ca<pitul><<o>>
 xiiii<<o>>. dize non querades
 auer miedo vos otros
 que entrades enla pele-
@@ -14730,7 +14729,7 @@ no no era ordenador
 enla pelea sino auia e-
 dat de .lx. anyos E(n)[t]
 assin que enel comen-
-c[']miento dela pelea se-
+c[']amiento dela pelea se-
 meiaua que fuesse pla-
 ça de prohomes antigos
 que tuuiessen conssello
@@ -14858,8 +14857,8 @@ lago o lausengeria. etc<etera>
 desuergonc[']adamientre
 officios ganaderos (c)[o]uy-
 di.}
-{IN2.} (C)[O]vidi de arte ama[<n>]-
-di que quiere de-
+{IN2.} (C)[O]vidi de {LAT. arte ama[<n>]-
+di} que quiere de-
 zir de amar qui faula e<n>
 perssona del amigo o
 mançeba et dize asin
@@ -15021,7 +15020,7 @@ con lures fuerc[']as et virtu-
 des et deuemos amar
 n<uest>ros vezinos et aq<ue>llos
 que son de vna tierra assi<n>
-como anos[o]tros mismos
+como a[ ]nos[o]tros mismos
 et desto mete vn exe<m>plo
 de aquellos qui por bien
 comun se abandonaro<n>

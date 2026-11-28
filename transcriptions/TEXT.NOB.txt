@@ -18331,7 +18331,7 @@ siguie<n>te: Si por ve<n>tura
 se ha<n> de traer de dos li-
 najes han se de traer en
 esta segu<n>da manera q<ue> se
-dize quartele. El q<u><<a>>l se pinta asi. E si
+dize {FRN. quartele.} El q<u><<a>>l se pinta asi. E si
 {DIAG: ocuppies 5 lines.} por ve<n>tura se q<ui>siere tra-
 er tres linajes han se de
 traer enesta terçera ma-
@@ -18475,7 +18475,7 @@ negro & qua<n>do son de otras colores}
 {CB2.
 llamase armineado pinta se d<e>sta for-
 ma. Es otra manera darmas la q<u><<a>>l
-se dize girone o de giro-nes {DIAG: occupies 6 lines.}
+se dize {FRN. girone} o de giro-nes {DIAG: occupies 6 lines.}
 pinta se desta forma
 siguiente.
 {DIAG: occupies 6 lines.} Es otra ma-

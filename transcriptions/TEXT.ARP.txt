@@ -6,11 +6,11 @@
 {RMK: Thomas M. Capuano, Raymond G. Feilner Jr.}
 [fol. 1r]
 {CB1.
-{RMK: HSMS-0143-0001: Aritmética práctica.}[S]egu<n>t q<ue> ya(~) a( )vemos dicħo vna fegura sola sinjfica vnjdat asi com<m>o/. 1 senefica
+{RMK: HSMS-0143-0001: Aritmética práctica.}[S]egu<n>t q<ue> ya avemos dicħo vna fegura sola sinjfica vnjdat asi com<m>o/. 1 senefica
 vno E dos feguras en vn(~)o asi puesta[s]/. 21/ sinjfica<n> vey[n]te/ & vn(~)o/ & otrosy
-tres figuras asy puestas [321] sinjfica<n>/. (321/) ccc xxj/ ot<r><<o>>si quat<r><<o>> feguras
+tres figuras asy puestas sinjfica<n>/. 321/ ccc xxj/ ot<r><<o>>si quat<r><<o>> feguras
 asy fechas/ 4321/ sinjfica<n>/ iiij<<o>> <mil> ccc xxj/. ot<r><<o>>si çinco figuras asi puestas/ 54321/
-sin(~)jfica<n>/. l iiij<<o>> <mil> ccc xxj Ot<r><<o>>si (tres) [seis] figuras atal<e>s/. 654321/ sinjfican/. dc l iiij<<o>> <mil>
+sinjfica<n>/. l iiij<<o>> <mil> ccc xxj Ot<r><<o>>si tres figuras atal<e>s/. 654321/ sinjfican/. dc l iiij<<o>> <mil>
 ccc xxj ot<r><<o>>si siete figuras atal<e>s/ 7654321/ sinjfica<n>/ vij<<e>> <mil> <mil> dc l iiij<<o>> <mil> ccc xxi/ ot<r><<o>>sy
 ocħo figuras asi puestas/. 87654321/ synyfican/ lxxx vij<<e>> <mil> <mil> dc l iiij<<o>> <mil> ccc(^<<o>>) xxj
 ot<r><<o>>si Nueue figuras atal<e>s/. 987654321 sinyfica<n>/. ix lxxx vij<<e>> <mil> <mil> dc l iiij<<o>> <mil>
@@ -20,7 +20,7 @@ q<ue> luego se sigue/. p<ri>m<er>a me<n>te si q<u><<i>>sieres parte (^q<u><<a>>[
 4 por/ 3/ faƽen/ 3/ ot<r><<o>>si multiplica/ 1/ q<ue> es sobr<e>/ 3 por/ 4/ faƽen/ 4/ agora pa<<r>>te
 3 por/ 4/ E valen/ 3÷4 E si q<u><<i>>sieres pa<<r>>tjr/ 1÷3/ por/ 1÷4/ parte/ 4/ por/ 3/ valen/ 1/ 1÷3/
 E ot<r><<o>>si si q<u><<i>>sieres pa<<r>>tir/. 4÷5 por/ 2÷3/ multiplica/ 4/ q<ue> es sobr<e>/ 5/ por/ 3 E faƽen
-12/ E ponlo apa<<r>>te/ ot<r><<o>>si multiplica(~)/ 2 q<ue> es sobr<e>/ 3/ por el/ 5 E faƽen/ 10/ agora
+12/ E ponlo apa<<r>>te/ ot<r><<o>>si multiplica(<n>)/ 2 q<ue> es sobr<e>/ 3/ por el/ 5 E faƽen/ 10/ agora
 parte/ 12/ por/ 10/ E vale/ 1/ 1÷5/ E por aq<ue>stas dos man<er>as de Reglas lo puedes
 Ffaƽer de todos los senblant<e>s Rotos}
 {CB3.
@@ -146,9 +146,9 @@ Ot<r><<o>>sy si q<u><<i>>siered<e>s partjr 5[ ]por (^dos) 2__1__4÷3__4__5 Aq<ue
 5 q<ue> es ent<r><<e>>go por/ 3/ E la suma por/ 4 E la suma por/ 5 faƽen 300
 E ot<r><<o>>sy multiplica/ 2/ q<ue> son sobr<e>/ 3/ por 4 junta vno E la suma por
 5/ junta/ 4/ faƽen/ 49/ agora p<ar>te/ 300 por/ 49/ guarda la Regla
-de/ 49 valen/ (5)[6] {BLNK.}__6÷7__7 E sy q<u><<i>>sier<e>s partjr los Rotos por los ent<r><<e>>-
+de/ 49 valen/ 5 {BLNK.}__6÷7__7 E sy q<u><<i>>sier<e>s partjr los Rotos por los ent<r><<e>>-
 gos eso es 2__1__4÷3__[*4]__5/ por/ 5/ Redresa lo segu<n>t q<ue> de suso es d<ic>ho
-E partiras/ 49/ por/ 300/ E g<u><<a>>rda la Regla de 3[00] E valen (103)[49]÷300
+E partiras/ 49/ por/ 300/ E g<u><<a>>rda la Regla de 3 E valen 103÷300
 E por esta Regla (^faras) todas las semejant<e>s Raƽon<e>s de partir
 nonbr<e>s entregos por Rotos q<ue> son so 1 verga E los Rotos por
 los entregos}
@@ -156,7 +156,7 @@ los entregos}
 {=DIAG.
 [5 por] 2__1__4÷(5__)3__4__5
 300 por 49
-valen (5)[6] {BLNK.}__6÷7__7}}
+valen 5 {BLNK.}__6÷7__7}}
 {CB2.
 {=DIAG.
 2__1__4÷3__4__5 [por 5]
@@ -237,7 +237,7 @@ ma por la q<u><<a>>rta ve<<r>>ga eso es por/ 9/ e la suma por/ 5/ e la suma por/
 {CB1.
 En suma/ 233534080/ E atanto faƽe el/ 4/ rredrasat co<n> las sus ve<<r>>gas
 E multjpljcad/ 3/ q<ue> es entrego por/ 8/ ju<n>ta/ 5/ e la suma por/ 2/ ju<n>ta/ 1/ e la suma
-por/ 3/ ju<n>ta/ 2/ [...]
+por/ 3/ ju<n>ta/ 2/
 {=DIAG.
 4/ 132÷245 245÷376 por/ 3 512÷823 121÷959
 234334080/ por/ 169888320
@@ -248,10 +248,10 @@ apa[r]tjr por/ 3/ 2__5__3÷7__9__4 1__2__5÷8__5__6 1__1__2÷2__4__3/. aq<u>esta
 tipljca/ 4/ q<ue> es entrego por/ 5/ ju<n>ta/ 1/ e la suma por/ 3/ ju<n>ta/ 2/ e la
 suma por/ 6/ ju<n>ta/ 5/ pues la suma por la segu<n>da ve<<r>>ga eso es por
 4/ e la suma por/ 2/ e la suma por/ 7/ e la suma por la t<e><<r>>çera ve<<r>>ga eso
-es por/ 6/ e la suma por/ 8/ e la suma por/ 9/ faƽe<n>/ 9555(9)[8]40/ E po<n>
-lo ap<ar>te [...] E pu<e>s final me<n>te le ujene/ (^1/ 2__5÷2__8) 1 2308÷21577
+es por/ 6/ e la suma por/ 8/ e la suma por/ 9/ faƽe<n>/ 9555940/ E po<n>
+lo ap<ar>te E pu<e>s final me<n>te le ujene/ (^1/ 2__5÷2__8) 1 2308÷21577
 {=DIAG.
-4/ 125÷536 113÷42(0)[7] 253÷689/ por/ 3/ 253÷794 125÷856 112÷243
+4/ 125÷536 113÷420 253÷689/ por/ 3/ 253÷794 125÷856 112÷243
 15978448281600/ por/ 13530001121280
 valen/ 1/ 2278÷21577}
 Ot<r><<o>>si sy q<u><<i>>sieres asumar/ todos los no<n>bres pares de/ 1/ fasta en/ 20 asy
@@ -261,7 +261,7 @@ tas y nj<n>gu<n> dispar aq<ue>sta es la rregla/ toma la meytad de/ 20/ q<ue> es/
 {CB1.
 mutypljcala por/ 1/ mas de/ 10/ eso es por/ 11/ agora mutjpljca/ 10/ por
 11/ faƽe<n>/ 110/ tantos son los no<n>br<e>s pares de/ 1/ fasta en/ 20/ E si el no<n>bre
-mayor era de/ 1/ fasta/ 23/ E q<u><<i>>sieres asumar/ (todas las p<ar>tes) [todos los pares] q<ue> son de/ 1/ fasta
+mayor era de/ 1/ fasta/ 23/ E q<u><<i>>sieres asumar/ todas las p<ar>tes q<ue> son de/ 1/ fasta
 en/ 23/ toma la mayor meytad entrega q<ue> es/ 11/ mutjpljcala por/ 1/ mas eso
 es por/ 12/ onde multjpljca/ 11/ co<n>/ 12/ faƽe<n>/ 132/ ta<n>tos son los par<e>s q<ue> so<n> de
 1/ fasta/ 23/ E por aq<ue>sta rregla faras de q<u><<a>>ntas te q<ue>rras
@@ -306,7 +306,7 @@ Ot<r><<o>>si falla/ 1/ tal no<n>bre q<ue> abatjendo/ 1÷3/ 1÷4/ el rremanje<n>t
 q<ue>sta es la rregla tu diras q<ue>/ 1÷3/ & 1÷4/ se falla en/ 12/ toma/ 1÷3/ & 1÷4 de
 12/ es/ 7/ abate/ 7/ de/ 12/ finca<n>/ 5/ aq<ue>ste/ 5/ s<er>a coloñja eso es el p(a)<ar>tjdor
 E diras/ 5/ me/ es venjdo de/ 12/ onde verrna<n>/ 12/ mutjpljca/ 12/ co<n>/ 12/ faƽe<n>
-144/ p<ar>te por/ 5/ viene ala p<ar>te/ (48)[28]/ 4÷5 aq<ue>ste/ (48)[28]/ 4÷5/ es el no<n>bre
+144/ p<ar>te por/ 5/ viene ala p<ar>te/ 48/ 4÷5 aq<ue>ste/ 48/ 4÷5/ es el no<n>bre
 q<ue> abatje<n>do/ 1÷3/ & el 1÷4 el rremanje<n>te sea/ 12/ E por aq<ue>sta rregla faras
 las semejantes
 Ot<r><<o>>si falla/ 1/ tal no<n>bre q<ue>l su/ 1÷3/ el/ 1÷4/ junto sobr<e> si mesmo faga en suma
@@ -319,7 +319,7 @@ faga<n> bie<n>/ 21/ E por aq<ue>sta rregla podras faƽ<e><<r>> las semejant<e>s 
 {CB1.
 Ot<r><<o>>si falla/ 1/ tal no<n>bre q<ue> abatje<n>do el 1÷3/ 1÷4/ pues el rremanje<n>te de aq<ue>l
 no<n>bre ju<n>to sobr<e> si mesmo eso es sobr<e> el no<n>bre q<ue> auras p<r><<i>>m<er>o fallado faga
-(12)[21]/ Aq<ue>sta es la rregla & dira[s] q<ue>/ 1÷3/ 1÷4/ se falla en (^faƽe)/ 12/ pu<e>s abate
+12/ Aq<ue>sta es la rregla & dira[s] q<ue>/ 1÷3/ 1÷4/ se falla en (^faƽe)/ 12/ pu<e>s abate
 1÷3/ 1÷4/ de/ 12/ finca<n>/ 5/ pu<e>s ju<n>ta/ 5/ sobre/ 12/ faƽe<n>/ 17/ Aq<ue>ste/ 17/ s<er>a co-
 lonja de aq<ue>sta cue<n>ta pues diras si/ 17/ es venjdo de/ 12/ onde ve<<r>>na/ 21/ mutj-
 pljca/ 12/ co<n>/ 21/ faƽe<n> 252/ p<ar>te por/ 17/ vale<n>/ 14/ 14÷17/ aq<ue>ste/ 14/ 14÷17/ es
@@ -414,7 +414,7 @@ de 25/ 5÷19/ faƽe<n> bie<n>/ 14 14÷19/ & asi pued<e>s faƽ<e><<r>> d<e>los se
 {IN3.} [E]l q<u><<i>>ntal & el çentenar de alguna cosa de mercaduria fue vendida por/ 7 l<ibr><<a>>s
 & 8 <sueldos>/ 9 d<ineros> q<u><<a>>nto valdra<n>/ 61/ l<ibr><<a>>s o/ 61/ Rotal aq<ue>sta es (^l) la rregla muti-
 pljca/ 7/ l<ibr><<a>>s co<n> 61 [*E] faƽe<n>/ 427/ E por los faƽ<e><<r>> <sueldos> diras q<ue> 61/ faƽe<n>
-3 l<ibr><<a>>s/ 1/ <sueldo> multipljca/ 8/ co<n> 3 l<ibr><<a>>s [1 sueldo] faƽe<n>/ 24/ l<ibr><<a>>s/ 8 <sueldos> & ponlo co<n>los 427 l<ibr><<a>>s
+3 l<ibr><<a>>s/ 1/ <sueldo> multipljca/ 8/ co<n> 3 l<ibr><<a>>s faƽe<n>/ 24/ l<ibr><<a>>s/ 8 <sueldos> & ponlo co<n>los 427 l<ibr><<a>>s
 ot<r><<o>>si por los d<ineros> diras 61 d<ineros> son/ 5/ <sueldos> 1/ di<ner><<o>> mutjpljca/ 5/ <sueldos>/ 1/ di<ner><<o>> co<n>/ 9/ faƽe<n>
 45/ <sueldos>/ 9 d<ineros> ponlo ap<ar>te co<n>las ot<r><<a>>s sumas E ayu<n>talas en vno E falla-
 ras/ 453 l<ibr><<a>>s/ 13/ <sueldos> 9 d<ineros> p<ar>telos por/ 100/ E diras de/ 400/ ljeue 4 l<ibr><<a>>s
@@ -438,7 +438,7 @@ vendido por/ 64/ besant<e>s/ 19/ q<u><<i>>rat<e>s q<u><<a>>nto valdria<n>/ 79/ r
 la rregla E es semeian(~)t[*e] alas ot<r><<a>>s q<ue> avemos dicħo multjpljca los besa-
 nt<e>s por/ 79/ eso es/ 64/ co<n>/ 79/ faƽe<n>/ 5056/ besant<e>s E ponlo ap<ar>te O-
 trosi por los q<u><<i>>rates diras q<ue>/ 79/ q<u><<i>>rat[e]s faƽe<n>/ 3/ besant<e>s/ &/ 7/ q<u><<i>>rat<e>s & mul-
-typljca/ 19/ co<n>/ 3/ besantes E/ 19/ co<n>/ 7/ q<u><<i>>rates & fa(s)[ƽ] los q<u><<i>>rat<e>s besantes
+typljca/ 19/ co<n>/ 3/ besantes E/ 19/ co<n>/ 7/ q<u><<i>>rates & fas los q<u><<i>>rat<e>s besantes
 E ayu<n>talo todo co<n> eso q<ue> avies puesto & avras en suma/ 5118/ besant<e>s
 E 13/ q<u><<i>>rat<e>s p<ar>te por/ 100/ viene<n>le/ 51/ besantes & finca<n> por p(a)<ar>tjr/ 18/ besa<n>-
 tes &/ 13/ q<u><<i>>rates faƽ los todos q<u><<i>>rates q<ue> son/ 445/ q<u><<i>>rates de q<ue>le/
@@ -450,22 +450,22 @@ Ot<r><<o>>si en acre se acostu<m>bra q<ue> om(~)e abate de coto 4/ R<oto>l<es> p
 85/ sera<n>/ 340/ R<otoles> p<ar>te la suma por/ 100/ vien<e>le/ 3/ rrotol<e>s/ 4/ onças/ 4÷5 E
 12/ onças faƽe<n> 1 R<oto>l E tanto se[ ]deue<n> abatjr por los/ 85/ R<oto>l<es>
 Ot<r><<o>>si el/ 1/ <sueldo> de[ ]torrn<e>s<es> eso es/ 12/ d<ineros> vale de[ ]pisantes 31/ 1÷2/ q<u><<a>>nto valdra<n> 8 l<ibra>s
-E/ 9/ <sueldos> 10 d<ineros> faƽer lo ed<e>s por la semeia<n>t<e> Regla esso es multipljca/ 31/ co<n> la(z)[s]
+E/ 9/ <sueldos> 10 d<ineros> faƽer lo ed<e>s por la semeia<n>t<e> Regla esso es multipljca/ 31/ co<n> laz
 ljb<r><<a>>s & co<n>los <sueldos> & co<n> los d<ineros> de( )pu<e>s toma la meytad de 8 l<ibr><<a>>s & de 9/ <sueldos> & 10/ d<ineros> E la su-
 ma de todo p<ar>te lo por/ 12/ vale<n> 22/ ljb<r><<a>>s/ 5/ <sueldos> 9 d<ineros>/ 3÷4 E ata<n>to valdra
 Otrosi la l<i>b<r><<a>> dela plata es (^j) en pisi/ 12/ o<n>ças E aq<ue>sta ljb<r><<a>> val/ 16/ l<ibras> 14/ <sueldos>
 9/ d<ineros> q<u><<a>>nto valdra las/ 7/ onças E 1÷2/ multjplica/ 7/ co<n> las ljbras & 14/ <sueldos> 9 d<ineros>
 E ayu<n>talo todo toma la meytad de/ 16/ l<ibras>/ E 14/ <sueldos> E 9 d<ineros> ayu<n>talo todo en vno
-E la suma p<ar>te la por/ 12/ E fallaras vjen[e] 10/ l<ibras> 9/ <sueldos> 2/ d<ineros>/ (7÷12) [5÷8] de (^??) 1 dj<ner><<o>> E
+E la suma p<ar>te la por/ 12/ E fallaras vjen[e] 10/ l<ibras> 9/ <sueldos> 2/ d<ineros>/ 7÷12 de (^??) 1 dj<ner><<o>> E
 ata<n>to valdra las/ 7/ o<n>ças/ 1÷2/ 12/ on(~)ças vale<n> 16 l<ibras> 14 <sueldos> 9 d<ineros> q<u><<a>>nto valdra 7 o<n>ças
 1÷2}
 [fol. 8r]
 {CB1.
 Otrosi el ma<<r>>co d<e>la plata q<ue> es/ 8 o<n>ças en ven<e>çia e la onça es 4 q<u><<a>>rteres E el
 q<u><<a>>rtel es/ 36 q<u><<i>>rates E es vendido por/ 9/ l<ibras>/ 15 <sueldos> 6 d<ineros>/ q<u><<a>>nto valdra/ 5/ o<n>ças E
-1/ q<u><<a>>r(^??)tel la rregla es aq<ue>sta multjpljca/ 5/ co<n> 9/ l<ibras>/ 15/ <sueldos> 6 d<ineros> E toma (la mytad) [1÷4] de
+1/ q<u><<a>>r(^??)tel la rregla es aq<ue>sta multjpljca/ 5/ co<n> 9/ l<ibras>/ 15/ <sueldos> 6 d<ineros> E toma la mytad de
 9 l<ibras>/ 15 <sueldos> 6 d<ineros> ayu<n>talo todo en vno E la suma p<ar>te por/ 8/ E vale<n>/ 6/ l<ibras> 8 (^??) <sueldos>
-3 d<ineros>/ (5÷6)[9÷16] de 1 di<nero>/ sabed q<ue>/ 12/ d<ineros> (^??) faƽe<n>/ 1/ <sueldo> E/ 20/ <sueldos> faƽe<n>/ 1/ l<ibr><<a>>/
+3 d<ineros>/ 5÷6 de 1 di<nero>/ sabed q<ue>/ 12/ d<ineros> (^??) faƽe<n>/ 1/ <sueldo> E/ 20/ <sueldos> faƽe<n>/ 1/ l<ibr><<a>>/
 Ot<r><<o>>si el q<u><<a>>rter d<e>l olio es En Acre/ 20/ buyas E la buya es/ 20/ q<u><<a>>rteron<e>s
 E q<u><<a>>tro q<u><<a>>rteron<e>s pesan/ 1/ R<oto>l E/ 100/ rrotal<e>s pesan/ 1/ q<u><<a>>rtal E aq<ue>ste q<u><<a>>rtal es ven-
 dido por/ 35/ l<ibras> serraƽjnados E 19/ q<u><<i>>rates q<u><<a>>nto valdra<n> las 13/ buyas/ 1÷2
@@ -473,8 +473,8 @@ multjpljca/ 13/ 1÷2/ co<n>/ 35/ l<ibras>/ 19/ q<u><<i>>rates E ayu<n>talo en vn
 eso q<ue>/ 20 (q<ue> 20)/ buyas es/ 1/ q<u><<a>>rtal E vale<n>/ 24/ l<ibras>/ 3/ q<u><<i>>rates 3/ g<r><<a>>nos/ 3÷10 de 1/ g<r><<a>>no
 20/ buyas val<e>n 35/ l<ibras>/ 19/ q<u><<i>>rates q<u><<a>>nto valdra<n>/ 13/ buyas/ 1÷2/ multjpljca 13/ buyas
 1÷2/ co<n>/ 35/ l<ibras> 19/ q<u><<i>>rates p<ar>tjr por/ 20/ val<e>n/ 24/ l<ibras>/ 3 q<u><<i>>rat<e>s/ 3/ g<ran><<o>>s/ 3÷10 de
-1/ grano g<u><<a>>rda q<ue>/ (12)[24]/ q<u><<i>>rat<e>s es/ 1/ lj<br><<a>>
-Ot<r><<o>>si [el] mjllar d<e>l oljo en pulla q<ue> es 40/ estar<e>s vale (^1) 3/ on(~)ças E 10/ tarin<e>s
+1/ grano g<u><<a>>rda q<ue>/ 12/ q<u><<i>>rat<e>s es/ 1/ lj<br><<a>>
+Ot<r><<o>>si mjllar d<e>l oljo en pulla q<ue> es 40/ estar<e>s vale (^1) 3/ on(~)ças E 10/ tarin<e>s
 q<u><<a>>nto valdra<n> los 29/ estar<e>s/ 1÷2/ multjpljca 29/ 1÷2/ co<n> 3/ onças 10/ tarin<e>s E faƽ los
 tarin<e>s ho<n>ças E la suma p<ar>te por 40/ E fallaras q<ue> avras a p<ar>tjr 98 o<n>ças 10
 tarin<e>s p<ar>te por/ 40/ de q<ue>le vjene 2 onças/ 13/ tarin<e>s 15 g<r><<a>>nos././ 30 tarin<e>s
@@ -482,7 +482,7 @@ faƽe<n>/ 1/ onça./.
 {IN2.} (o)[O]trosi el t<r><<o>>sell d<e>los paños en ma<<r>>sella es 60/ cañas E la caña es/ 8/
 palmos E aq<ue>ste t<r><<o>>sell val 54 l<ibr><<a>>s/ 16/ <sueldos> 4 d<ineros>/ q<u><<a>>nto valdra las 36 ca-
 ñas (2/) 1÷2/ multjplicalo enla man<e><<r>>a q<ue> avemos d<ic>ha enlo[s] q<u><<i>>ntar<e>s eso es/ 36/ [^1÷2] co<n>
-(34)[54] l<ibra>s 16/ <sueldos>/ 4 d<ineros> E ayu<n>talo todo en vno E la suma p<ar>te lo por 60/ E
+34 l<ibra>s 16/ <sueldos>/ 4 d<ineros> E ayu<n>talo todo en vno E la suma p<ar>te lo por 60/ E
 fallaras en s<um><<a>>/ 2000 l<ibr><<a>>s/ 16 <sueldos> 2 d<ineros> p(a)<ar>tjr por 60 vale<n>/ 33 l<ibr><<a>>s 6 <sueldos> 11 d<ineros> 7÷30
 {IN2.} (o)[O]t<r><<o>>si la caña d<e>l paño en pisa es/ 4/ braças E la caña val/ 12/ l<ibr><<a>>s/ 8
 <sueldos>/ 6/ d<ineros> q<u><<a>>nto valdra/ 1/ braça/ 1÷2/ multjpljca/ 1/ vegada/ 12/ l<ibras>/ 8/ <sueldos>/ 6/ d<ineros>
@@ -494,11 +494,11 @@ p<ar>te por 4/ E fallaras/ q<ue>le ujen<e>/ 4 l<ibras>/ 13/ <sueldos>/ 2/ d<iner
 ƽjnados/ 5/ l<ibras> E/ 16/ q<u><<i>>rates q<u><<a>>nto valdra<n>/ 3/ palmos/ 1÷2/ multjpljca
 3/ co<n>/ 5/ l<ibras> E/ 16/ q<u><<i>>rates E fas las ljbras q<u><<i>>rates pu<e>s toma la meytad de 5/
 l<ibras> 16/ q<u><<i>>rates ayu<n>talo todo en vno E faƽe<n>/ 19/ l<ibras>/ 20/ q<u><<i>>rates p<ar>te por/ 8 va-
-len/ 2/ l<ibras>/ 11/ q<u><<i>>rates [1÷2]
+len/ 2/ l<ibras>/ 11/ q<u><<i>>rates
 {IN2.} (o)[O]t<r><<o>>si la balla d<e>los fustan<e>s de 40/ pieças vale/ 53 l<ibras>/ 9/ <sueldos> q<u><<a>>nto valdra
 la/ 1/ pieça p<ar>te 53 l<ibras> & 9/ <sueldos> por/ 40/ vienele/ 1/ ljbra/ 6/ <sueldos>/ 8/ d<ineros>/ 7÷10
 {BLNK: about 8 lines left blank.}
-{IN2.} (A)[A]q<ue>sta rraƽo<n> Elas semejantes llama om(~)e la rrefersida por eso co-
+{IN2.} (a)[A]q<ue>sta rraƽo<n> Elas semejantes llama om(~)e la rrefersida por eso co-
 m<m>o y a q<u><<i>>ntal de q<u><<i>>ntal<e>s co<n> rrotol<e>s E co<n> onças o q<u><<a>>ntjdat de medidas
 o de algunas cosas a q<ue> sea puesto preçio co<n> alguna p<ar>te de aq<ue>lla cosa q<ue>
 no<n> sea entrega asi com<m>o sy om(~)e q<u><<i>>ere d<ineros> el q<u><<i>>ntal de/ 100/ rrotol<e>s
@@ -509,8 +509,8 @@ din<er>os <sueldos> E los/ <sueldos> ljbras faƽe<n>/ 66/ l<ibras>/ 18/ <sueldos
 8/ <sueldos> 9/ d<ineros> pu<e>s toma la meytad de/ 7/ l<ibras>/ 8/ <sueldos> 9 d<ineros> E ayu<n>talo todo en vno
 E faƽe<n> en suma 405/ l<ibras> 6/ <sueldos> 10/ d<ineros>/ 1÷2/ p<ar>te por/ 100/ viene<n>le 4 l<ibras>
 1/ <sueldo> 165÷200/ de 1/ di<ner><<o>> E tanto monta<n> 100 Rotal<e>s vale 7 l<ibr><<a>>s 8 <sueldos> 9 d<ineros> q<u><<a>>nto
-valdra 9 (o<n>ças) [quintales] 54 Retal<e>s/ 1÷2/ 9. q<u><<i>>ntal<e>s valen 66 li<br><<a>>s 18 <sueldos> 9/ d<ineros> 54 Re-
-tal<e>s/ 1÷2/ valen 4 libr<<a>>s/ 1. <sueldo> (10 d<ineros>) (^3)3__3÷4__10/. [de 1 dinero] su<m><<a>> por todo (17)[70] libr<<a>>s
+valdra 9 o<n>ças 54 Retal<e>s/ 1÷2/ 9. q<u><<i>>ntal<e>s valen 66 li<br><<a>>s 18 <sueldos> 9/ d<ineros> 54 Re-
+tal<e>s/ 1÷2/ valen 4 libr<<a>>s/ 1. <sueldo> 10 d<ineros> (^3)3__3÷4__10/. su<m><<a>> por todo 17 libr<<a>>s
 19 <sueldos> 9. d<ineros> 3__3÷4__10}
 [fol. 9r]
 {CB1.
@@ -522,34 +522,34 @@ tiplica 460 con 84 libras 12 <sueldos> 8 dj<neros> E faƽ los dj<neros> <sueldos
 libras E la suma p<ar>te por 1000 E gua<<r>>da la su Regla & fallaras q<ue>le
 viene 38 libr<<a>>s E 18 <sueldos> E 7 d<ineros>/ 2__3÷5__5/ E tanto valen las libras A-
 gora a( )yun(~)ta la suma delos mjllar<e>s Ala suma delas li<br><<a>>s son en(~) su<m><<a>>
-(806)[800] l<ibr><<a>>s [12 sueldos] 7 d<ineros>/ 2__3÷5__5/ E tanto mo<n>ta/. 1000 ljbras valen 84 libra?' & 12 <sueldos>
-8 d<ineros> q<u><<a>>nto valdran/ 9/ mjllar<e>s/ 46[0] l<ibr><<a>>s/ 9/ mjllar<e>s valen 761 l<ibr><<a>>s 14 <sueldos> 46[0] l<ibr><<a>>s
-valen 38 li<br><<a>>s 18 <sueldos> 7 d<ineros> [2__3÷5__5] suma q<ue> vale todo 800 libras. 12 <sueldos> 7 d<ineros>/ 2__3÷5__5/
+806 l<ibr><<a>>s 7 d<ineros>/ 2__3÷5__5/ E tanto mo<n>ta/. 1000 ljbras valen 84 libras & 12 <sueldos>
+8 d<ineros> q<u><<a>>nto valdran/ 9/ mjllar<e>s/ 46 l<ibr><<a>>s/ 9/ mjllar<e>s valen 761 l<ibr><<a>>s 14 <sueldos> 46 l<ibr><<a>>s
+valen 38 li<br><<a>>s 18 <sueldos> 7 d<ineros> suma q<ue> vale todo 800 libras. 12 <sueldos> 7 d<ineros>/ 2__3÷5__5/
 {IN3.} [O]trosi el mjlla<<r>> eso es 1000 li<br><<a>>s del oljo en bene[ç]ja(<<r>>) 40 mjeris E la meura
-es 25 li<br><<a>>s de oljo E aq<ue>ste mjlla<<r>> (^2)[^5]2 l<ibras> 12 <sueldos> q<u><<a>>nto mo<n>tara (8)[7] mj-
+es 25 li<br><<a>>s de oljo E aq<ue>ste mjlla<<r>> (^2)[^5]2 l<ibras> 12 <sueldos> q<u><<a>>nto mo<n>tara 8 mj-
 llar<e>s E 7 mjere(~)s (22)/ 1÷2/ Aq<ue>sta es la Regla E por saber q<u><<a>>nto
-mo<n>tara<n> (la 7 mjer<e>s entregas) [los 7 mjllares entregos] multiplica(~) 7 co<n> 52 li<br><<a>>s 12 <sueldos> faƽen 368 l<ibr><<a>>s
-4 <sueldos> tan(~)to valdran (las 7 mjer<e>s) [los 7 mjllares] E pu<e>s por sab<e>r q<u><<a>>nto valen las 7 mjer<e>s/ 1÷2/
+mo<n>tara<n> la 7 mjer<e>s entregas multiplica(<n>) 7 co<n> 52 li<br><<a>>s 12 <sueldos> faƽen 368 l<ibr><<a>>s
+4 <sueldos> tan(~)to valdran las 7 mjer<e>s E pu<e>s por sab<e>r q<u><<a>>nto valen las 7 mjer<e>s/ 1÷2/
 multiplica (^??) 7/ 1÷2/ con 52 l<ibr><<a>>s 12 <sueldos> faƽen 394 libr<<a>>s & 10 <sueldos> p<ar>te los
 por 40 mjer<e>s vale<n> 9 l<ibr><<a>>s 17 <sueldos> 3 d<ineros> E ta<n>to valen/. agora ayunta en vno 368
-l<ibr><<a>>s 4 <sueldos> con 9 l<ibr><<a>>s 17 <sueldos> 3 d<ineros> E tanto valen (las) [los 7 millares] 7 (^q<ue>) mjer<e>s [1÷2] E por aq<ue>sta Regla faras
-las semejant<e>s Raƽon<e>s // 1000 libr<<a>>s de oljo vale (54) [52] libras 12 <sueldos> q<u><<a>>nto val-
-dra<n> [7 mjllares] 7 mjer<e>s/ 1÷2/ 7/ mjlla[re]s vale<n> 368 l<ibr><<a>>s 4 <sueldos> 7 mjer<e>s/ 1÷2/ valen 9 l<ibr><<a>>s 17 <sueldos> 3 [*d<ineros>]
+l<ibr><<a>>s 4 <sueldos> con 9 l<ibr><<a>>s 17 <sueldos> 3 d<ineros> E tanto valen las 7 (^q<ue>) mjer<e>s E por aq<ue>sta Regla faras
+las semejant<e>s Raƽon<e>s // 1000 libr<<a>>s de oljo vale 54 libras 12 <sueldos> q<u><<a>>nto val-
+dra<n> 7 mjer<e>s/ 1÷2/ 7/ mjllas vale<n> 368 l<ibr><<a>>s 4 <sueldos> 7 mjer<e>s/ 1÷2/ valen 9 l<ibr><<a>>s 17 <sueldos> 3 [*d<ineros>]
 q<ue> vale todo 378 l<ibr><<a>>s 1 <sueldo> 3 d<ineros>
 {IN3.} [O]trosi vna pieça de paño q<ue> sea/ 7/ braças/ 1÷2/ vale (^??) 10 l<ibr><<a>>s q<u><<a>>nto valdra
 vna braça aq<u>esta es[ ]la Regla por tal q<ue> partas E multipliq<ue>s por en(~)t[*re]-
 gos 7/ 1÷2/ 10 multiplica/ 7/ co<n>/ 2/ junta .1. son/ 15/ ponlo apa<<r>>te & ot<r><<o>>si
-multiplica(~) 10 co<n> 2 son/ 20/ & asi fallaras q<ue> 15 braças vale<n>/ 20 libr<<a>>s
-[*&] agora amjnua 15 E 20 por egual<e>s ta<n>to com<m>o podras E pu<e>s lo [a]menua<<r>>
+multiplica(<n>) 10 co<n> 2 son/ 20/ & asi fallaras q<ue> 15 braças vale<n>/ 20 libr<<a>>s
+[*&] agora amjnua 15 E 20 por egual<e>s ta<n>to com<m>o podras E pu<e>s lo menua<<r>>
 por/ 1÷5/ E diras el 1÷5/ de 15 es 3 E el (^v) 1÷5 de 20 es 4 agora// 3 braças
 valen 4 li<br><<a>>s q<u><<a>>nto valdra vna braça/. multiplica vna vegada/ 4 <sueldos> a 4 l<ibr><<a>>s E p<ar>te
-las por 3 vale<n> .1. l<ibr><<a>> 6 <sueldos> 8 d<ineros> E ta<n>to vale .1. (l<ibr><<a>>) [braça]/. E por aq<ue>sta Regla
-faras las semeja<n>t<e>s Raƽon<e>s // 7 br<<a>><ça>s E media valen 10 libr<<a>>s q<u><<a>>nto valdra(~)
+las por 3 vale<n> .1. l<ibr><<a>> 6 <sueldos> 8 d<ineros> E ta<n>to vale .1. l<ibr><<a>>/. E por aq<ue>sta Regla
+faras las semeja<n>t<e>s Raƽon<e>s // 7 br<<a>><ça>s E media valen 10 libr<<a>>s q<u><<a>>nto valdra<n>
 .1. braça Redresa<<r>> E amenua<<r>> las 3 braças valen 4 li<br><<a>>s E p<ar>te por 4 li<br><<a>>s
 por 3 viene le .1. l<ibr><<a>> 6 <sueldos> 8 d<ineros>}
 [fol. 9v]
 {CB1.
-{IN3.} [O]trosi vna pieça(~) de paño q<ue> es 15 Cañas/ 1÷2/ vale 7 l<ibr><<a>>s 4 <sueldos> q<u><<a>>nto valdra<n> las
+{IN3.} [O]trosi vna pieça(<n>) de paño q<ue> es 15 Cañas/ 1÷2/ vale 7 l<ibr><<a>>s 4 <sueldos> q<u><<a>>nto valdra<n> las
 2/ Cañas 1÷4 aq<ue>sta es la Regla tu deu<e>s gua<<r>>dar (^que) 4 <sueldos> q<u><<a>>nta p<ar>te es
 de .1. l<ibr><<a>> E es el/ 1÷4/ onde seria<n> 7 l<ibr><<a>>s E 1÷5/ agora Redresa 15 Canas/ 1÷2/
 Con 7 l<ibr><<a>>s/ 1÷5 mult<i>pl<i>ca/ 15 por 2/ junta/ .1. q<ue> es sobr<e> .2/ E la suma por/ 5/
@@ -557,66 +557,66 @@ del ot<r><<o>> no<n>br<e> (^q<ue> es sobr<e> 5) fara<n> 155 Cañas/ . ot<r><<o>>
 es 7 l<ibr><<a>>s por 5 ju<n>ta .1. q<ue> es sobr<e>/ 5/ E la suma por/ 2/ del p<ri>m<er>o no<n>br<e> faƽe<n>/ 72/
 l<ibr><<a>>s E asi desq<ue> 155 Cañas vale<n> 72 l<ibr><<a>>s aq<ue>stos 2 no<n>br<e>s no<n> se puede<n> A( )-
 menuar por .1. Regla/ amos adoss porq<ue> diras sy 155 Cañas valen 72
-l<ibr><<a>>s q<u><<a>>nto valdran 2 Canas 1÷4/ multiplica 2 con 72 [pues toma el 1÷4 de 72] ayun(~)ta lo en vno
+l<ibr><<a>>s q<u><<a>>nto valdran 2 Canas 1÷4/ multiplica 2 con 72 ayun(~)ta lo en vno
 E faƽe<n> 162 li<br><<a>>s p<ar>te lo por 155 e[ ]gua<<r>>da la su Regla & viene le .1. l<ibr><<a>>
 E 10 d<ineros>/ 26÷31/ E tanto valen las doss Canas &/ 1÷4/
 ¶ (^suma 15 Cañas &// 1÷2/) ot<r><<o>>si en<e>l ma<<r>>co del oro vale el q<u><<i>>rate de oro 4 lib<ras> 8 <sueldos> & 4
 d<ineros> q<u><<a>>nto valdra .1. ma<<r>>co de oro q<ue> sea de 18 q<u><<i>>rat<e>s E .1. grano &/ 1÷2/ & 4 granos
 son .1. q<u><<i>>rate Aq<ue>sta es la Regla tu deu<e>s gua<<r>>dar .1. grano &/ 1÷2/ q<ue> pa<<r>>te es d<e>l
 q<u><<i>>rate Redresalo & fallaras q<ue> es/ 3÷8/ de .1. q<u><<i>>rate/ E pu<e>s diras si .1. q<u><<i>>rate vale
-4. li<br><<a>>s E 8 <sueldos> 4 d<ineros> q<u><<a>>nto valdra 18 q<u><<i>>rat<e>s/ 3÷8/ multiplica(~) por la Regla(~) d<e>los
-q<u><<i>>rat<e>s eso es 18 co<n> 4 li<br><<a>>s 8 <sueldos> 4 d<ineros> E pu<e>s toma los 3÷8 di 4 [libras]/ 8 [sueldos] (faƽe<n>) 4
-d<ineros> ayuntalo todo en(~) vno & faƽ( )en(~)[ ]l[a] suma 8(0)1 li<br><<a>>s 3 <sueldos> 1 (d<ineros>) [dinero]/ 1÷2/ p<ar>te lo
+4. li<br><<a>>s E 8 <sueldos> 4 d<ineros> q<u><<a>>nto valdra 18 q<u><<i>>rat<e>s/ 3÷8/ multiplica(<n>) por la Regla(<n>) d<e>los
+q<u><<i>>rat<e>s eso es 18 co<n> 4 li<br><<a>>s 8 <sueldos> 4 d<ineros> E pu<e>s toma los 3÷8 di 4 / 8 faƽe<n> 4
+d<ineros> ayuntalo todo en(~) vno & faƽ( )en(~)[ ]l[a] suma 801 li<br><<a>>s 3 <sueldos> 1 d<ineros>/ 1÷2/ p<ar>te lo
 por .1. vjene le todo eso es 8(0)1. li<br><<a>>s & 3 sueldos .1. d<iner><<o>>/ 1÷2/ & tanto vale el ma<<r>>co
 de 18 q<u><<i>>rat<e>s E .1. grano/ 1÷2/ /./ vn(~) q<u><<i>>rate vale 4 li<br><<a>>s 8 <sueldos> 4 d<ineros> q<u><<a>>nto
 valdra 18 q<u><<i>>rat<e>s/ / 3÷8/ multiplica 18/ 3÷8/ vegadas 4 l<ibr><<a>>s 8 <sueldos> 4 d<ineros> suma
 81 l<ibr><<a>>s 3 <sueldos> 1. d<iner><<o>>/ 1÷2/ & p<ar>te por .1. viene le todo/
 {IN3.} [E]l ma<<r>>co d<e>l oro vale en(~) valençia 84 l<ibr><<a>>s 8 <sueldos> 4 d<ineros> q<u><<a>>nto valdra en(~)
-suma 7 ma<<r>>cos/ 5/ (^vnq<ue>s) [^onças] 1 q<u><<a>>rter(~) 17 q<u><<i>><<r>>ates [1÷2] E segu<n>d q<ue> ya(~) Avemos
+suma 7 ma<<r>>cos/ 5/ (^vnq<ue>s) [^onças] 1 q<u><<a>>rter(~) 17 q<u><<i>><<r>>ates E segu<n>d q<ue> ya(<n>) Avemos
 d<ic>ho el ma<<r>>co es 8 <onças> en(~)la <onça> es 4 q<u><<a>>rtos & el q<u><<a>>rto es 36 q<u><<i>>rat<e>s
 Aq<ue>sta es la Regla tu porrnas[ ]las lib<r><<a>>s & los <sueldos> & los djn<er>os Asi 84 li<br><<a>>s/ 8__4÷20__12/
 E porrnas los ma<<r>>cos co<n> los sus Rotos Asy 7 ma<<r>>cos 5__1__17__1÷8__4__36__2 & diras
 pu<e>s vn(~) ma<<r>>co vale 84 li<br><<a>>s/ 8__4÷20__12/ q<u><<a>>nto valdra/ (^v) 7 m<arcos> 5__1__17__1÷/8/__4/__36/__2
 Agora Redresa .1. ma<<r>>co conlos (^otros) Rotos d<e>l su p<re>u eso es mult[i]plica vn(~)
-ma<<r>>co por 20 E la suma por 12 faƽen 24[0] ma<<r>>cos pu<e>s Redrasa las
+ma<<r>>co por 20 E la suma por 12 faƽen 24 ma<<r>>cos pu<e>s Redrasa las
 l<ibr><<a>>s por su v<er>ga & mult<i>plica 84 co<n> 20 E junta 8 E la suma por 12 ju<n>ta
 4 faƽe<n> 20260 li<br><<a>>s E asi as q<ue> 240/ ma<<r>>cos valen/ 20260/ agora amenua
 amos adoss los no<n>br<e>s Ata<n>to com<m>o puedas por vna Regla E pued<e>s lo amenua<<r>>
-por/ 1÷20/ con la/ 1÷20/ di 240 es 12 E la .1<<a>>. /1÷20/ [de] 20260/ es (13)1013 asi
-has q<ue> 12 ma<<r>>cos valen .(1033) [1013] li<br><<a>>s [multiplicalo con 7] E pon lo Ap<ar>te E pu<e>s toma 5 q<ue> es sobr<e> 8
+por/ 1÷20/ con la/ 1÷20/ di 240 es 12 E la .1<<a>>. /1÷20/ 20260/ es 131013 asi
+has q<ue> 12 ma<<r>>cos valen .1033 li<br><<a>>s E pon lo Ap<ar>te E pu<e>s toma 5 q<ue> es sobr<e> 8
 E mult<i>plicalo por 4/ ju<n>ta .1. & la suma por 36 ju[n]ta 17 E la suma po<<r>>/ 2/}
 [fol. 10r]
 {CB1.
 ju<n>ta .1. E pu<e>s la suma por el p<re>u delos 12 ma<<r>>cos Eso es por 10(^??)[^1]3 &
-faƽe<n> por todos 15671(^??)[^1]1 li<bra>s E [parte] por la colona don( )de toma<n> Regla 1__1__1__1÷4__8__8__9//
-E viene le (^s) 680 lib<r><<a>>s 3 <sueldos> 4 d<ineros> [35÷48] ayu<n>tados co[n]los 7091 libras q<ue>
-avras puestas Ap<ar>te [parte] por 12 viene le 647. libras E 11 <sueldos> 11 d<ineros>/ (1÷3) [227__576]/ & ta<n>to
-valen los 7 ma<<r>>cos E 5 ho<n>ças E 1 (q<u><<i>>rate) [quarter] & 17 (g<r><<a>>nos) [quirates] 1÷2/
+faƽe<n> por todos 15671(^??)[^1]1 li<bra>s E por la colona don( )de toma<n> Regla 1__1__1__1÷4__8__8__9//
+E viene le (^s) 680 lib<r><<a>>s 3 <sueldos> 4 d<ineros> ayu<n>tados co[n]los 7091 libras q<ue>
+avras puestas Ap<ar>te por 12 viene le 647. libras E 11 <sueldos> 11 d<ineros>/ 1÷3/ & ta<n>to
+valen los 7 ma<<r>>cos E 5 ho<n>ças E 1 q<u><<i>>rate & 17 g<r><<a>>nos 1÷2/
 si vn(~) ma<<r>>co vale 84 li<br><<a>>s/ 8__4÷20__12/ q<u><<a>>nto valdra<n> 7 ma<<r>>cos/ 5__1__17__1÷8__4__36__2/ Redresa[*los]
-12 ma<<r>>cos vale 1013 lib<r><<a>>s onde q<u><<a>>nto valdra<n> .7 ma<<r>>cos/ 5__1__17__1÷8__(3)[4]__36__2/ mult<i>plica
-7 co<n> 1013 [...] faƽe<n> 680 libras 3 <sueldos> 4 d<ineros> [...] apa<<r>>tjr en(~) 12 vienele 647 l<ibr><<a>>s
-11 <sueldos> 11 d<ineros>/ (1÷3)[227÷576]/ & es fecħa la Raƽon(~)
+12 ma<<r>>cos vale 1013 lib<r><<a>>s onde q<u><<a>>nto valdra<n> .7 ma<<r>>cos/ 5__1__17__1÷8__3__36__2/ mult<i>plica
+7 co<n> 1013 faƽe<n> 680 libras 3 <sueldos> 4 d<ineros> apa<<r>>tjr en(~) 12 vienele 647 l<ibr><<a>>s
+11 <sueldos> 11 d<ineros>/ 1÷3/ & es fecħa la Raƽon(~)
 {IN5.} [O]trosi .1. ma<<r>>co de oro vale 96 li<br><<a>>s/ 1÷2/ q<u><<a>>ntos ma<<r>>cos de oro Avras por 1232 l<ibr><<a>>s 1÷2
 mult<i>plica 96 por 2 ju<n>ta .1. faƽe<n> 193 pu<e>s mult[i]plica .1. ma<<r>>co por 2 faƽe<n>
-2 ma<<r>>cos [multiplical?] por 1232 1÷2/ E faƽen/ (9/) 2465 ma<<r>>cos p<ar>te los por 193
+2 ma<<r>>cos por 1232 1÷2/ E faƽen/ 9/ 2465 ma<<r>>cos p<ar>te los por 193
 vienele 12 ma<<r>>cos 6 ho<n>[*ç]as &/ 25 q<u><<i>>rat<e>s E/ 71÷193/ de .1. q<u><<i>>rate & ta<n>tos
 ma<<r>>cos avras por 1232 l<ibr><<a>>s/ 1÷2/ [??]
 si noue<n>ta & seys li<br><<a>>s/ 1÷2/ valen vn(~) ma<<r>>co las .193 li<br><<a>>s valdra<n> (^0) 2 ma<<r>>cos ond<e> mul-
 tiplica .2. ma<<r>>cos por/ 1232/ 1÷2/ & faƽen 2465 ma<<r>>cos pa<<r>>te los por
-.193. viene le .12. ma<<r>>cos .6. ho<n>ças 25 q<u><<i>>r<a>t<e>s/ 7/__(2)[1]/÷193/
+.193. viene le .12. ma<<r>>cos .6. ho<n>ças 25 q<u><<i>>r<a>t<e>s/ 7/__2/÷193/
 ¶ sy vn(~) ma<<r>>co de oro q<ue> sea de ley de 1(^3)[^7] q<u><<i>>rat<e>s &/ 2/ granos/ 1÷2/ vale<n>/ 72 l<ibr><<a>>s
 10 <sueldos> q<u><<a>>nto valdria .1. ma<<r>>co de oro q<ue> sea de ley de/ 21/ q<u><<i>>rat<e>s .1. grano/ 1÷2/
 aq<ue>sta es la Regla tu po<n> los q<u><<i>>rat<e>s co<n>los sus Rotos asi q<u><<i>>rat<e>s 17/ 1÷2/
-(22) [72]. li<br><<a>>s/ 1÷2/ & q<u><<i>>rat<e>s .21./ 1__1÷4__2/ E multiplica(~) 17. por 4 & ju<n>ta/ 2/ & la su<m><<a>>
+22. li<br><<a>>s/ 1÷2/ & q<u><<i>>rat<e>s .21./ 1__1÷4__2/ E multiplica(<n>) 17. por 4 & ju<n>ta/ 2/ & la su<m><<a>>
 por/ 2/ ju<n>ta .1. pu<e>s la suma por los Rotos delas lib<r><<a>>s eso es por/ 2/
 & faƽe<n>/ 282 q<u><<i>>rat<e>s & ponlo ap<ar>te & ot<r><<o>>sy (n)[m]ult<i>pli[c]a las li<br><<a>>s por los
 sus Rotos: eso es 72 por 2 ju<n>ta (^2) .1. E pu<e>s la su<m><<a>> por la v<er>ga
 d<e>los q<u><<i>>rat[e]s eso es por/ 2/ & la su<m><<a>> por 4 & faƽe<n> (^100)/ 1160/ libras
-& asi diras q<ue> 282 q<u><<i>>rat<e>s vale<n> 1[1]60/ libras Amenua amos adoss
+& asi diras q<ue> 282 q<u><<i>>rat<e>s vale<n> 160/ libras Amenua amos a[ ]doss
 los no<n>br<e>s Ata<n>to com<m>o podras por egual<e>s Reglas(~) E puede<n>
 se amenuar por/ 1÷2/ & la/ 1÷2/ de/ 282/ es/ 141/ la/ 1÷2/ de/ (^10)/ 1160/
 es/ 580/ &/ asi finca q<ue>/ 141/ q<u><<i>>rat<e>s valen/ 580/ libr<<a>>s ond<e> q<u><<a>>nto
-valdra<n>/ 21/ q<u><<i>>rat<e>s &/ 1__1÷4__2/ multiplica(~) 21 por/ 580/ faƽe<n>/ 12180/ libr<<a>>s
+valdra<n>/ 21/ q<u><<i>>rat<e>s &/ 1__1÷4__2/ multiplica(<n>) 21 por/ 580/ faƽe<n>/ 12180/ libr<<a>>s
 & po<n>lo Ap<ar>te & pu<e>s toma .1. q<ue> es sobr<e> .4. E mult<i>plicalo por/ 2/ ju<n>ta/ .1.}
 [fol. 10v]
 {CB1.
@@ -624,28 +624,28 @@ E faƽen .3. aq<ue>ste 3 mult<i>plica por 580 li<br><<a>>s faƽen 1740 li<br><<a
 2. Rotos q<ue> son sola v<er>ga eso es por .4. E por 2 q<ue> es ta<n>to com<m>o pa<<r>>tjr
 por .8. & valen .217. li<br><<a>>s &/ 10/ <sueldos> & ayu<n>talas co<n>las 12180 li<br><<a>>s & faƽe<n>
 en(~) su<m><<a>>/ 12397/ li<br><<a>>s 10 <sueldos> & pa<<r>>te los por 141. E g<u><<a>>rdala su Regla
-q<ue> es/ 1__1÷3__47/ & viene le 87 lib<r><<a>>s 18 <sueldos> (4 [^d<iner><<o>>]) [6 dineros]/ (12)[6]÷47/ de .1. di<ner><<o>> & ta<n>to valdra
-el ma<<r>>co de 21 q<u><<i>>rat<e>s/ 1__1÷4__2/ & por aq<ue>sta Regla(~) faras las semeja<n>t<e>s Raƽo<ne>s/
-si/ 17 q<u><<i>>rates (1)[2]__1÷4__2/ v(e)[a]le<n> 72/ l<ibr><<a>>s/ 1÷2/ rredrasa & amjnuat los/ 141/ q<u><<i>>rates vale<n>/ 580/ l<ibr><<a>>s
-onde q<u><<a>>nto valdra<n> los/ 12/ q<u><<i>>rates/ (1__1÷4__2) [11÷42]/ multjpljca/ 12/ vegadas/ 580/ faƽe<n>/ 6960/ l<ibras>
+q<ue> es/ 1__1÷3__47/ & viene le 87 lib<r><<a>>s 18 <sueldos> 4 [^d<iner><<o>>]/ 12÷47/ de .1. di<ner><<o>> & ta<n>to valdra
+el ma<<r>>co de 21 q<u><<i>>rat<e>s/ 1__1÷4__2/ & por aq<ue>sta Regla faras las semeja<n>t<e>s Raƽo<ne>s/
+si/ 17 q<u><<i>>rates 1__1÷4__2/ v(e)[a]le<n> 72/ l<ibr><<a>>s/ 1÷2/ rredrasa & amjnuat los/ 141/ q<u><<i>>rates vale<n>/ 580/ l<ibr><<a>>s
+onde q<u><<a>>nto valdra<n> los/ 12/ q<u><<i>>rates/ 1__1÷4__2/ multjpljca/ 12/ vegadas/ 580/ faƽe<n>/ 6960/ l<ibras>
 ot<r><<o>>sy multjpljca/ 11÷42/ co<n>/ 580/ faƽe<n>/ 151/ 38÷42/ mo<n>tan todos/ 7111/ 19÷21/ (^q<ue> son)
-(^50/ l<ibras>) p<ar>te por/ 141/ vjenele/ 50/ l<ibras> (& 1÷2)/ (18/ <sueldos> 4/ d<ineros>/ 12÷47) [8 sueldos 7 dineros]/
+(^50/ l<ibras>) p<ar>te por/ 141/ vjenele/ 50/ l<ibras> (& 1÷2)/ 18/ <sueldos> 4/ d<ineros>/ 12÷47/
 {IN2.} [E]n Acre se ve<n>de la seda A rrotol sotjl q<ue> es/ 12/ onças/ & la onça/ es/ 60/ adaremes
-E vn rrotol sotil vale/ (12) [21]/ bes(e)antes/ 1÷2/ q<u><<a>>nto valdra<n>/ 32/ rrotol<e>s/ 5/ onças/ 21
+E vn rrotol sotil vale/ 12/ bes(e)antes/ 1÷2/ q<u><<a>>nto valdra<n>/ 32/ rrotol<e>s/ 5/ onças/ 21
 adarahem<e>s/ 1÷2/ la rregla es senbla<n>te aq<ue>lla q<ue> avemos dicħa enlos capitolos d<e>los ma<<r>>cos
-tu porrnas/ 1/ rrotol val/ 21/ besant<e>s/ 1÷2/ q<u><<a>>nto valdra<n>/ 32/ rrotal<e>s/ 5__(12)[21]__1÷12__60__2/ m(o)[u]ltipljca
+tu porrnas/ 1/ rrotol val/ 21/ besant<e>s/ 1÷2/ q<u><<a>>nto valdra<n>/ 32/ rrotal<e>s/ 5__12__1÷12__60__2/ moltipljca
 1/ R<oto>l por/ 2/ d<e>l segu<n>do no<n>br<e> faƽe<n>/ 2/ R<oto>l<e>s pue(~)s multipljca/ 21/ besantes por/ 2/
 ju<n>ta/ 1/ faƽe<n>/ 43/ besant<e>s asy as q<ue>/ 2/ rrotal<e>s vale<n>/ 43/ besant<e>s onde q<u><<a>>nto va[l]dra<n>
-32/ R<oto>l<e>s E 5__21__1÷12__60__2/ multipljca/ (42) [43]/ besant<e>s por/ 32/ faƽe<n>/ (1344) [1376]/ besant<e>s E pu<e>s
+32/ R<oto>l<e>s E 5__21__1÷12__60__2/ multipljca/ 42/ besant<e>s por/ 32/ faƽe<n>/ 1344/ besant<e>s E pu<e>s
 toma/ 5/ q<ue> es sobr<e>/ 12/ & multjpljcalo por/ 60/ ju<n>ta/ 21/ & la suma por/ 2/ ju<n>ta/ 1/
 faƽe<n>/ 643/ & aq<ue>stos/ 643/ se q<u><<i>>eren multjpljcar por/ 43/ besant<e>s E sy pued<e>s
 amjnuar los/ 2/ no<n>br<e>s faƽlo/ sy no<n> multjpljca el/ 1/ no<n>br<e> por el otro faƽe<n> 27649/
 besant<e>s & deues los p(a)<ar>tjr p(or)<or> los rrotos q<ue> son sola verga eso es por/ 12/ & por/ 60/
 E por/ 2/ & por la coloña/ onde toma rregla q<ue> es/ 1__1__1__1÷10__9__8__2/ E vjenele/ 19/ b<esantes>
-4/ q<u><<i>>rat<e>s/ 3/ g<r><<a>>nos [4÷15]/ ayu<n>ta los [^co<n>]/ (1344) [1376]/ q<ue> aujas puesto ap<ar>te & faƽe<n>/ (1363) [1395]/ besant<e>s
-E 4/ q<u><<i>>rates 3/ g<r><<a>>nos [4÷15] p<ar>te los por/ 2/ vjen<e>le (681) [697]/ (^q<u><<i>>rat<e>s/ 1) besant<e>s/ 14 q<u><<i>>rat<e>s/ 1/ g<r><<a>>no
-(1÷2) [19÷30]/
-{IN2.} [O]trosi el Rotol grueso de acre pesa en Acre/ 6 l<ibr><<a>>s E 30 asages E [la]
+4/ q<u><<i>>rat<e>s/ 3/ g<r><<a>>nos/ ayu<n>ta los [^co<n>]/ 1344/ q<ue> aujas puesto ap<ar>te & faƽe<n>/ 1363/ besant<e>s
+E 4/ q<u><<i>>rates 3/ g<r><<a>>nos p<ar>te los por/ 2/ vjen<e>le 681/ (^q<u><<i>>rat<e>s/ 1) besant<e>s/ 14 q<u><<i>>rat<e>s/ 1/ g<r><<a>>no
+1÷2/
+{IN2.} [O]trosi el Rotol grueso de acre pesa en Acre/ 6 l<ibr><<a>>s E 30 asages E
 ljbra pesa/ 79/ Asag<e>s E el asag pesa 24/ q<u><<i>>rates E el q<u><<i>>rate pesa 4/
 granos onde/ 54/ rrotol<e>s/ 1÷2/ q<u><<a>>ntas l<ibra>s son E q<u><<a>>ntos asag<e>s & q<u><<a>>ntos q<u><<i>>rates}
 [fol. 11r]
@@ -654,13 +654,13 @@ E q<u><<a>>ntos granos Aq<ue>sta es la rregla tu porrnas/ 1/ R<oto>l es/ 6 l<ibr
 54 R<oto>l<e>s/ 1÷2/ multjpljca/ 1 rrotol co<n>/ 79 R<oto>l<e>s (^??) faƽe<n> 79/ pues multjpljca 6 l<ibr><<a>>s
 co<n>/ 79/ ju<n>ta/ 30/ faƽe<n>/ 504/ (^ju<n>ta en vno) asy avras q<ue> 79 R<oto>l faƽe<n>/ 504/ l<ibr><<a>>s
 pu<e>s multjpljca 504/ l<ibr><<a>>s co<n>/ 54/ 1÷2/ faƽe<n>/ 27468/ p<ar>telo por 79/ vjene<n> 3[*47]
-l<ibr><<a>>s E 55/ Asag[e]s E ta<n>to faƽe<n> los/ 54/ rrotol<e>s/ 1÷2/
+l<ibr><<a>>s E 55/ Asags E ta<n>to faƽe<n> los/ 54/ rrotol<e>s/ 1÷2/
 Ot<r><<o>>si en acre se ve<n>de el girofle e(n)las cubebes E enlas espeçierias sotjlj(~)s
 de (de de) menes E (^??) aq<ue>stas menes se pesan a Rotol<e>s sotil<e>s q<ue> es 12/ o<n>ças
 E la ho<n>ça es/ 60/ adarhames &/ 1/ R<oto>l E/ 1/ ho<n>ça pesan/ 3/ men<e>s es asaber/
-(59) [57]/ rrotol<e>s/ 5/ honças/. 21/ adarhames/ 1÷2 q<u><<a>>ntas menas so[n] & q<u><<a>>ntas honças
+59/ rrotol<e>s/ 5/ honças/. 21/ adarhames/ 1÷2 q<u><<a>>ntas menas so[n] & q<u><<a>>ntas honças
 E q<u><<a>>ntas adarham<e>s Aq<ue>sta es la Regla tu porrnas 1/ R<oto>l 1÷12/ q<ue> es 3/ men<e>s
-q<ue> s<er>an/ 57/ R<oto>l/ 5__(12)[21]__1÷12__60__2/ mutjpljca/ 1/ por/ 12/ ju<n>ta [1] s<er>an/ 13/ R<oto>l pu<e>s mu-
+q<ue> s<er>an/ 57/ R<oto>l/ 5__12__1÷12__60__2/ mutjpljca/ 1/ por/ 12/ ju<n>ta s<er>an/ 13/ R<oto>l pu<e>s mu[l]-
 typljca/ 3/ menes por/ 12/ faƽe<n>/ 36/ men<e>s E asi as q<ue> (q<ue>)/ 13/ Rotol<e>s faƽe<n> 36
 men<e>s pu<e>s mutjpljca/ 57/ (^p) por/ 36/ men<e>s faƽe<n> 2052/ men<e>s & po<n>lo aparte
 ot<r><<o>>si (^m) toma/ 5/ q<ue> es sobr<e>/ 12/ & mutjpljcalo por/ 60/ ju<n>ta 21 E la suma por
@@ -668,15 +668,15 @@ ot<r><<o>>si (^m) toma/ 5/ q<ue> es sobr<e>/ 12/ & mutjpljcalo por/ 60/ ju<n>ta 
 23148/ men<e>s E deues las p(a)<ar>tir por los q<ue> son solas v(e)<er>gas d<e>los/ 57 R<oto>l[es]
 Eso es por/ 12/ & por/ 60/ & por/ 2/ o por la coloñja q<ue> los Rotos toma<n> rre-
 gla E amjnua los no<n>br<e>s ta<n>to com<m>o podras ant<e>s q<ue> p<ar>tas E fallaras q<ue>
-finca<n> a[ ]p<ar>tir/ 643/ menes por/ 1__1÷4__10/ E vjenele/ 16/ menes/ (1/ onça/) (9) [54]/ ada<<r>>-
-ham<e>s/ (1÷2/) ayu<n>talo co<n>los 2052/ men<e>s q<ue> avjes puesto ap<ar>te E faƽe<n>
-2068/ men<e>s/ (1/ ho<n>ça) (9) [54]/ adarham<e>s/ (1÷2/) p<ar>telo por/ 13/ vjenele/ 159/ men<e>s/ (2/ o<n>ças)
-(sotiles/) (1/ adarhame/ 1÷2) [59 adarhames 7÷13]/ E ata<n>to faƽe<n> los/ 57/ Rotol<e>s/ & 5/ onças & 21/ ada<<r>>h[*ames]
+finca<n> a[ ]p<ar>tir/ 643/ menes por/ 1__1÷4__10/ E vjenele/ 16/ menes/ 1/ onça/ 9/ ada<<r>>-
+ham<e>s/ 1÷2/ ayu<n>talo co<n>los 2052/ men<e>s q<ue> avjes puesto ap<ar>te E faƽe<n>
+2068/ men<e>s/ 1/ ho<n>ça 9 54/ adarham<e>s/ 1÷2/ p<ar>telo por/ 13/ vjenele/ 159/ men<e>s/ 2/ o<n>ças
+sotiles/ 1/ adarhame/ 1÷2/ E ata<n>to faƽe<n> los/ 57/ Rotol<e>s/ & 5/ onças & 21/ ada<<r>>h[*ames]
 1÷2/
 sum<<a>> 1/ R<oto>l/ 1÷12/ de R<oto>l es/ 3/ men<e>s Redresat los/ 13/ R<oto>l<e>s so<n>/ 36 men<e>s o<n>de q<u><<a>>nto
-seria<n> 57 R<oto>l<e>s/ (1)[5]__21__1÷12/__60/__2/ mutipljcat/ 57/ co<n>/ 36/ men<e>s faƽe<n> 2052 men<e>s
-ot<r><<o>>si/ 5__21/__1÷12/__60/__2/ co<n> 36/ men<e>s faƽe<n>/ 16/ men<e>s (1/ o<n>ça/) (9) [54]/ adarham<e>s/ (1÷2/) s<um><<a>> 2068
-men<e>s/ (1/ o<n>ça) (9) [54]/ ada<<r>>m<e>s/ (1÷2/) p<ar>tir por/ 13/ vjenel<e> 159 men<e>s (2/) (^ada<<r>>ham<e>s) (o<n>ças) (1/ adarhame 1÷2) [59 adarhames 7÷13]}
+seria<n> 57 R<oto>l<e>s/ 1__21__1÷12/__60/__2/ mutipljcat/ 57/ co<n>/ 36/ men<e>s faƽe<n> 2052 men<e>s
+ot<r><<o>>si/ 5__21/__1÷12/__60/__2/ co<n> 36/ men<e>s faƽe<n>/ 16/ men<e>s 1/ o<n>ça/ 9/ adarham<e>s/ 1÷2/ s<um><<a>> 2068
+men<e>s/ 1/ o<n>ça 9/ ada<<r>>m<e>s/ 1÷2/ p<ar>tir por/ 13/ vjenel<e> 159 men<e>s 2/ (^ada<<r>>ham<e>s) o<n>ças 1/ adarhame 1÷2}
 [fol. 11v]
 {CB1.
 {IN2.} [S]y/ 12/ jaq<ue>ses vale<n>/ 21/ barçjlon<e>s<es> E/ si/ 12/ ba<<r>>çiloneses vale<n>/ 17/ mal-
@@ -696,14 +696,14 @@ E por aq<ue>sta Regla faras delas semejant<e>s Raƽon<e>s
 {=DIAG.
 {RUB. jaq<ue>ses barçiloneses malgujrses}
 Redrasat & amjnuat los/ 48/ jaq<ue>ses vale<n>/ 119/ malgujrses onde q[ua]nto valdra<n>/ 19/
-(^??) (margujrses) [jaqueses] mutjpljca/ 19/ co<n>/ 119/ faƽe<n> 2261/ p<ar>te por 48 vjenele/ 47/ 5÷48}
+(^??) margujrses mutjpljca/ 19/ co<n>/ 119/ faƽe<n> 2261/ p<ar>te por 48 vjenele/ 47/ 5÷48}
 {IN2.} (o)[O]trosi si/ 12/ jaq<ue>ses vale<n> de ba<<r>>çiloneses/ 21/ (^1)1÷(^1)3/ E sy 15/ & 1÷6/ de ba<<r>>çilon<e>s<es> vale<n>
 de malgujrses/ 17/ 1÷4/ de( )ma<n>do q<u><<a>>ntos malgujrses avre por/ 19/ jaq<ue>ses/ 1÷2/
 Aq<ue>sta es la Regla semejant<e> ala ot<r><<a>> sobr<e> dicħa multipljca/ 12/ jaq<ue>ses por
 15/ 1÷6/ de barçiloneses & faƽe<n>/ 182/ jaq<ue>ses po<n>los solos jaq<ue>ses E por la colona ot<r><<o>>
 sy multjpljca/ 17/ 1÷4/ de (^malgal) malgujrses por/ 21/ 1÷3/ de ba<<r>>çiloneses E faƽe<n>
-368/ malgujrses As [^agora] q<ue>/ 182/ jaq<ue>ses/ (E) [valen]/ 36[8]/ malgujrses onde q<u><<a>>nto valdra<n> los
-19 1÷2/ jaq<ue>ses q<ue> q<u><<i>>eres saber multjpljca/ 368/ co<n>/ 19/ 1÷2/ E faƽe<n>/ 7176/ E [parte] por 182
+368/ malgujrses As [^agora] q<ue>/ 182/ jaq<ue>ses/ E/ 36/ malgujrses onde q<u><<a>>nto valdra<n> los
+19 1÷2/ jaq<ue>ses q<ue> q<u><<i>>eres saber multjpljca/ 368/ co<n>/ 19/ 1÷2/ E faƽe<n>/ 7176/ E por 182
 E amjnua amos Ados los no<n>br<e>s por egual<e>s rreglas eso q<ue> podras E pu<e>s p<ar>te
 E g<u><<a>>rda la Regla d<e>l p<ar>tidor E final me<n>te vjenel<e>/ 39/ 5__4÷13__7/ & ta<n>tos mal-
 gujrses valdran los jaq<ue>ses eso es 19/ 1÷2/ jaq<ue>ses E por aq<ue>sta rregla faras las ot<r><<a>>s}
@@ -713,7 +713,7 @@ ot<r><<o>>si/ 12/ malgujrses(~) vale<n>/ 13/ 1÷2/ de torrneses E 10/ torrneses 
 de genoujs<es> E/ 7/ 1÷4/ de genoujs<es> vale<n>/ 18/ pjsanjn<e>s de( )ma<n>do q<u><<a>>ntos pisanjn<e>s
 Aure por 5/ l<ibr><<a>>s/ 7/ <sueldos> 5 d<ineros> de malgujrses(~) Aq<ue>sta es la rregla semejante
 ala sobr<e> d<ic>ha ordena asi com<m>o se mueve e<n>la casa q<ue> es so aq<ue>ste capitolo eso
-es malgujrses(~) enposi torrn<e>s<es> & genoujs<es> e( )so [es] genoujs<es> pisantes por si e mutiplj-
+es malgujrses(~) en posi torrn<e>s<es> & genoujs<es> e( )so genoujs<es> pisantes por si e mutiplj-
 ca/ 12/ por/ 10/ e la suma por (^syete &)/ 7/ 1÷4 faƽe<n>/ 870/ malgujrses e aq<ue>ste
 sera coloñja pu<e>s multjpljca/ 18/ pisant<e>s por/ 12/ 1÷3 e la suma por/ 13 1÷2 se-
 ra<n>/ 2997/ pjsant<e>s agora as q<ue> 870/ malgujrses vale<n>/ 2997/ pisanjn<e>s A-
@@ -724,17 +724,17 @@ menua amos ados los no<n>bres por egual<e>s (^no<n>br<e>s) rreglas E fincara<n> 
 6 d<ineros> 111÷290/ de/ 1/ di<ner><<o>> E tantos pisanjn<e>s valdra<n> las/ 5/ l<ibr><<a>>s 7 <sueldos>/ 5/ d<ineros> de
 malgujrses
 {IN2.} (o)[O]trosi 19/ <sueldos> 7 d<ineros> ba<<r>>çiloneses vale<n>/ 20 <sueldos> 7 d<ineros> de torrneses q<u><<a>>nto
-[valdran] 100 (d<ineros>) [libras] ba<<r>>çiloneses/ Aq<ue>sta es la rregla tu porrnas/ 19__7÷20__12 de [libra]
-de ba<<r>>çiloneses vale(~) de torrneses/ 1/ l<ibr><<a>> 0__7÷20/__12 rredrasaras el/ 1/ & el ot<r><<o>> E
+100 d<ineros> ba<<r>>çiloneses/ Aq<ue>sta es la rregla tu porrnas/ 19__7÷20__12 de
+de ba<<r>>çiloneses vale(<n>) de torrneses/ 1/ l<ibr><<a>> 0__7÷20/__12 rredrasaras el/ 1/ & el ot<r><<o>> E
 mutipljca por los/ 19/ ba<<r>>çilon<e>s<es> q<ue> es sobr<e>/ 20/ por/ 12/ ju<n>ta 7 faƽe<n> 235/
 ot<r><<o>>si por los torrn<e>ses multjpljca/ 1. l<ibr><<a>> por/ 20/ E la suma por/ 12/ ju<n>ta 7
-faƽe<n> 247/ torrn<e>s<es> E asi as q<ue> 235/ barçiloneses vale<n>/ (244) [247]/ torrn<e>ses
+faƽe<n> 247/ torrn<e>s<es> E asi as q<ue> 235/ barçiloneses vale<n>/ 244/ torrn<e>ses
 onde q<u><<a>>nto valdra<n> 100/ l<ibr><<a>>s de ba<<r>>çilon<e>ses multjpljca/ 247/ por 100/ faƽe<n>
 24700/ l<ibr><<a>>s/ ap<ar>tjr por/ 235. E antes q<ue> p(a)<ar>tas amjnua amos ados los
-no<n>br<e>s eso q<ue> podras & final me<n>te fincara<n> ap(a)<ar>tjr/ 494[0]/ l<ibr><<a>>s por 47/ vjen<e>le
-105/ l<ibr><<a>>s 2 <sueldos> 1/ di<ner><<o>>/ 25÷47/ de di<ner><<o>> & tantos torrnes[es] valdra<n> las 100 l<ibr><<a>>s de ba<<r>>çilo-
+no<n>br<e>s eso q<ue> podras & final me<n>te fincara<n> ap(a)<ar>tjr/ 494/ l<ibr><<a>>s por 47/ vjen<e>le
+105/ l<ibr><<a>>s 2 <sueldos> 1/ di<ner><<o>>/ 25÷47/ de di<ner><<o>> & tantos torrnes valdra<n> las 100 l<ibr><<a>>s de ba<<r>>çilo-
 neses
-{IN2.} (o)[O]t<r><<o>>si si .3/ ba<<r>>çiloneses 1÷2/ vale<n> 5/ torrn<e>ses/ 1÷4/ [quanto valdran] 52 l<ibr><<a>>s [1]4 <sueldos> 6 d<ineros> de
+{IN2.} (o)[O]t<r><<o>>si si .3/ ba<<r>>çiloneses 1÷2/ vale<n> 5/ torrn<e>ses/ 1÷4/ 52 l<ibr><<a>>s 4 <sueldos> 6 d<ineros> de
 ba<<r>>çiloneses Aq<ue>sta es la rregla tu rredrasaras/ 3. ba<<r>>çilon<e>ses 1÷2 co<n> 5
 torrneses & q<u><<a>>rto & multjpljca/ 3. por .2. ju<n>ta .1. e la suma por 4 d<e>l
 segu<n>do no<n>bre faƽe<n> .28./ ba<<r>>çiloneses ot<r><<o>>si mutipljca 5 torrn<e>ses por}
@@ -743,12 +743,12 @@ segu<n>do no<n>bre faƽe<n> .28./ ba<<r>>çiloneses ot<r><<o>>si mutipljca 5 tor
 4 ju<n>ta/ 1. e la suma por .2/ del p<r><<i>>mer no<n>br<e> faƽe<n> .42 torrn<e>ses E
 asi as q<ue> (^2) 28 ba<<r>>çiloneses vale<n> 42. torrneses agora amjnua amos
 Ados los no<n>bres tanto com<m>o podras por .1. rregla & final me<n>te fallaras
-q<ue> .2/ ba<<r>>çiloneses vale<n> .3/ torrneses E po<n>lo e<n> l<ibr><<a>>s (^o~) o e<n> <sueldos> o e<n> d<ineros> o<n>de
+q<ue> .2/ ba<<r>>çiloneses vale<n> .3/ torrneses E po<n>lo e<n> l<ibr><<a>>s (^o<n>) o e<n> <sueldos> o e<n> d<ineros> o<n>de
 Aq<ue>sta Raƽo<n> digas si .2/ l<ibr><<a>>s de barch<inona> vale<n> 3/ de torrneses q<u><<a>>nto valdra<n>
 52 l<ibra>s 14 <sueldos> 6 d<ineros> E po<n>las asi por rraƽo<n> d<e>l mutjpljcar 52/ l<ibra>s 14__6÷20__12/ e
 multjpljca .3/ por 52/ faƽe<n>/ 156/ E po<n>los ap<ar>te E toma/ 14/ q<ue> es sobr<e>
-([^14 q<ue> es sobr<e>]) 20 mutjpljcalo por/ 12/ ju<n>ta/ 6/ faƽe<n>/ (^??) [^174]/ aq<ue>ste (^??) [^174] por 3 l<ibr><<a>>s fa-
-ƽen (^??) [^522]/ l<ibra>s & deues las p(a)<ar>tjr por los rrotos q<ue> son solas ve<<r>>gas eso
+([^14 q<ue> es sobr<e>]) 20 mutjpljcalo por/ 12/ ju<n>ta/ 6/ faƽe<n>/ (^??)[^174]/ aq<ue>ste (^??)[^174] por 3 l<ibr><<a>>s fa-
+ƽen (^??)[^522]/ l<ibra>s & deues las p(a)<ar>tjr por los rrotos q<ue> son solas ve<<r>>gas eso
 es por/ 20/ & por 12/ o por la colona o<n>de los rrotos toma<n> rregla & antes q<ue>
 p<ar>tas amjnua los no<n>br<e>s eso q<ue> podras final me[n]te fallaras q<ue> fincara<n> ap<ar>tjr
 87 l<ibra>s por/ 40/ q<ue>le ujen<e>/ 2/ l<ibra>s/ 3/ <sueldos> 6 d<ineros> ayu<n>talos co<n> las/ 156/ l<ibra>s q<ue>
@@ -764,7 +764,7 @@ Amos ados los no<n>br<e>s tanto com<m>o podras E final me<n>te fallaras q<ue> te
 324 l<ibra>s[ ]por/ 5 & vale<n> 64/ l<ibr><<a>>s/ 4÷5 de lj<br><<a>> de besant<e> Ata<n>to cuesta la carga E pues por
 faƽe<<r>> 35 <sueldos> eso es/ 1. l<ibr><<a>>./ 15/ <sueldos> de besant<e> mutjpljca/ 64 co<n>/ 1/ lj<br><<a>> E so<n>/ 64/
 l<ibra>s pues por los 10 <sueldos> tomaras la meytad de 64/ q<ue> es/ 32/ pues por los 5/ <sueldos> to-
-maras el/ 1÷4/ de/ 64/ q<u>es/ 16/ (<sueldos>) [ljbras] pu<e>s por los/ 4÷5/ d<e>l besant<e> tomaras los 4÷5
+maras el/ 1÷4/ de/ 64/ q<u>es/ 16/ <sueldos> pu<e>s por los/ 4÷5/ d<e>l besant<e> tomaras los 4÷5
 de 35 <sueldos> q<ue> son/ 1. lj<br><<a>>/ 8 <sueldos> Agora ayu<n>ta en vno 64 l<ibr><<a>>s & 32 l<ibra>s & 16 l<ibr><<a>>s
 E 1. l<ibr><<a>> & 8/ <sueldos> E faƽen en suma 113/ l<ibr><<a>>s & 8 <sueldos> E tanto q<ue>rra vender la ca<<r>>-
 ga en ven(~)eçia}
@@ -772,7 +772,7 @@ ga en ven(~)eçia}
 {CB1.
 {IN2.} [O]trosi si vn om(~)e a co<m>prado trigo en seçilja a[ ]rr(o)[a]ƽo<n> de/ 13 tarin<e>s la sa[*lma]
 E lo ljeua en ven(~)eçia q<ue>l faga d<e>la onça de siçil[*j]a 10/ l<ibra>s 9 <sueldos> 5 [*d<ineros> e la]
-salma de siçilja en ven(~)eçia es/ 4 estar<e>s/ (^1÷4) (1÷2) [1÷4] Aq<ue>sta es la Regla tu[ ]lo
+salma de siçilja en ven(~)eçia es/ 4 estar<e>s/ (^1÷4) 1÷2 Aq<ue>sta es la Regla tu[ ]lo
 pued<e>s faƽ<e><<r>> por la Regla q<ue> as dicħo en<e>l ot<r><<o>> capit<o>lo suso esc<ri>pto d<e>l q<u><<i>>ntal
 d<e>la pjmje<n>ta eso es q<ue> tu puedas deƽ<i><<r>> q<ue>/ 4 estar<e>s/ 1÷4 q<ue> so<n>/ 1/ salma q<ue> cuesta<n>
 13/ tarin<e>s q<u><<a>>nto valdra el/ 1/ estar mutjpljca/ 1/ co<n>/ 13/ p<ar>te por/ 4/ 1÷4 E vj[*e]-
@@ -780,7 +780,7 @@ ne<n>le/ 3/ tarin<e>s/ 1÷17/ de tari<n> E pu<e>s diras si/ 30/ (^??) tarin<e>s 
 ler/ 10/ l<ibra>s/ 9/ <sueldos> 5/ d<ineros> q<u><<a>>nto valdra<n>/ 3/ tarin<e>s/ 1÷17/ mutjpljca/ 3/ 1÷17 co<n> 10 l<ibra>s
 9 <sueldos> 5 d<ineros> e la suma p<ar>tela por/ 30/ E vjene<n>le/ 1/ li<br><<a>> 1/ <sueldo> 4/ d<ineros>/ 3__2__3÷17__3__5 de di<ner><<o>>
 E ta<n>to q<ue>rra ve<n>der el estar E avn lo pued<e>s faƽ<e><<r>> por ot<r><<a>> rregla q<ue> tu pued<e>s de-
-ƽ<i><<r>> sy/ 30/ tarin[e]s q<ue> es/ 1/ onça deue valer(~)/ 10 l<ibra>s 9 <sueldos> 5 d<ineros> q<ue> valdra<n> los 13 [*ta]-
+ƽ<i><<r>> sy/ 30/ tarins q<ue> es/ 1/ onça deue valer(~)/ 10 l<ibra>s 9 <sueldos> 5 d<ineros> q<ue> valdra<n> los 13 [*ta]-
 rin<e>s eso es el preçio de/ 1/ salma mutjpljca/ 10/ l<ibra>s/ 9/ <sueldos> 5 d<ineros> E faƽe<n> 136 l<ibra>s
 2 <sueldos> 5 d<ineros> p<ar>telo por/ 30/ E vjen<e>le/ 4/ l<ibra>s/ 10/ <sueldos>/ 8/ d<ineros> 29÷30/ est(o)[a]s 4/ l<ibra>s 10 <sueldos>
 8 d<ineros> 29÷30 deueslos p<ar>tjr por 4 1÷4/ E faƽlo por la rregla de p<ar>tjr no<n>br<e>s ent[*regos]
@@ -795,11 +795,11 @@ el q<u><<a>>l es/ 12/ (^mutjb) multjpljca/ 10/ 1÷2/ co<n>/ 12/ faƽe<n> 126/ ot
 17/ 1÷4/ co<n>/ 12/ faƽe<n>/ 207 otrosi multjpljca/ 23/ 1÷3/ co<n>/ 12/ faƽe<n>/ 280/ agora
 Ayu<n>ta en vno/ 126/ E/ 207/ E/ 280/ faƽe<n>/ 613/ aq<ue>stos/ 613 sera
 coloña agora multjpljca/ 25/ 1÷2/ co<n> (^2)/ 126/ l<ibra>s e la suma p<ar>tela por/ 613
-vjene<n>le/ 5/ l<ibra>s/ 4/ <sueldos> 9/ d<ineros> (520)[579]÷613/ de/ 1/ dj<nero> ata<n>to gana el p<r><<i>>m<er>o ot<r><<o>>sy por
+vjene<n>le/ 5/ l<ibra>s/ 4/ <sueldos> 9/ d<ineros> 520÷613/ de/ 1/ dj<nero> ata<n>to gana el p<r><<i>>m<er>o ot<r><<o>>sy por
 El segu<n>do diras/ 25/ 1÷2/ con/ 207/ l<ibra>s & p<ar>te la suma por/ 613/ vjen<e>-
-le 8/ l<ibra>s/ 12/ <sueldos> 2 d<ineros>/ (580)[382]÷613 de/ 1/ dj<nero> E ta<n>to gana el segu<n>do ot<r><<o>>si por el
+le 8/ l<ibra>s/ 12/ <sueldos> 2 d<ineros>/ 580÷613 de/ 1/ dj<nero> E ta<n>to gana el segu<n>do ot<r><<o>>si por el
 te<<r>>çero multjpljca/ 25/ 1÷2/ con/ 280/ e la suma p<ar>te la por la colona E
-vjen<e>le/ 11/ l<ibr><<a>>s 12/ <sueldos> 11/ d<ineros> (256)[265]÷613/ de/ 1/ dj<nero> E tanto gana el te<<r>>çero por
+vjen<e>le/ 11/ l<ibr><<a>>s 12/ <sueldos> 11/ d<ineros> 256÷613/ de/ 1/ dj<nero> E tanto gana el te<<r>>çero por
 Aq<ue>sta Regla faras las semejant<e>s}
 [fol. 13v]
 {CB1.
@@ -823,11 +823,11 @@ lana a 3/ l<ibra>s el q<u><<i>>ntal E pesa el (^q<u><<i>>ntal) coto<n>/ 7/ q<u><
 le q<ue>rra dar q<ue> monte<n> ot<r><<o>>s tantos d<ineros> com<m>o el coto<n> Aq<ue>sta es la rregla tu
 deues guardar q<u><<a>>nto mo<n>ta los q<u><<i>>ntal<e>s d<e>l coto<n> E mo<n>taran/ 56 l<ibr><<a>>s aq<ue>stos
 56/ l<ibr><<a>>s p<ar>te por el preçio d<e>la (^coto<n>) lana eso es por/ 3/ E vjene<n>le 18/ 2÷3/ E ta<n>-
-tos q<u><<i>>ntal[e]s de lana le q<ue>rra dar eso es/ 18/ q<u><<i>>ntar<e>s/ 2÷3 de q<u><<i>>ntar/ por aq<ue>sta
+tos q<u><<i>>ntals de lana le q<ue>rra dar eso es/ 18/ q<u><<i>>ntar<e>s/ 2÷3 de q<u><<i>>ntar/ por aq<ue>sta
 rregla pued<e>s faƽer todas las semejantes Raƽones de barata[*s]/
 vn ome A oro de/ 17/ q<u><<i>>rates E q<u><<i>>erelo meter a çejnjtre eso es al[ ]fuego
 E q<u><<i>>erelo afinar fasta q<ue> sea de/ 24/ q<u><<i>>rates E es asaber q<u><<a>>nto se q<ue>rra
-[a]mjnuar el ma<<r>>co q<ue> es/ 8/ onças Aq<ue>sta es la rregla tu deues g<u><<a>>rdar
+mjnuar el ma<<r>>co q<ue> es/ 8/ onças Aq<ue>sta es la rregla tu deues g<u><<a>>rdar
 Alos q<u><<i>>rates postrim<er>os eso es Asaber aq<ue>llos q<ue> q<ue>rras torrnar el oro el
 q<u><<a>>l es/ 24/ E diras si/ 24/ q<u><<i>>rates vale<n>/ 8/ onças eso es/ 1/ ma<<r>>co q<u><<a>>nto
 valdra<n>/ 17/ q<u><<i>>rates/ multjpljca/ 8 onças co<n>/ 17/ p<ar>te por/ 24/ E vjen<e>le
@@ -845,20 +845,20 @@ al ma<<r>>co E es fecħa la rraƽon/
 22/ q<u><<i>>rates/ 1/ gran(^/)o/ 1÷2 di q<u><<a>>nto le amjnuara todo el sobr<e> dicħo Aq<ue>sta es
 la rregla tu porrnas/ 10/ ma<<r>>cos 5__1÷8__2/ ot<r><<o>>sy porrnas/ 17/ q<u><<i>>rates 3÷8 ot<r><<o>>
 sy porrnas/ 22/ 3÷8 E pu<e>s g<u><<a>>rda alos q<u><<i>>rates A q<ue> q<u><<i>>eres torrnar el oro
-E( )so es/ 22/ q<u><<i>>rates/ 3÷8/ E diras si/ (22) [17] 3÷8/ vale<n>/ 10/ ma<<r>>cos 5__1÷8__2 q<ue>
-valdra<n>/ (17) [22] 3÷8 E por tal q<ue> p<ar>tas por entregos rredresa 22/ 3÷8/ co<n> 10/ 5__1÷8__2
+E( )so es/ 22/ q<u><<i>>rates/ 3÷8/ E diras si/ 22 3÷8/ vale<n>/ 10/ ma<<r>>cos 5__1÷8__2 q<ue>
+valdra<n>/ 17 3÷8 E por tal q<ue> p<ar>tas por entregos rredresa 22/ 3÷8/ co<n> 10/ 5__1÷8__2
 E multjpljca/ 22/ q<u><<i>>rat<e>s por/ 8/ ju<n>ta/ 3/ E la suma por la segu<n>da v(e)<er>ga E
 eso es por/ 8 E la su[ma] por/ 2 faƽe<n>/ 2864 q<u><<i>>rates otrosi multjpljca 10/
 ma<<r>>cos por/ 8/ ju<n>ta/ 5/ e la suma por/ 2/ ju<n>ta/ 1. e la suma por la p<ri>m<er>a v(e)<er>ga
 eso es por .8/ E faƽe<n>/ 1368 ma<<r>>cos E asi as q<ue>/ 2684/ q<u><<i>>rat<e>s vale<n>
 1368/ ma<<r>>cos amjnua eso q<ue> podras amos ados los no<n>bres E fallaras final
 me<n>te q<ue>/ 358 q<u><<i>>rates valdra<n>/ 171/ ma<<r>>cos onde q<ue> valdra<n> los/ 17 q<u><<i>>rates/ 3÷8
-[multjpljca 17] co<n>/ los/ 171/ marcos E faƽe<n>/ 2907/ ma<<r>>cos po<n>los ap<ar>te pue(~)s los 3÷8 de 171
+co<n>/ los/ 171/ marcos E faƽe<n>/ 2907/ ma<<r>>cos po<n>los ap<ar>te pue(~)s los 3÷8 de 171
 marcos q<ue> son/ 64/ E/ 1/ onça ju<n>talo co<n> 2907/ E sera<n>/ 2971/ ma<<r>>cos
-E/ 1/ onça/ p<ar>telos por los 358/ E vjene<n>le 8/ marcos/ 2 on(~)ças/ (140÷358) [141÷358]/ de
+E/ 1/ onça/ p<ar>telos por los 358/ E vjene<n>le 8/ marcos/ 2 on(~)ças/ 140÷358/ de
 honça & ta<n>to torrnara<n> los/ 10/ ma<<r>>cos & 5 onças 1÷2 E asi sera amjnuado todo
-2 ma<<r>>cos/ 3/ onças (320÷358) [38÷358]/ de onça
-{IN2.} [O]trosi vn om(~)e A[ ]oro de 5/ (mea<<r>>is) [maneras] p<r><<i>>m<er>a me<n>te ha 7/ marcos de 22
+2 ma<<r>>cos/ 3/ onças 320÷358/ de onça
+{IN2.} [O]trosi vn om(~)e A[ ]oro de 5/ mea<<r>>is p<r><<i>>m<er>a me<n>te ha 7/ marcos de 22
 q<u><<i>>rates ot<r><<o>>si 6/ ma<<r>>cos de/ 20/ q<u><<i>>rates ot<r><<o>>si/ 9 ma<<r>>cos de 18 q<u><<i>>rat<e>[*s]
 ot<r><<o>>sy 7 marcos de/ 15/ q<u><<i>>rates otrosy/ 5/ marcos de/ 13/ q<u><<i>>rates E
 q<u><<i>>ere todo este oro meter en(~) vn(~) troçel E fundjr en vno di q<u><<a>>ndo todo es-
@@ -892,32 +892,32 @@ E vjen<e>le 17 q<u><<i>>rates/ 3/ g<r><<a>>nos/ 5÷17/ de g<r><<a>>no./.}}
 {CB2.
 {BLNK.}}
 {CB1.
-{IN3.} [O]trosi vn om(?)e ha 3 man<er>as de oro p<r><<i>>m<er>a me<n>te A 3/ ma<<r>>cos 3/ onças/ 1÷2 de oro
-de/ 21/ q<u><<i>>rates .1. g<r><<a>>no/ 1÷2/ otrosi [5] marcos .1. o<n>ça de oro/ de 17 q<u><<i>>rates/ 2/ g<r><<a>>nos
+{IN3.} [O]trosi vn om(~)e ha 3 man<er>as de oro p<r><<i>>m<er>a me<n>te A 3/ ma<<r>>cos 3/ onças/ 1÷2 de oro
+de/ 21/ q<u><<i>>rates .1. g<r><<a>>no/ 1÷2/ otrosi marcos .1. o<n>ça de oro/ de 17 q<u><<i>>rates/ 2/ g<r><<a>>nos
 ot<r><<o>>si 7. marcos .5. o<n>ças de ley de .17. q<u><<i>>rates/ 1÷2 E q<u><<i>>ere todo aq<ue>ste oro
 fondir E meƽclar en vno dy de q<u><<a>>ntos q<u><<i>>rates saldra aq<ue>ste oro q<u><<a>>ndo sea meƽ-
 clado en vno Aq<ue>sta es la rregla semejant<e> ala sobr<e> dicħa tu porrnas 7
 marcos 5÷8. de 17/ q<u><<i>>rates/ 1÷2/ E mutjpljca los ma<<r>>cos co<n> sus q<u><<i>>rates eso es
-Asaber 3. 3__1÷8__2 co<n>/ 21/ q<u><<i>>rates 1__1÷4__2/ E faƽe<n>/ 73 q<u><<i>>rates/ (^75÷128) [^61÷128]/ de q<u><<i>>rate}
+Asaber 3. 3__1÷8__2 co<n>/ 21/ q<u><<i>>rates 1__1÷4__2/ E faƽe<n>/ 73 q<u><<i>>rates/ (^75÷128)[^61÷128]/ de q<u><<i>>rate}
 [fol. 15r]
 {CB1.
-E ponlo ap<ar>te ot<r><<o>>si mutjpljca .5. 1÷8/ co<n> (19) [17]. q<u><<i>>rates .(^??)1÷(^4__)2/ & faƽe<n> 89
+E ponlo ap<ar>te ot<r><<o>>si mutjpljca .5. 1÷8/ co<n> 19. q<u><<i>>rates .(^??)1÷(^4__)2/ & faƽe<n> 89
 q<u><<i>>rates 11÷16/// ponlos co<n> la otra suma d<e>los q<u><<i>>rates otrosi mutjpljca/
 7 q<u><<i>>rates 5÷8/ co<n>/ 17. q<u><<i>>rates/ 1÷2 e[ ]faƽe<n>/ 133. q<u><<i>>rates/ 7÷16/ E po<n> lo co<n>las
 otras sumas d<e>los q<u><<i>>rates Agora ayu<n>ta en vno/ las 3 sumas d<e>los q<u><<i>>rat<e>s faƽe<n>
-296/ (^115÷128) [77÷128] pu<e>s ayu<n>ta todos los ma<<r>>cos en vno eso es 3 7÷16/ e 5 ma<<r>>cos 1÷8 E
-7 ma<<r>>cos/ 5÷8/ E faƽe<n> 16/ 3÷16/ agora p<ar>te los 296 [77÷128]/ q<u><<i>>rates por la sum<<a>> d<e>los
+296/ (^115÷128) pu<e>s ayu<n>ta todos los ma<<r>>cos en vno eso es 3 7÷16/ e 5 ma<<r>>cos 1÷8 E
+7 ma<<r>>cos/ 5÷8/ E faƽe<n> 16/ 3÷16/ agora p<ar>te los 296/ q<u><<i>>rates por la sum<<a>> d<e>los
 marcos eso es por 16/ 3÷16/ E faƽlo por la rregla de p<ar>tjr sanos por sanos & rrotos
-E venjr le a/ (17) [18]/ q<u><<i>>rates/ (4__5÷6__7) [669÷2072]/ de q<u><<i>>rate o si q<u><<i>>sier<e>s pued<e>s deƽir q<ue>le ujene (17) [18]
-q<u><<i>>rat<e>s E/ (2/ g<r><<a>>nos E/ 4__6÷6__7) [1 grano E 151÷518]/ de/ 1. g<r><<a>>no de ta<n>tos q<u><<i>>rates s<er>a el oro (^1/ todo) q<u><<a>>ndo
+E venjr le a/ 17/ q<u><<i>>rates/ 4__5÷6__7/ de q<u><<i>>rate o si q<u><<i>>sier<e>s pued<e>s deƽir q<ue>le ujene 17
+q<u><<i>>rat<e>s E/ 2/ g<r><<a>>nos E/ 4__6÷6__7/ de/ 1. g<r><<a>>no de ta<n>tos q<u><<i>>rates s<er>a el oro (^1/ todo) q<u><<a>>ndo
 fuese meƽclado
 {=DIAG.
 3/ ma<<r>>cos/ 7÷16/ de 21/ q<u><<i>>rates/ 3÷8 s<um><<a>> 73/ 61÷128
 5 marcos/ 1÷8/ de/ 17/ q<u><<i>>rates/ 1÷2 s<um><<a>> 89 11÷16
 7 marcos 5÷8 de 17 q<u><<i>>rates 1÷2 s<um><<a>>/ 133/ 7÷16
-s<um><<a>> mayor/ 296 [77÷128]
-p<ar>te 296 [71÷128] por 16 3÷16 vjen<e>le (17) [18] q<u><<i>>rat<e>s
-(2 gnos/ 4__6÷6__7) [1 grano 151÷518] de .1. g<r><<a>>no}
+s<um><<a>> mayor/ 296
+p<ar>te 296 por 16 3÷16 vjen<e>le 17 q<u><<i>>rat<e>s
+2 g[<r><<a>>]nos/ 4__6÷6__7 de .1. g<r><<a>>no}
 {IN2.} [O]trosi vn om(~)e ha oro de/ 3 preçios A/ 5 ma<<r>>cos q<ue>le cuesta<n> a[ ]rraƽon de 50 [*l<ibra>s]
 el ma<<r>>co ot<r><<o>>si a/ 7 ma<<r>>cos q<ue>le cuesta<n> a[ ]rraƽo<n> de/ 47 l<ibr><<a>>s el ma<<r>>co otros[*y]
 ha 9. ma<<r>>cos q<ue>le cuesta<n> a Raƽo<n> de 43 l<ibr><<a>>s el ma<<r>>co E aq<ue>ste om(~)e q<u><<i>>ere fon-
@@ -927,7 +927,7 @@ dime q<u><<a>>nta (^costa) meƽcla se q<ue>rra faƽ<e><<r>> en todo Aq<ue>ste or
 tu deu<e>s asumar todos los ma<<r>>cos eso es 5 & 7 & 9. E son 21 ma<<r>>cos E
 g<u><<a>>rda q<u><<a>>nto costaro<n> todos los ma<<r>>cos d<e>la p<r><<i>>m<er>a co<m>pra E multipljca cada vno po[*r]
 el su preçio eso es 5 por 50 faƽe<n> 250 E po<n>lo ap<ar>te ot<r><<o>>si mutip[*ljca]
-7 co<n> 47 faƽe<n> 329. po<n>lo [con] la ot<r><<a>> suma ot<r><<o>>si multjpljca 9. por 43 E
+7 co<n> 47 faƽe<n> 329. po<n>lo la ot<r><<a>> suma ot<r><<o>>si multjpljca 9. por 43 E
 faƽe<n> 387 E po<n>lo co<n> las ot<r><<a>>s suma(^e)[^s] Agora ayu<n>ta en vno 250 [*E]
 329 e 387 E faƽe<n> todos 966. l<ibr><<a>>s Asi as q<ue> 21/ ma<<r>>cos costaro<n> [*966]}
 [fol. 15v]
@@ -936,11 +936,11 @@ ljbras agora g<u><<a>>rda 21 ma<<r>>cos a rraƽo<n> de 35/ ljbras el ma<<r>>co m
 mutjpljca (^25) 21 co<n>/ 35 l<ibr><<a>>s faƽe<n> 735 onde el señor d<e>l oro q<u><<i>>ere q<ue>
 Eso q<ue> le costaua 966 l<ibr><<a>>s q<ue>le torrne A 735 l<ibr><<a>>s por q<ue> g<u><<a>>rda la defere<n>-
 çia q<ue> es de .735. fasta en/ 966 l<ibra>s E ay 231 l<ibra>s por q<ue> tomaras ot<r><<o>>s
-tantos ma<<r>>cos com<m>o es la defere<n>çia d<e>llos eso es 231/ (marcos) [libras] E p<ar>te por el
-preçio a q<ue> q<u><<i>>eres torrnar el/ 1. ma<<r>>co eso es por/ 35 & vjene<n>le 6/ marcos/ (5) [4]/
-onças (5÷7) [4÷5] de onça/ E tanto q<ue>rra ju<n>tar o[ ]meƽclar en todos los/ 21/ ma<<r>>cos
+tantos ma<<r>>cos com<m>o es la defere<n>çia d<e>llos eso es 231/ marcos E p<ar>te por el
+preçio a q<ue> q<u><<i>>eres torrnar el/ 1. ma<<r>>co eso es por/ 35 & vjene<n>le 6/ marcos/ 5/
+onças 5÷7 de onça/ E tanto q<ue>rra ju<n>tar o[ ]meƽclar en todos los/ 21/ ma<<r>>cos
 E por aq<ue>sta Regla lo podras faƽer de atantos preçios E de ata<n>tos ma<<r>>-
-cos com[m]o te q<ue>rras
+cos como te q<ue>rras
 {IN2.} [O]trosi vn om(~)e a oro o plata de/ 3/ maner(~)as A 10 ma<<r>>cos 1÷2 q<ue> vale el
 marco 10 l<ibr><<a>>s ot<r><<o>>si a 6 ma<<r>>cos q<ue> vale el ma<<r>><co> 8 l<ibr><<a>>s ot<r><<o>>si de ot<r><<o>> q<ue> non digo
 q<u><<a>>nto es de q<ue> vale el ma<<r>>co 3 l<ibr><<a>>s & de aq<ue>ste q<ue> no<n> vale si no<n> 3 l<ibr><<a>>s el ma<<r>>co q<u><<i>>e-
@@ -949,11 +949,11 @@ clado no<n> ve<n>ga a costar el ma<<r>>co si no<n>/ 7 l<ibr><<a>>s vno co<n> otr
 de aq<ue>l de 3 l<ibr><<a>>s el ma<<r>>co engujsa q<ue> todo lo ot<r><<o>> d<e>los otros preçios no<n> cueste co<n> a-
 q<u>este en vno sino 7 l<ibr><<a>>s el marco Aq<ue>sta es la rregla tu deues (^gd) g<u><<a>>rdar
 la defere<n>çia q<ue> es de 7 fasta en 10/ E es la defere<n>çia 3/ E aq<ue>ste 3 mu-
-tiplj[c]alo co<n> 10 ma<<r>>cos/ 1÷2 faƽe<n> 31 (ma<<r>>cos) [libras] 1÷2 otrosi toma la deferençia q<ue> es
-de 7 fasta e<n> 8 q<ue> es j lj<br><<a>> E multjpljca 1/ por 6 E faƽe<n> 6 (marcos) [libras]
-Ayu<n>ta en vno (los ma<<r>>cos) [las libras] eso es 31 1÷2 6 (ma<<r>>cos) [libras] E sera<n> 37 (ma<<r>>cos) [libras]/ 1÷2
-(aq<ue>stos 37 ma<<r>>cos) [aquestas 37 libras] 1÷2/ se q<u><<i>>eren p<ar>tjr por la defere<n>çia q<ue> es de 7 fasta
-en 3 el q<u><<a>>l es 4 agora p<ar>te (31) [37] (ma<<r>>cos) [libras] 1÷2 por 4 E vjene<n>le 9 ma<<r>>cos
+tiplj[c]alo co<n> 10 ma<<r>>cos/ 1÷2 faƽe<n> 31 ma<<r>>cos 1÷2 otrosi toma la deferençia q<ue> es
+de 7 fasta e<n> 8 q<ue> es j lj<br><<a>> E multjpljca 1/ por 6 E faƽe<n> 6 marcos
+Ayu<n>ta en vno los ma<<r>>cos eso es 31 1÷2 6 ma<<r>>cos E sera<n> 37 ma<<r>>cos/ 1÷2
+aq<ue>stos 37 ma<<r>>cos 1÷2/ se q<u><<i>>eren p<ar>tjr por la defere<n>çia q<ue> es de 7 fasta
+en 3 el q<u><<a>>l es 4 agora p<ar>te 31 ma<<r>>cos 1÷2 por 4 E vjene<n>le 9 ma<<r>>cos
 E 3÷8 de/ 1 ma<<r>>co q<ue> so<n> 9 ma<<r>>cos & 3/ onças E ta<n>tos marcos E
 ta<n>tas honças de/ aq<ue>l oro de/ 3/ l<ibr><<a>>s el ma<<r>>co q<ue>rra meƽclar co<n> todo el otro
 d<e>los 2 preçios & ve<<r>>na meƽclado E costara 7 l<ibr><<a>>s el ma<<r>>co a pu<n>to & por
@@ -968,11 +968,11 @@ de 2 ljbras el ma<<r>>co Agora dema<n>do q<u><<a>>nta plata de aq<ue>sta de 2 l<
 meƽclar co<n> todo lo ot<r><<o>> sobr<e> dicħo d<e>los 2 preçios en gujsa q<ue>l ma<<r>>co
 no<n>le ve<n>ga a costar sino<n>/ 5/ l<ibr><<a>>s Aq<ue>sta es la rregla toma la de( )fer[*e<n>çia]
 q<ue> es de 5/ l<ibr><<a>>s a q<ue>lo q<u><<i>>eres torrna<<r>> fasta en 12 e es 7 mutjpljca los
-por los ma<<r>>cos d<e>l preçio de 12 l<ibr><<a>>s eso es por 5 faƽe<n> 35/ (ma<<r>>cos) [libras] ot<r><<o>>
+por los ma<<r>>cos d<e>l preçio de 12 l<ibr><<a>>s eso es por 5 faƽe<n> 35/ ma<<r>>cos ot<r><<o>>
 sy toma la defere<n>çia q<ue> es de 5 A/ 3/ q<ue> es 2 & multjpljca/ 2 co<n> 8 faƽe<n>
-16 (ma<<r>>cos) [libras] E por eso com<m>o 5 [*l<ibra>s] aq<ue>l q[ui]ere[*s] torrnar en mayo[*r] pre[*çio]
-q<ue> 3 l<ibra>s q<ue> es preçio d<e>l p<r><<i>>m<er>o tu deues abatir aq<ue>stos 1[*6] (ma<<r>>cos) [libras] [*de 3]5
-(35) (ma<<r>>cos) [libras] q<ue> avies puesto E fincara<n> 19 (ma<<r>>cos) [libras] Aq<ue>stos 19 (marcos) [libras]
+16 ma<<r>>cos E por eso com<m>o 5 [*l<ibra>s] aq<ue>l q[ui]ere[*s] torrnar en mayo[*r] pre[*çio]
+q<ue> 3 l<ibra>s q<ue> es preçio d<e>l p<r><<i>>m<er>o tu deues abatir aq<ue>stos 1[*6] ma<<r>>cos [*de 3]5
+35 ma<<r>>cos q<ue> avies puesto E fincara<n> 19 ma<<r>>cos Aq<ue>stos 19 marcos
 se deue<n> partjr por la defere<n>çia q<ue> es de 5 a 2 q<ue> es 3 onde p<ar>te 19 m[*arcos]
 por 3 E viene<n>le 6 ma<<r>>cos E 1÷[*3]/ E tantos marcos d<e>l preçio de [*5]
 (^ma<<r>>cos) l<ibra>s q<ue>rras meƽclar co<n> todo lo ot<r><<o>> E por esta rregla podra[*s]
@@ -1029,6 +1029,6 @@ honças mutjpljcal por 6/ faƽe<n>/ 18/ p<ar>te por/ 14 & vjen<e>le/ 1 2÷7 E ta
 auie ot<r><<o>>si toma el peso d<e>l oro q<ue> son 7 onças & mutjpljcal por 6 faƽe<n>
 42 p<ar>te por/ 14 E vjen<e>le 3 onças E tanto oro auja E asi au[*ja de]
 [*pl]ata 1 o<n>ça 5÷7 E de cobr<e> .1. 2÷7 E de oro 3 on[*ç]as
-{RMK: The following two lines are written upside down.} [S]egu<n>t q<ue> ya avemos dicħo vna fegura sola sinjfica vnjdat asi com<m>o [...] E figuras [...]
-E asi puestas synjfica[n]/ .321. [...] E ot<r><<o>>si veynte E vn(~)o [...] E ot<r><<o>>sy
-tr[es] [...]}
+{RMK: The following two lines are written upside down.} [S]egu<n>t q<ue> ya avemos dicħo vna fegura sola sinjfica vnjdat asi com<m>o E figuras
+E asi puestas synjfica[<n>]/ .321. E ot<r><<o>>si veynte E vn(~)o E ot<r><<o>>sy
+tr[es]}
