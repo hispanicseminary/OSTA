@@ -999,7 +999,7 @@ tierra quel dizen en latin
 averoras a que es vna çib-
 dat muy rrica a q<ue> dizen la-
 tispona e segud q<ue> dize vn
-sabio nouer<us> e rreçisun v-
+sabio {LAT. nouer<us> e rreçisun} v-
 nos canpos / e ahun tal no<n>-
 bre en latyn e estos ca<n>-
 pos tiene<n> grant espaçio
@@ -1507,7 +1507,7 @@ que nos dezimos biento
 non es al sinon el moujmi<ent><<o>>
 del ayre de pa<r>tes en dize
 vientos a los q<u><<a>>tro dezjmos
-cardinal es en latyn e a
+cardinales en latyn e a
 los ot<r><<o>>s ocho llamamos
 collaterales Sigia<n> que o-
 yestes a los q<u><<a>>tro vientos
@@ -1532,32 +1532,32 @@ en oriente e este viento
 ha por conpanero a la di-
 estra parte vn viento
 que dezimos en latin
-uultign<us> / e dela sinjest<ra>
+{LAT. uultign<us>} / e dela sinjest<ra>
 vn viento que dize en
-latin euro e el segundo
+latin {LAT. euro} e el segundo
 viento delos q<u><<a>>tro prinçi-
 pales e es abrego e este
 a por conpanero a la die-
 stra pa<r>te el viento que
-dizen en latin euro an
+dizen en latin {LAT. euro} an
 este e a la sinjestra el
 viento que dizen en la-
 tyn austro africu<n> e el te<r>-
 çero delos q<u><<a>>tro vientos
 prinçipa(pa)les dizenle
-en latyn fauonj<us> e este a}
+en latyn {LAT. fauonj<us>} e este a}
 {CB2.
 por conpane(<e>)<r>o a la diestra
 pa<r>te el viento que dizen a-
 frica e a la sinjestra el viento
-que dizen en latin cora el
+que dizen en latin {LAT. cora} el
 qua<r>to viento delos q<u><<a>>tro p<ri>çi-
-pales dizen en latin Sep-
-tent<ri>on e este viento ha por
+pales dizen en latin {LAT. Sep-
+tent<ri>on} e este viento ha por
 conpanero a la diestra pa<r>te
-el viento que dize<n> çierço
+el viento que dize<n> {LAT. çierço}
 e a la sinjestra el viento q<ue>
-(que) dizen aq<u><<i>>lon e estos doze
+(que) dizen {LAT. aq<u><<i>>lon} e estos doze
 vientos fieren e corren por
 todo el mundo enderredor ¶
 {IN3.} Segud que nos ense-
@@ -1593,7 +1593,7 @@ calçias por rrazon que a
 natura de seeca<r> todas las
 cosas el segundo viento
 delos q<u><<a>>tro prinçipales di-
-zenle en latin austre e
+zenle en latin {LAT. austre} e
 a este llamamos abrego
 e de tal nonbre por que este
 viento toma mas delas
@@ -1611,7 +1611,7 @@ e calentu(<u>)<r>a e con este viento
 Se fazen los rrelanpagos / e
 los rrayos e este mismo viento
 dezimos abrego e es ot<r><<o>>si dicho
-en latin nocu<us> por rrazon que
+en latin {LAT. nocu<us>} por rrazon que
 suelen a las vezes corronper
 el ayre e a la pestilençia del
 ayre nasçe e corronpe q[ua]ndo fie-
@@ -1638,7 +1638,7 @@ vientos fuere[<n>] mas vaxos}
 e mas çerca dela tierra a la p<ar>te
 diestra de abrego es el viento
 que dizen euro aueste<r> e a no<n>-
-bre en latin euro anasçe<r> por
+bre en latin {LAT. euro anasçe<r>} por
 que dela vna p<ar>te a çerca de si
 el viento que dizen auester
 que nos dezimos abrego de
@@ -1655,8 +1655,8 @@ rrazon que aduze lagrj-
 ma a los ojos ¶
 {IN3.} El te<r>çero viento delos
 q<u><<a>>tro prinçipales di-
-zen en latyn fouo-
-nu<us> / e nos fallamos le
+zen en latyn {LAT. fouo-
+nu<us>} / e nos fallamos le
 fauonio e dizenle este no<n>-
 bre por rrazon q<ue> faze c<ri>a<r>
 e cresçe<r> las cosas que comj-
@@ -1710,7 +1710,7 @@ des frios e grandes njebes
 a la diestra pa<r>te deste vie<n>to
 que dezjmos septe<n>t<ri>on es
 el vjento que dize çierço
-e dizenle en latyn çiçiu<us>
+e dizenle en latyn {LAT. çiçiu<us>}
 por rrazon que avienta el
 viento e este viento es
 llamado ot<r><<o>> nonbr[e] atrayas
@@ -1741,8 +1741,8 @@ todos son de natu<r>a callentes
 e humjdos e sin aq<ue>stos doze
 vientos otros dos se fazen
 del moujmiento del ayre es
-el vno aura e el ot<r><<o>> altan<us>
-aura llaman en latin lo q<ue>
+el vno aura e el ot<r><<o>> {LAT. altan<us>
+aura} llaman en latin lo q<ue>
 nos llamamos buena oriella
 aura a tanto quje<r> dezi<r> como
 arey bueno e manso e suabe
@@ -1753,7 +1753,7 @@ ella faze este viento aura
 fiere enla tierra baxo e el ot<r><<o>>}
 [fol. 152v]
 {CB2.
-viento altan<us> fiere sienpre
+viento {LAT. altan<us>} fiere sienpre
 enla ma<r> / e dizenle asy por
 que vien de alto ¶
 {IN3.} Sabet que las nubes
@@ -1790,8 +1790,8 @@ despues salta sobre ella / e
 fazen muy grant rroydo
 adesora mas sabed que ant<e>
 viene la lu<n>bre el trueno
-que dizen en latyn ful-
-gura / ca por eso aparesçe
+que dizen en latyn {LAT. ful-
+gura} / ca por eso aparesçe
 ant<e> por que es lunbre muy
 clara / e luego viene el tru-
 eno a las n<uest>ras o(^j)[^r]ejas que
@@ -1978,7 +1978,7 @@ del ayre agora dire sj
 vos plaze de aq<ue>l eleme<n>to
 que llama la esc<ri>ptu<r>a pur<us> e-
 ther e este elemento dizen e<n>
-latyn pur<us> ethe<r> que tanto
+latyn {LAT. pur<us> ethe<r>} que tanto
 qujere dezir como fuego e
 este fuego que es suso en[e]l
 ayre es claro e luzio sjn}
@@ -2056,7 +2056,7 @@ lemento mismo estan sy-
 ete estrellas porque son to-
 dauia vagarosas en su
 cu<r>so an nonbr[e] en latyn
-planeta q<ue> tanto q<uie>r dezir
+{LAT. planeta} q<ue> tanto q<uie>r dezir
 como estrellas eremitas
 e vagabiles e estas estre-
 llas del corre<r> que corren
@@ -2123,7 +2123,7 @@ enlos rrayos del sol ca los sa-
 bios dizen q<ue> la luna yma-
 gen es escura e por esta rra-
 zon la luna es llamada
-en latin lucjna que tanto
+en latin {LAT. lucjna} que tanto
 q<u><<i>>e<r> dezir como estrella na-scida}
 {CB2.
 e alunbrada dela luz
@@ -2219,14 +2219,14 @@ en derredor en trezientos / e
 treynta / e vn dia ¶
 {IN3.} El te<r>çero planeta es
 ven(u)<us> / e ha nonbre
-en latin esppr<us> au-
-tor e çesallj fili<us> / e ha non-
+en latin {LAT. esppr<us> au-
+tor} e {LAT. çesallj fili<us>} / e ha non-
 bres luçife<r> e ot<r><<o>>si es dicho
 esta planeta es rredonda de
 forma e es de natu<r>a de fuego
 e esfue<r>ças de yr sienpre co<n>-
 tra el mundo segud q<ue> faze
-me<r>curi<us> / e esta planeta con-
+{LAT. me<r>curi<us>} / e esta planeta con-
 ple enderredor todo su cu<r>so
 en q<ue> esta en trezientos / e q<u><<a>>re<n>-
 ta ocho dias ¶
@@ -2270,8 +2270,8 @@ todo su cu<r>so enderredor en
 veynte ocho anos ¶
 {IN3.} El q<u><<i>>nto planeta es
 mares e ha no<n>br[e]
-ot<r><<o>>sj en latin p<ir>ro-
-pus e esta planeta rredon-da}
+ot<r><<o>>sj en latin {LAT. p<ir>ro-
+pus} e esta planeta rredon-da}
 [fol. 157r]
 {CB2.
 de forma a de natura de
@@ -2281,7 +2281,7 @@ todo su cu<r>so enderredor el sig-
 no en que esta en dos anos ¶
 {IN3.} El sesta planeta es ju-
 pite<r> / es ot<r><<o>>si llamada
-en latin feto<n> e esta
+en latin {LAT. feto<n>} e esta
 planeta es rredonda de for-
 ma es tenplado de natura
 / e anda enderredor cunple
@@ -2289,7 +2289,7 @@ su signo en que esta en doze
 anos ¶
 {IN3.} El seteno planeta es
 satur<us> que es llama-
-do ot<r><<o>>si en latin fenor
+do ot<r><<o>>si en latin {LAT. fenor}
 e es rredondo de forma e de fria
 natura e esfuerçase de yr sie<n>-
 pre cont<ra> mundo asi como fa-
@@ -2348,7 +2348,7 @@ es mucho angosto e muy
 peq<ue>no / e por esta rrazon no<n>
 lo oyemos ¶
 {IN3.} La piedra que dize<n>
-en latin manes fue
+en latin {LAT. manes} fue
 fallada p<ri>mera me<n>te
 e esta piedra / es de color de
 fierro aprueuanla asi que
@@ -2390,7 +2390,7 @@ esta otra que fallan en}
 tierra de jude e toda piedra
 magnes q<u><<a>>nto jalde es me-
 jor es la piedra que dizen
-en latin gaites es fallada
+en latin {LAT. gaites} es fallada
 en tierra de çeçilia e fallan
 enla rribera del rrio que ha
 nonbr[e] gaiates e de aquj
@@ -2427,7 +2427,7 @@ dela que viento nj luuja
 njn njnguna cosa non la pue-
 de amata<r> en tierra de pe<r>sia
 fallan vna piedra que di-
-zen piranes segunt latin
+zen {LAT. piranes} segunt latin
 es a maravilla de color de
 alanbre e asi es de natu<r>a
 faguença que muy rrefez
@@ -2435,7 +2435,7 @@ echa de sj grandes centellas
 e dizen le perit<us> por rrazon
 que q<ue>ma la mano de q<ue> la mu-
 cho aprieta e ot<ra> pi<e>dra a que
-dizen pirit<us> en latin es
+dizen {LAT. pirit<us>} en latin es
 piedra mjlga<r> e mas vil e
 esta piedra escha de si çente-
 llas q[ua]ndo la fieren con pi-
@@ -2447,7 +2447,7 @@ en ot<ra> tierra de p<er>pti nasçe la}
 [fol. 158v]
 {CB2.
 piedra que dizen en latin
-solenjtes / e nos le dezimos
+{LAT. solenjtes} / e nos le dezimos
 lunaris / por rrazon que
 dizen vnos sabios q<ue> la
 blancura que ha dentro
@@ -2466,16 +2466,16 @@ mente e da ve<r>tud que no<n>
 se enba<r>gue / q<ue> en veuje<r> vjno
 e en[e]l rrio que dizen porus
 que es en vn loga<r> que di-
-zen eq<u><<i>>çia por latin nasçe
-la piedra que dizen traçiu<us>
+zen {LAT. eq<u><<i>>çia} por latin nasçe
+la piedra que dizen {LAT. traçiu<us>}
 e esta piedra es de color
 negro / e es muy senora pi-
 edra e en tierra de frigia
 nasçe vna piedra que di-
-zen frigi<us> por rrazon del
+zen {LAT. frigi<us>} por rrazon del
 loga<r> do nasce ha este no<n>bre}
 {CB2.
-frigi<us> e es de color jalde non
+{LAT. frigi<us>} e es de color jalde non
 es muy pesada njn muy llj-
 ujana es para faze<r> color ber-
 meja / e suele la mete<r> en[e]l vino
@@ -2486,7 +2486,7 @@ no dulçe e es buena para pa-
 nos fermosos faze<r> de color
 e en tierra de siria nasçe la
 piedra que dizen en latin
-siric<us> e ha nonbr[e] siric<us> dela ti-
+{LAT. siric<us>} e ha nonbr[e] {LAT. siric<us>} dela ti-
 rra donde nasçe e esta piedra
 a tal ve<r>tud que mjentra es
 entera toda via anda a de suso
@@ -2506,8 +2506,8 @@ vn fuego xugo asi jalde}
 [fol. 159r]
 {CB2.
 como de açafran dela piedra
-que dizen en latin sam[*i]us
-e de a nonbr[e] esta piedra samj<us>
+que dizen en latin {LAT. sam[*i]us}
+e de a nonbr[e] esta piedra {LAT. samj<us>}
 e es muy alua e pesada es muy
 buena e muy rrica para polir
 oro e en tierra de egipto nasçe
@@ -2519,9 +2519,9 @@ gre vntan las llagas / o ot<r><<o>>s lu-
 gares algunos en[e]l cue<r>po ado-
 rmeçes que non siente njngu<n>
 dolor del mundo la piedra que
-dizen sarcofagn<us> por latyn
+dizen {LAT. sarcofagn<us>} por latyn
 nasçe en vn loga<r> que dizen
-t<r>oades es dicha fagn<us> por que
+t<r>oades es dicha {LAT. fagn<us>} por que
 los cue<r>pos delos om[e]s mue<r>tos
 que en[e]llos son çerrados son de-
 satados e comjdos todos en me-
@@ -2541,11 +2541,11 @@ que tiene de suso como corte-
 za e esta piedra es de color
 cardeno ca ay ot<r><<o>>si vnas de
 color de fierro otra piedra
-ay que dizen en latyn adra-
-matu<us> / es negra donde estas
+ay que dizen en latyn {LAT. adra-
+matu<us>} / es negra donde estas
 piedras menores e menor es
 la que nasçe en africa es di-
-cha adrado mat<us> por que es
+cha {LAT. adrado mat<us>} por que es
 piedra muy noble por peso
 e por dureza e dizen que
 esta piedra que trayen en sy
@@ -2723,10 +2723,10 @@ o para q<u><<a>>l q<u><<i>>e<r> melezina
 son estas piedras que
 dize aq<u><<i>> que es mas pre-
 sçidas para estas atales
-ha nonbr[e] en latin echesi<us>
+ha nonbr[e] en latin {LAT. echesi<us>}
 a la ot<ra> ha nonbre en latin
-colant<us> tebayc<us> / Ot<r><<o>> a q<ue> dize<n>
-por latin basanjtes estas
+{LAT. colant<us> tebayc<us>} / Ot<r><<o>> a q<ue> dize<n>
+por latin {LAT. basanjtes} estas
 piedras an tal ve<r>tud asi
 como oyestes de suso q[ue] go-
 a<r>dan las speçias e las
@@ -2803,12 +2803,12 @@ e tierra de ybernja son vnos
 montes muy grandes e mu-
 y altos por q<ue> suelen y caer
 muchos rrayos e dizenle
-en latin caroçera mjna por
+en latin {LAT. caroçera mjna} por
 que son grandes ca los g<ri>e-
-gos dizen çeraninos enlos
+gos dizen {GRK. çeraninos} enlos
 rrayos / e estos montes co-
 mjençan de vn loga<r> que di-
-zen en latin porte e tie-
+zen en latin {LAT. porte} e tie-
 ne fasta la puente do nasçe
 el t<ri>bre en tierra de caspie [*si]
 montes que dizen pe<r>bo-
@@ -2872,10 +2872,10 @@ auedes oydo fueron po-
 derosos mucho en aq<ue>lla
 tierra en tierra de epiro
 ay montes que dizen
-terauanj en latin e dize<n>
+{LAT. terauanj} en latin e dize<n>
 les asi por que cahen
 siempre muchos rrayos
-ha este nonbr[e] erecanos
+ha este nonbr[e] {LAT. erecanos}
 en latin tanto quje<r> de-
 zir como rrayo en tierra
 de ytalia es el monte q<ue>
@@ -2903,9 +2903,9 @@ nas e q<ue>brantaron las sierras
 que eran muy fieras el paso
 por y el su hueste e dizen a-
 q<ue>llos lugares q<ue>l q<ue>brantaro<n>
-en latin apinino alpes e en
+en latin {LAT. apinino alpes} e en
 tierra de sçilia es el monte
-dizen echua e este nonbr[e]
+dizen {LAT. echua} e este nonbr[e]
 por que ha en[e]l mucha pie-
 dra sufre e aparesce en[e]ste
 monte muchas vezes grant
@@ -2941,8 +2941,8 @@ na asi como muro e asi como
 si fuese y puesto con sabidu-
 ria de algunos por de pa<r>tir
 estas dos tierras en espana
-es el monte que dizen solu-
-ri<us> en latin e ha nonbr[e] asi
+es el monte que dizen {LAT. solu-
+ri<us>} en latin e ha nonbr[e] asi
 nonbr[e] por rrazon que es el
 mas alto ent<re> todos los ot<r><<o>>s}
 {CB2.
@@ -3008,18 +3008,18 @@ q<ue> rrazon ¶
 sabet q<ue> lo que nos dezimos
 enlos montes collados han
 dos nonbres en latin por dos
-cosas Colles / e Judga colles
+cosas {LAT. Colles} / e {LAT. Judga} colles
 a lo que paresçe mas alto en
 los montes que asi como el
 meollo paresçe mas alto q<ue> los
 mjenbros asi fazen los colla-
-dos judga que es planeta de
+dos {LAT. judga} que es planeta de
 latin dezimos a vnos lo-
 gares que son enlos montes
 mas vaxos a pos lo al que
 es çe<r>ca si sabed q<ue> lo que nos
 dezimos en rromançe otero
-dizen en latin cumul<us> por
+dizen en latin {LAT. cumul<us>} por
 que es luga<r> mas alto q<ue>l
 monte algu[<n>]d poco e dize san(<n>)t
 ysidrio que al otero podemos
@@ -3054,17 +3054,17 @@ guna cosa non senbran njn
 cogen son como desanparados
 asi como son vnas montana<<s>>
 en q<ue> non ha nada si non siluas
-e otros arboles sin fruta de-
-uja ser llamados en latin / a-
+e otros arboles sin fruta {LAT. de-
+uja} ser llamados en latin / a-
 q<ue>llos lugares que son apa<r>-
 tados / e son fuera de carrera
 e de poblado e estos logares
 son dichos por derecha rrazo<n>
-deuja en latin por que non
+{LAT. deuja} en latin por que non
 pasan por y ningunos e
-son dichos aujaria por que}
+son dichos {LAT. aujaria} por que}
 {CB2.
-andan y las abes luc<us> es
+andan y las abes {LAT. luc<us>} es
 dicho en latin luga<r> do a-
 ues pasçen la tierra e ay
 muchedunbr[e] de arboles
@@ -3072,12 +3072,12 @@ e puede see<r> dicho lugar
 do alunbre por que en tal
 luga<r> fazian sac<ri>fiçio los
 gentiles en onrra a sus
-dio[s]es e confruges el dicho
+dio[s]es e {LAT. confruges} es dicho
 en latin lugares do sien-
 pre corren vientos que-
 brantan el luga<r> / o que q<u><<i>>e<r>
 que fallan y del conbate<r>
-que se conbaten ¶ Sotu<us>
+que se conbaten ¶ {LAT. Sotu<us>}
 es dicho en latin lugar q<ue>
 nos llamamos sotos e
 son lugares muy gran-
@@ -3124,12 +3124,12 @@ ysidrio en tierra de judea / e
 en tierra gerico / e en ti[e]rra
 de zoaran / es vn estanque}
 {CB2.
-que dizen en latin lac<us> a-
-fraçinj e este mjsmo est[*a]nq<ue>
+que dizen en latin {LAT. lac<us> a-
+fraçinj} e este mjsmo est[*a]nq<ue>
 es y llamado ma<r> muerto
 por vnas rrazones que
 oyestes de suso e ha este
-nonbre lac<us> por rrazon q<ue>
+nonbre {LAT. lac<us>} por rrazon q<ue>
 ha las aguas llenas toda<<s>>
 aq<ue>l llimo que dizen bitu<n>
 q<ue> les faze esta[n]ca<r> ¶
@@ -3149,8 +3149,8 @@ tras auguas e de todo los
 otros estanq<ue>s e es mas para
 sana para cue<r>po de omen
 en judea ha ot<r><<o>> estanq<ue> q<ue> di-
-zen en latin lac<us> gene-
-sarent que es muy gra[n]t
+zen en latin {LAT. lac<us> gene-
+sarent} que es muy gra[n]t
 e tiene en luengo .clxi.}
 [fol. 164v]
 {CB2.
@@ -3285,7 +3285,7 @@ rrios de parayso / e este rrio
 mjsmo entra enla ma<r> que
 dizen mare casspiu<us> e en
 tierra de oriente / a otro que
-dizen en latin orientes e
+dizen en latin {LAT. orientes} e
 este rrio corre por tierra de si-
 ria / e nonbre(^s) orientis por
 que nasçe vien donde nasçe
@@ -3310,12 +3310,12 @@ tierra de arabia e pues q<ue> ha
 mucho corrido entra la ma<r>
 mue<r>ta çe<r>ca jerico e tierra
 de oriente ha ot<r><<o>> rrio que di-
-zen en latin eusis e nasçe
+zen en latin {LAT. eusis} e nasçe
 de vna grant montana q<ue>
 dizen el monte causco e
 ha nonbr[e] este rrio asj por
 que ent<ra> enla ma<r> que dize<n>
-en latin (en latin) eusiu<n> mare
+en latin (en latin) {LAT. eusiu<m>} mare
 entra con otros rrios mu-
 chos e en tierra de siçilia
 corre el rrio que dizen çin-
@@ -3361,7 +3361,7 @@ rriberas njn corre por luga-
 res çiertos / e semeja q<ue>
 corre atras e da consigo
 en brazo de ma<r> que di-
-zen en latyn lac<us> sin<us>
+zen en latyn {LAT. lac<us> sin<us>}
 entre tierra que dizen
 caf<ri>a e entre tierra que
 dizen juonja e en[e]sta}
@@ -3373,7 +3373,7 @@ dixieron don atano que
 fue rrey delos sicas este
 rrio nasçe de vnas monta-
 nas que dizen en latin
-rrefrey montes e este rrio
+{LAT. rrefrey montes} e este rrio
 corre entre medias delas
 dos pa<r>tes del mundo de pa<r>te
 de erupa / e de asia e desçe-
@@ -3532,21 +3532,21 @@ lljujana de veue<r> en tierra
 de ytalia es vna pa<r>tida
 de tierra de veneçia ha vn
 estanq<ue> que nonbr[e] en latin
-lac<us> vent<us> e de q<u><<i>>en nasçe
-el rrio q<ue> dizen nu<us> e este
+{LAT. lac<us> vent<us>} e de q<u><<i>>en nasçe
+el rrio q<ue> dizen {LAT. nu<us>} e este
 estanq<ue> tanto es de gra[n]d
 e fiero que faze y grandes}
 {CB2.
 tenpestades como enla
 ma<r> e en tierra de capa-
 doçia ha dos estanq<ue>s el vno
-ha nonbre en latin lac<ri>n<us>
-e el ot<r><<o>> anu<us> luc<er>n<us> por esta
+ha nonbre en latin {LAT. lac<ri>n<us>}
+e el ot<r><<o>> {LAT. anu<us> luc<er>n<us>} por esta
 rrazon es dicho que en ot<r><<o>>
 tienpo solie seer que por la
 muchedu<n>dre delos pescados
 que sacaua<n> dende daua<n>
-portadgo auen<us> e el ot<r><<o>> esta<n>q<ue>
+portadgo {LAT. auen<us>} e el ot<r><<o>> esta<n>q<ue>
 es dicho por rrazon que
 non puede vola<r> sobre el
 njnguna aue que sea e esta
@@ -3628,22 +3628,22 @@ sabed q<ue> asi como dize sant
 sidrio este elemento que
 dezimos augua ha muchos
 nonbres dizenle en lati<n>
-flum<us> a la agua q<ue> corre to-
+{LAT. flum<us>} a la agua q<ue> corre to-
 da via e non se seca e lla-
 man al agua propia me<n>-
-te en latin flume<n> e este
+te en latin {LAT. flume<n>} e este
 nonbre tanto q<u><<i>>e<r> dezir en
 n<uest>ro leu<n>guaje como rrio e por
 esta rrazon p<ri>mera mente
 es de p<ri>mero le deue ome<n>
-conta<r> de flume<n> q<ue> es agua
+conta<r> de {LAT. flume<n>} q<ue> es agua
 a q<ue> nos llamamos rrio q<ue>
-non del flumjo que es pa-
+non del {LAT. flumjo} que es pa-
 labra de latin que es dicha
 por q<ue> corre el agua e deue-
 des saber que esta palabra
-que es dicha por latyn flu-
-men por q<ue> nos entendemos
+que es dicha por latyn {LAT. flu-
+men} por q<ue> nos entendemos
 en[e]l rromance los rrios q<ue> corre<n>
 sienp<re> / e las aguas han
 otros nonbres que son me-
@@ -3660,15 +3660,15 @@ q<u><<i>>e<r> q<ue> sean rriujson ot<r><<o>>si llama-
 das las aguas por rrazon
 que dellas se rriega toda
 la tierra / e todos los canpos
-Qirges es dicho en latin(<n>)
+{LAT. Qirges} es dicho en latin(<n>)
 el luga<r> que es muy fondo
 q<u><<i>>e<r> sea rrio / o q<u><<i>>e<r> ma<r> e tal
 luga<r> como llamamos
 nos pielago en rroma<n>çe
-pute<us> es dicho en latin lu-
+{LAT. pute<us>} es dicho en latin lu-
 ga<r> que es cabado muy fo<n>-
 do / e de q<ue> saca<n> agua a este
-tal llamamos nos poço fon<e>s
+tal llamamos nos poço {LAT. fon<e>s}
 es dicho en latin luga<r>
 do nascen las aguas a este
 lugar dezimos nos fue<n>te
@@ -3706,7 +3706,7 @@ be en sy sesenta rrios gran-
 des desçiende pa<r>tes por
 siete rriberas e entra enla
 ma<r> que dizen en latin
-mare pontjcu<n> en tierra de}
+{LAT. mare pontjcu<n>} en tierra de}
 {CB2.
 gallia el rrio que dize<n>
 rruedano e dizenle en [*la]-
@@ -3730,12 +3730,12 @@ derecha mente fasta que
 caye enla ma<r> que dize<n>
 ocçiano en espana corre
 el rrio que dizen ebro a
-este dizen en latin yberi<us>
+este dizen en latin {LAT. yberi<us>}
 por que puede see<r> llama-
 da espana yberia e en tie-
 rra de galljzia corre el rrio
 que dize mjno e a este
-rrio dize<n> en latyn mjne<us>}
+rrio dize<n> en latyn {LAT. mjne<us>}}
 [fol. 169v]
 {CB2.
 e este nonbre ha de color del

@@ -65,21 +65,21 @@ deno & puso en <e>l çielo cosas claras & luzjas segu<n> q<ue> so<n> las estrell
 {IN5.} Segun que fallamos por escripto la tyerra q<ue>
 es elemento mas baxo ha syete nonbres e<n>
 latyn e son estos: {LAT. tierra telus humus ari-
-da sicta sola epes.} Tyerra es dicha porq<ue> la
+da sicta sola epes.} {LAT. Tyerra} es dicha porq<ue> la
 pisamos o porque sufre todas las cosas so-
-bre sy & telus es dicha en el laty<n> la tierra q<ue> lieua fruto
-alguno o es gujsada de leuarlo. Humus es dicha en laty<n>
+bre sy & {LAT. telus} es dicha en el laty<n> la tierra q<ue> lieua fruto
+alguno o es gujsada de leuarlo. {LAT. Humus} es dicha en laty<n>
 los estanques & los lugares que non son para fruto nj<n>-
-guno. Arida es dicha tierra seca donde no<n> ay agua
+guno. {LAT. Arida} es dicha tierra seca donde no<n> ay agua
 njnguna e tierra q<ue> todo sienpre quema segun que
-es la tyerra de Lybia. Sycta es dicha algun poqujllo
+es la tyerra de Lybia. {LAT. Sycta} es dicha algun poqujllo
 leue e seca segun que es la tyerra de Judea. E
-solun es dicha tierra fyrme e estable segun q<ue>
-son los montes e las pen<n>as. E obes es di-
-cha ab Opybus segun que es la tierra de Yndya
+{LAT. solun} es dicha tierra fyrme e estable segun q<ue>
+son los montes e las pen<n>as. E {LAT. obes} es di-
+cha {LAT. ab Opybus} segun que es la tierra de Yndya
 que es rryca por oro e por plata & por piedras
 preçiosas. E la tyerra es dycha rredonda en guy-
-sa de rrueda onde es dicha en latyn orbys que tan-
+sa de rrueda onde es dicha en latyn {LAT. orbys} que tan-
 to qujere dezjr como rredonda onde si alguno es-
 toviese suso en el ayre e catase so sy toda la tye-
 rra & todo lo alto de los mo<n>tes & todo lo baxo de los
@@ -195,7 +195,7 @@ tra la plaga q<ue> dize<n> de meredies e cae en la mar
 q<ue> dize<n> el mar Rrubro. E esta tierra de Yndia de
 que dezjmos acabase e ençierrase en la parti-
 da que dize<n> oçidente & porque dize<n> a la tierra
-Yndia dize<n> a esa mar en latyn Yndus oçeanus.
+Yndia dize<n> a esa mar en latyn {LAT. Yndus oçeanus.}
 E en esta mar de tierra de Yndia ay vna ysla
 que dizen Probana en q<ue> ay çibdades rricas e
 bie<n> gujsadas. E en esta tierra de Yndia ay dos ve-
@@ -435,7 +435,7 @@ e q<ue> çibdades ay. & de aq<ue>ste rrio q<ue> dize<n> Yndus fas-
 ta el rrio q<ue> dizen Tigris es la tierra q<ue> dize<n> Par-
 chia e ay en ella treynta & tres rreynos bie<n> pu-
 estos & bie<n> gujsados e en esta tierra q<ue> dizen
-segun el latyn Parchia es vna tierra q<ue> dizen
+segun el latyn {LAT. Parchia} es vna tierra q<ue> dizen
 Arcusya e es vn bue<n> rreynado. & dize<n>le Arcusia
 por rrazo<n> de vn castillo q<ue> ay en ella q<ue> dizen
 Orcusia.
@@ -456,7 +456,7 @@ este rrey poblo vna çibdat q<ue> dizen Persopoly<n>
 e del no<n>bre del tomaro<n> no<n>bre la çibdat e
 toda la tierra. E en esta çibdat de Persopolyn
 fue fallada prymeramente vna arte que
-dizen en latyn ares magyca q<ue> (^es) es vna çiençia}
+dizen en latyn {LAT. ares magyca} q<ue> (^es) es vna çiençia}
 [fol. 129r]
 {CB1.
 de naturas. E alli es vna piedra de tal na-
@@ -531,7 +531,7 @@ Ay luego es tyerra de Antiochia e es asy lla-
 mada Antiochia del nonbre de vn rrey q<ue> ende
 ovo a q<ue> dezjan Antiocho. E esta tierra ovo no<n>-
 bre en otro tienpo Seblata. E ay luego es otra
-tyerra q<ue> dize<n> segun el latyn Comajena & esta çib-
+tyerra q<ue> dize<n> segun el latyn {LAT. Comajena} & esta çib-
 dat fue en otro tye<n>po madre e cabeça de o-
 tras muchas çibdades.}
 [fol. 130v]
@@ -563,7 +563,7 @@ del monte que dize<n> Tabor.
 dize<n> Pe<n>tapolys.}}
 [fol. 131r]
 {CB1.
-Ay luego es otra tierra q<ue> se dize Pentapolis
+Ay luego es otra tierra q<ue> se dize {LAT. Pentapolis}
 en latyn e ha este nonbre por rrazo<n> q<ue> ay en ella
 vnas çibdades q<ue> fuero<n> fondidas por Sodoma e
 Gomorra.
@@ -609,7 +609,7 @@ vezes en el an<n>o o mas.
 {RUB. ¶ De la tierra de E-
 gipto & de otras.}
 En esta tierra de Egipto es la tierra q<ue> dize<n>
-en latyn Tebayda e es asy llamada por vna
+en latyn {LAT. Tebayda} e es asy llamada por vna
 çibdat q<ue> ay ende q<ue> dize<n> Tebas. E esta çibdat
 don Cano fijo del rrey don Agenor quando vjno
 en Egipto pusole su no<n>bre Tebas segun q<ue> a otra
@@ -665,10 +665,10 @@ E ay luego en esta partida de oriente es vn
 castillo que ha no<n>bre Seres e del nonbre deste
 castillo dize<n> a toda la tyerra en derredor Serica
 e a los pueblos Seria e de alli viene la mucha
-seda donde es q<ue> ha la seda nonbre en laty<n> serica.
+seda donde es q<ue> ha la seda nonbre en laty<n> {LAT. serica.}
 E ya oystes de tierra de (^Egy) Egipto e de las
 gentes e de las mo<n>tan<n>as e de la mar. & agora
-veamos de la tierra q<ue> dize<n> en latyn Bratya.
+veamos de la tierra q<ue> dize<n> en latyn {LAT. Bratya.}
 {RUB. ¶ De la tyerra de Bratia
 do son los gamellos.}
 Bratia es llamada la otra del no<n>bre de vn rrio
@@ -767,7 +767,7 @@ yor en q<ue> es vna rrica çibdat q<ue> dize<n> Sarifina & esta
 {RUB. ¶ De la tierra de Galaçia.}
 E ay luego se ayunta tierra de Galaçia del nonbre
 de vnas gentes que son en la tierra que dize<n> en laty<n>
-Gallia. E a estas gentes llamo el rrey don Bytynjo
+{LAT. Gallia.} E a estas gentes llamo el rrey don Bytynjo
 que fuero<n> en ayuda e en acorro del q<ue> avia batalla
 contra otras gentes & ovo de ser q<ue> vençio el rrey
 don Bytynjo onde el despues de la batalla vençi-
@@ -776,7 +776,7 @@ Galaçia porq<ue> dixero<n> a el ellos Galli.
 {RUB. ¶ De la tierra de Frigia
 & de otras tierras.}
 E deuedes saber otrosy q<ue> esta tierra es llamada
-en latyn Frigia e es asy llamada del nonbre de
+en latyn {LAT. Frigia} e es asy llamada del nonbre de
 vna fija de la rreyna don<n>a Ehuropa q<ue> fue q<ue> di-
 xero<n> don<n>a Frigia. E esta mjsma tierra ha otro-
 sy no<n>bre Dardanja del nonbre de vn fijo de do<n>
@@ -792,13 +792,13 @@ que dize<n> Troya e dizenle Troya del nonbre
 de vn rrey q<ue> ovo ende que dixero<n> don Troyo.
 E esta tierra es vn buen rreynado e bie<n> grande.
 & en esta tierra ay otrosy vn castillo que dizen
-segun latyn Vllion. E este castillo es muy
+segun latyn {LAT. Vllion.} E este castillo es muy
 rrico e muy abastado e dize<n>le por no<n>bre Vllio<n>
 del nonbre de vn rrey que ende ovo a q<ue> dixero<n>
 Vllion. E açerca desta tierra yaze tierra de Li-
-conja e otra tierra segun dizen en latyn Caria.
+conja e otra tierra segun dizen en latyn {LAT. Caria.}
 E estas tierras de parte de tierra de Frigia vn
-rrio q<ue> dize<n> en latyn Herynus q<ue> corre entre me-
+rrio q<ue> dize<n> en latyn {LAT. Herynus} q<ue> corre entre me-
 dias e en este rrio ay grandes myneros de
 oro.
 {RUB. ¶ De la tierra de Lidia.}
@@ -810,14 +810,14 @@ q<ue> ha nonbre Çiatria.
 {RUB. ¶ De la tierra Panfilia.}
 E açerca desta tierra q<ue> dize<n> Lidia es tierra de
 Panfilia e desy luego es tyerra q<ue> dize<n> segun
-el latyn Ysauria & ha este no<n>bre por rrazo<n> q<ue> la
+el latyn {LAT. Ysauria} & ha este no<n>bre por rrazo<n> q<ue> la
 co<n>bate el viento de cada parte.}
 [fol. 135v]
 {CB1.
 {RUB. ¶ De la tierra de Çiliçia
 & de otras tierras.}
 E açerca desta tierra de Ysauria es tierra q<ue> dize<n>
-segun el latyn Çiliçia e ha este del no<n>bre
+segun el latyn {LAT. Çiliçia} e ha este del no<n>bre
 de vna çibdat que ende ay que dizen Çiliçia. E
 ovola poblada don Çelis que fue fijo del rrey don
 Agenor e de aquj tomo nonbre toda la tierra de
@@ -869,15 +869,15 @@ por toda la Espan<n>a e acabase en la nuestra mar
 de Espan<n>a.
 {RUB. ¶ De la tierra de Teodosya.}
 En el comjenço desta partida de Ehuropa son
-vnas grandes mo<n>tan<n>as que dizen en latyn Çe-
-fer<um> montes contra setentryo<n> e es otrosy el rrio}
+vnas grandes mo<n>tan<n>as que dizen en latyn {LAT. Çe-
+fer<um> montes} contra setentryo<n> e es otrosy el rrio}
 [fol. 136v]
 {CB1.
 q<ue> dizen Tanays. E a este rrio dize<n> Tanays del no<n>-
 bre de vn rrey que fue en aquella partida q<ue> dixe-
 ron don Tano. E ay otrosy en el comjenço vnos
-grandes estanques & an nonbre en latyn Metyo-
-des paludes e estas aguas entran en la gran
+grandes estanques & an nonbre en latyn {LAT. Metyo-
+des paludes} e estas aguas entran en la gran
 mar çerca de la çibdat que dize<n> Teodosya.
 {RUB. ¶ De la tierra de Tiçia la
 mayor fasta Danuvio.}
@@ -891,13 +891,13 @@ En esta tierra de Tiçia es vna tierra q<ue> dizen
 en latyn Alama e otra tierra que dize<n> Datia
 & desy del rrio Danubio fasta los Alpes es tierra
 de Germanja la mayor. E dize<n> a esta tierra e<n> laty<n>
-Germanja por la gran muchedunbre del pueblo q<ue>
+{LAT. Germanja} por la gran muchedunbre del pueblo q<ue>
 ende ay. E esta tierra de Germanja se acaba a la
 parte de setentrion e parte de oçidente e<n> la
 mar q<ue> dize<n> Oçeano. & esta tierra departe vn rrio
 que dize<n> Rreno & parte de la plaga q<ue> dize<n> mere-
 dies. E en esta tierra de Germanja es vna tierra
-que dizen en latyn Sueçia e dize<n> a esta tyerra}
+que dizen en latyn {LAT. Sueçia} e dize<n> a esta tyerra}
 [fol. 137r]
 {CB1.
 Sueçia del nonbre de vn monte q<ue> ende ay q<ue> dize<n>
@@ -911,7 +911,7 @@ Alemania.}}
 E otrosy en esta tierra e provjnçia de Germa-
 nja es tierra de Alemanja & dyzenle Alemanja
 por rrazo<n> que es aquende de vna agua q<ue> dizen
-en latyn Lemanus lacus e esta tierra es dicha
+en latyn {LAT. Lemanus lacus} e esta tierra es dicha
 en otro nonbre Rrechia.
 {RUB. ¶ Del rrio Danubio.}
 El rrio Danubio naçe de vnas syerras mucho
@@ -922,10 +922,10 @@ siete rriberas asy como el rrio Njlo entra en la
 mar que dize<n> Pontun Mare.
 {RUB. ¶ De la tierra de Aleman<n>a.}
 En esta tierra de Aleman<n>a ay otra tierra que
-dizen en latyn Noltus e dizenle en otro no<n>-
-bre Abajoria e aquj es vna rrica çibdat que
+dizen en latyn {LAT. Noltus} e dizenle en otro no<n>-
+bre {LAT. Abajoria} e aquj es vna rrica çibdat que
 dizen Batispona & segun q<ue> dizen vnos sabios
-Noricus & Pechc<us> son vnos canpos e an tal
+{LAT. Noricus & Pechc<us>} son vnos canpos e an tal
 nonbre en latyn e estos canpos tiene<n> gran
 espaçio & son muy rricos & mucho avastados de
 mucho pan e mucha fruta.}
@@ -935,8 +935,8 @@ mucho pan e mucha fruta.}
 de otras tyerras.}
 En esta partida de Ehuropa contra oriente es
 Françia e aquj se ayunta otra tierra que dizen
-en latyn Terigia e desy es tierra de (^tra) Satrysonja
-& otra tierra que le dize<n> en el latyn Albia.
+en latyn {LAT. Terigia} e desy es tierra de (^tra) Satrysonja
+& otra tierra que le dize<n> en el latyn {LAT. Albia.}
 {RUB. ¶ De tierra de Germanja
 la menor acabase en el
 mar Oçeano.}
@@ -948,14 +948,14 @@ ruega e otra q<ue> dizen Daneya.
 {RUB. ¶ De la tierra de Mesya.}
 E desy del rrio Danubio de parte de oriente
 fasta el mar Mediterrano es vna tierra q<ue> dizen
-Mesya en latyn. A esta tierra dizen Mesya por
+{LAT. Mesya} en latyn. A esta tierra dizen Mesya por
 rrazo<n> que es tierra rrica e mucho abastada de
 buenas mjeses.
 {RUB. ¶ De las tierras de Panonja
 & Vulgaria.}
 E desy es luego otra tierra que dizen segu<n>
-el latyn Panonja la menor e otra tierra que
-dizen segun el latyn Vulgaria.}
+el latyn {LAT. Panonja} la menor e otra tierra que
+dizen segun el latyn {LAT. Vulgaria.}}
 [fol. 138r]
 {CB1.
 {RUB. ¶ De la tierra de Traçia.}
@@ -972,12 +972,12 @@ E desy del mar Mediterrano es tierra de Greçia
 que ende ovo q<ue> dixero<n> don Greco en otro tie<n>po
 dezjanle tierra grande Çetyr. E esta tierra de Gre-
 çia se acaba en la gran mar contra parte del a-
-brigo e avn dize<n> en latyn a esta tierra Hilyn-
-cus.
+brigo e avn dize<n> en latyn a esta tierra {LAT. Hilyn-
+cus.}
 {RUB. ¶ De como se parte
 en seys provjnçias.}
 Esta tierra de Greçia se parte en seys provjn-
-çias a la vna dize<n> segun latyn Dalmaçia &
+çias a la vna dize<n> segun latyn {LAT. Dalmaçia} &
 a la otra Epuy e a la otra Caldas e a la otra
 Tesalia e a la otra Maçedonja e a la otra A-
 caya.
@@ -988,7 +988,7 @@ En esta tierra de Greçia es tierra de Dalmaçia
 [fol. 138v]
 {CB1.
 {RUB. ¶ De la tierra de Epyro.}
-Ay luego es tierra de Epyro e ha no<n>bre Epyrus
+Ay luego es tierra de Epyro e ha no<n>bre {LAT. Epyrus}
 en latyn del nonbre de don Pirro q<ue> fue fijo de do<n>
 Archiles. E en esta tierra ay vna fue<n>te en q<ue> se en-
 çienden las fachas q<ue> llegan al agua e maguer
@@ -997,7 +997,7 @@ metiere<n>(^s) se ençenderan.
 {RUB. ¶ De la tierra de
 Caonja.}
 En esta tierra de Epyro que es muy gran pro-
-vjnçia es otra tierra q<ue> es en latyn llamada Caonja.
+vjnçia es otra tierra q<ue> es en latyn llamada {LAT. Caonja.}
 E dize<n> a la tierra Caonja del no<n>bre de vna çibdat
 que ende ay. E a esta tierra puso nonbre Caonja
 el rrey Eleno porq<ue> por desaventura e por no<n> saber
@@ -1017,12 +1017,12 @@ de Caldas.}}
 [fol. 139r]
 {CB1.
 E ende ay luego es otra tierra q<ue> dize<n> en latyn
-Caldas e dizen a la tierra Caldas del nonbre de
+{LAT. Caldas} e dizen a la tierra Caldas del nonbre de
 vn rrey que ende obo a q<ue> dezjan Callas q<ue> fue fijo
 de don Deuchalio e de don<n>a Pyyra. E esta tierra
 de Caldas se departe en dos provjnçias: a la vna
-dizen Boeçia e a la otra dize<n> en latyn Pelopo-
-nensyo. E a esta mjsma tierra dizen Atica del
+dizen Boeçia e a la otra dize<n> en latyn {LAT. Pelopo-
+nensyo.} E a esta mjsma tierra dizen Atica del
 nonbre de vn rrey que ende fue a q<ue> dixeron do<n>
 Atica.
 {RUB. ¶ De la tierra de Atenas.}
@@ -1039,7 +1039,7 @@ res q<ue> priso la vaca & fizo della sacrifiçio a los
 dioses e desy fynco en este lugar mjsmo & poblo
 ay vna çibdat e pusole nonbre Tebas & desy
 poblo toda la tierra e del no<n>bre de la vaca q<ue>
-dizen en latyn boz puso nonbre a toda esa tie-
+dizen en latyn {LAT. boz} puso nonbre a toda esa tie-
 rra Boeçia.}
 [fol. 139v]
 {CB1.
@@ -1047,12 +1047,12 @@ rra Boeçia.}
 es en tierra de Greçia.}
 Esta mjsma tierra que dizen Aonja ha no<n>bre
 de vna fuente que ende ay que dizen en latyn
-Aon a do estudiauan las musas & fazja<n> sacrifiçio
+{LAT. Aon} a do estudiauan las musas & fazja<n> sacrifiçio
 a don Febo.
 {RUB. ¶ De la tierra de Pelo-
 pone<n>sys en Greçia.}
 E ay luego en tierra de Elladas es otra tierra
-que dize<n> en latyn Peloponensys e dizenle este
+que dize<n> en latyn {LAT. Peloponensys} e dizenle este
 nonbre del nonbre de vn rrey que ende ovo q<ue>
 dixeron don Pelope e otrosy del nonbre de
 vna çibdat q<ue> ay que dize<n> Penolope<n>sys.
@@ -1065,8 +1065,8 @@ En otro tienpo solian ay fazer sacrifiçio a don
 Polo. E en esta tierra de Tesalia naçio don Her-
 coles & don Apolo.
 {RUB. ¶ De la tierra de Maçedonja.}
-E desi es otra tierra q<ue> dizen en latyn Maçe-
-donja e dizenle Maçedonja del no<n>bre de vn
+E desi es otra tierra q<ue> dizen en latyn {LAT. Maçe-
+donja} e dizenle Maçedonja del no<n>bre de vn
 rrey q<ue> fue ende q<ue> dixeron Maçedo & este rrey fue
 sobryno de don Euchalio & pusole este no<n>bre des-
 pues q<ue> ovo el sen<n>orio de la tierra.}
@@ -1082,7 +1082,7 @@ ençima del non fiere viento njn ay njeue nj<n>gu<n>a.
 {RUB. ¶ De las tierras de Maçe-
 donja & de Tesalonjca.}
 En esta tierra de Maçedonja es otra tierra q<ue>
-dize<n> en latyn Tesalonjca. Dizenle Tesalonjca
+dize<n> en latyn {LAT. Tesalonjca.} Dizenle Tesalonjca
 del no<n>bre del rrey don Tesalo que fue fijo de
 Gam e este la poblo.
 {RUB. ¶ De la tierra
@@ -1104,9 +1104,9 @@ En esta tierra de Acaya es otrosy tierra de Arcadia.
 Este nonbre le puso don Archas que fue fijo de do<n>
 Jupiter e de don<n>a Caliste e despues q<ue> torno
 ella la tierra en su sen<n>orio. E a esta tierra dizen otro-
-sy en latyn Sytyonja e ha este nonbre del no<n>bre
+sy en latyn {LAT. Sytyonja} e ha este nonbre del no<n>bre
 del rrey don Sytio que dixero<n>. En esta tierra de
-Arcadia ay vna piedra que dizen en latyn abosto<n>
+Arcadia ay vna piedra que dizen en latyn {LAT. abosto<n>}
 que despues q<ue> vna vez es ençendida nunca se
 puede amatar. E en esta tierra de Arcadia corre
 el rrio que dize<n> Errymacus.
@@ -1117,8 +1117,8 @@ dizen segun latyn tierra de Panonja la mayor
 e esta tierra tiene fasta el mo<n>te q<ue> dizen Apre-
 njno. E esta tierra de Panonja la mayor çercan dos
 rrios muy grandes e muy rrezjos e al vno dize<n>
-en latyn Clarunus & al otro Sanus.
-Ay luego es otra tierra q<ue> dize<n> en latyn Ystria
+en latyn {LAT. Clarunus} & al otro {LAT. Sanus.}
+Ay luego es otra tierra q<ue> dize<n> en latyn {LAT. Ystria}
 & dize<n> a la tierra Ystria del nonbre de vn rryo
 que corre por ay que dizen Ystero e a este rrio di-
 zen otros Danubio.
@@ -1127,7 +1127,7 @@ en Greçia.}}
 [fol. 141r]
 {CB1.
 E açerca desta tierra es otra tierra que dizen
-segun latyn Ytalia e en otro tienpo antiguo de-
+segun latyn {LAT. Ytalia} e en otro tienpo antiguo de-
 zjanla la gran Greçia e despues fue llamada
 Saturnja de don Saturno e oy la dize<n> segun la
 tierra de Latyo por rrazo<n> que don Jupiter echo a
@@ -1164,8 +1164,8 @@ bestia & segun rrey de todas las otras bestias e
 otrosy la çibdat de Rroma es asy como madre &
 cabeça de todas las otras çibdades q<ue> es asi fecha
 a la manera de la cabeça del leon e llama<n> segun
-el latyn vrbis. E otrosy a semejança de los costa-
-dos llama Letanus en latyn a vna partida en
+el latyn {LAT. vrbis.} E otrosy a semejança de los costa-
+dos llama {LAT. Letanus} en latyn a vna partida en
 Rroma alli do es la yglesia de San Juan de Letra<n>
 que dizen.
 {RUB. ¶ De la tierra de Bru<n>-
@@ -1177,7 +1177,7 @@ poblada a la forma e manera & semejança de
 çieruo.
 {RUB. ¶ De la tierra de
 Marruecos.}
-E la çibdat que dize<n> Cartajena segun latyn
+E la çibdat que dize<n> {LAT. Cartajena} segun latyn
 & segun dize<n> vnos actores esta es Marruecos &
 es fecha & poblada a semeja<n>ça & gujsa de buey.}
 [fol. 142r]
@@ -1187,26 +1187,26 @@ Toscana.}
 La çibdat de Troya es fecha & poblada en gujsa de
 (^vaca) cavallo segun q<ue> oystes de suso de tierra de Y-
 talia. En esta tierra de Ytalia es la tierra de Toscana
-& dize<n>le segun el latyn Tuçia por rrazo<n> q<ue> en otro ti-
+& dize<n>le segun el latyn {LAT. Tuçia} por rrazo<n> q<ue> en otro ti-
 enpo fazjan ay muchos sacrifiçios de muchos ga-
 nados.
 {RUB. ¶ De la tierra de
 Canpanja.}
 E otrosy en esta provjnçia mjsma de Ytalia es tie-
 rra de Canpanja e dize<n> a la tierra segun el latyn
-Canpana por rrazo<n> de vna çibdat que ende ay q<ue>
-dizen Capua segun el latyn q<ue> ovo poblada el rrey
+{LAT. Canpana} por rrazo<n> de vna çibdat que ende ay q<ue>
+dizen {LAT. Capua} segun el latyn q<ue> ovo poblada el rrey
 don Capis q<ue> dixero<n>.
 {RUB. ¶ De la tierra q<ue> dize<n> Pulla.}
 E ende luego es tierra de Pulla & es (^asy) ay la
 rrica çibdat que dizen Brundusyo e desdende
-luego es otra tierra que dize<n> segun el latyn Yn-
-bria. & a esta tierra dize<n> Ymbria por rrazo<n> q<ue> esta
+luego es otra tierra que dize<n> segun el latyn {LAT. Yn-
+bria.} & a esta tierra dize<n> Ymbria por rrazo<n> q<ue> esta
 sola rremaneçio en tie<n>po del diluvio.
 {RUB. ¶ De la tierra de Estruria
 & del rrio q<ue> dize<n> Eridano.}
 E otrosy en tierra de Ytalia es otra tierra q<ue> dize<n>
-segun el latyn Estruria e ha este nonbre del rrey
+segun el latyn {LAT. Estruria} e ha este nonbre del rrey
 don Estruco q<ue> dixero<n>. & por esta tierra corre el rrio q<ue>
 dizen el Po & a este rrio mjsmo dizen Eridano. E
 este rrio que dizen Eridano naçe de vna grand}
@@ -1214,11 +1214,11 @@ este rrio que dizen Eridano naçe de vna grand}
 {CB1.
 montan<n>a a que dizen el monte Apenjno & desi este
 rrio a la çima entra en la mar que dizen segun el laty<n>
-mare Adriatycun çerca de la çibdat de Rraverna.
+{LAT. mare Adriatycun} çerca de la çibdat de Rraverna.
 {RUB. ¶ De la tierra de Lonbardia.}
 E ay luego es otra tierra a q<ue> dize<n> segun el latyn
-Lonbardia & ha este nonbre por rrazo<n> q<ue> dizen a los
-pueblos de la tierra en latyn longobardi.
+{LAT. Lonbardia} & ha este nonbre por rrazo<n> q<ue> dizen a los
+pueblos de la tierra en latyn {LAT. longobardi.}
 {RUB. ¶ De la tierra de Veneçia.}
 E ay es luego tierra de Veneçia e dize<n> a la tierra
 Veneçia del nonbre de vn rrey que dixeron don
@@ -1226,7 +1226,7 @@ Veneto q<ue> fue prymeramente & dixero<n>le a esta
 tierra Veneçia.
 {RUB. ¶ De la tierra de Galia.}
 E açerca desta tierra es otra tierra que dizen
-Galia segun el latyn e dizenle este no<n>bre Ga-
+{LAT. Galia} segun el latyn e dizenle este no<n>bre Ga-
 lia porque es todo el pueblo blanco & no<n> es colo-
 rado. E deuedes saber que el rrio q<ue> dize<n> Rreno
 nasçe de los Alpes e va contra la parte de a-
@@ -1241,7 +1241,7 @@ a esta tierra de Galia Belligia. & este sobreno<n>bre}
 {CB1.
 ha del nonbre de vna çibdat q<ue> se llama Belgis. E esta
 tierra de Galia Belligia comjença de vn monte q<ue> dize<n>
-segun el latyn Mones Jomes e va a parte de Aquj-
+segun el latyn {LAT. Mones Jomes} e va a parte de Aquj-
 lon e acabase en la mar de Bretanja.
 {RUB. ¶ De la tierra de Françia.}
 Esta mjsma tierra es llamada Françia del no<n>bre
@@ -1251,15 +1251,15 @@ de Rreno & pusole no<n>bre Françia. E desy poblo la
 tierra en derredor. E porq<ue> dezja<n> a el Fra<n>cus pusole
 nonbre Françia a toda esa tierra. E [^a] esta tierra de
 Françia se ayunta otra tierra q<ue> dizen segun el laty<n>
-Ludonensys Galia e dizenle por sobrenonbre
-segun el latyn Comata por rrazo<n> q<ue> las gentes de
+{LAT. Ludonensys Galia} e dizenle por sobrenonbre
+segun el latyn {LAT. Comata} por rrazo<n> q<ue> las gentes de
 aq<ue>lla tierra traen las crynes luengas.
 {RUB. ¶ De la tierra de
 Narbona.}
 E deuedes saber q<ue> de la parte del abrigo
 ay otra tierra que dizen otrosy Galia & esta
 Galia dizen Galia Narbonensys e dizenle por
-sobrenonbre segun el latyn Narbone<n>sys Galia.
+sobrenonbre segun el latyn {LAT. Narbone<n>sys Galia.}
 E todo este sobrenonbre le dize<n> por rrazo<n> q<ue> las
 gentes de aquella tierra traen los pan<n>os lue<n>-
 gos.}
@@ -1267,19 +1267,19 @@ gos.}
 {CB1.
 {RUB. ¶ De la tierra de Aq<u><<i>>tanja.}
 E desy aq<ue>nde el Rruedano de parte de oçidente
-ay otra tierra q<ue> dize<n> segun el latyn Aqujtanja & esta
+ay otra tierra q<ue> dize<n> segun el latyn {LAT. Aqujtanja} & esta
 tierra es çercada de toda parte de vn rrio q<ue> dize<n>
-en latyn Liger.
+en latyn {LAT. Liger.}
 {RUB. ¶ De Espan<n>a.}
 Açerca desta tierra de Aqujtanja es tierra de Espa-
 n<n>a e ovo primeramente nonbre Hibia del non-
-bre de vn rrio q<ue> dize<n> segun el latyn Hibycus e
+bre de vn rrio q<ue> dize<n> segun el latyn {LAT. Hibycus} e
 nos le llamamos Ebro. E otrosy segun q<ue> oystes
-de comjenço ha nonbre segun el latyn Yspanja
+de comjenço ha nonbre segun el latyn {LAT. Yspanja}
 del no<n>bre de vn rrey q<ue> fue que dixero<n> por no<n>bre
 don Yspalo. E otrosy por derecha rrazo<n> ha no<n>bre
 Esperia por vna estrella q<ue> es en nuestro cabo q<ue>
-es en oçidente q<ue> dize<n> segun el latyn Esperus.
+es en oçidente q<ue> dize<n> segun el latyn {LAT. Esperus.}
 {RUB. ¶ De la tierra de Espan<n>a
 a do se acaba.}
 Esta tierra de Espan<n>a se acaba en la parte del
@@ -1288,9 +1288,9 @@ la tierra en derredor.
 E deuedes saber que en tierra de Espan<n>a a en sy
 çinco provjnçias & cada vna dellas es llamada e
 no<n>brada segun el latyn: e la vna es tierra de
-Tarragona e la otra de Cartajena e la otra
-tierra de Galyzja & la otra de Betica & la otra
-tierra de Tyrgitana & cada vno destos no<n>bres des-
+{LAT. Tarragona} e la otra de {LAT. Cartajena} e la otra
+tierra de {LAT. Galyzja} & la otra de {LAT. Betica} & la otra
+tierra de {LAT. Tyrgitana} & cada vno destos no<n>bres des-
 tas tierras es del no<n>bre de sendas çibdades.}
 [fol. 144r]
 {CB1.
@@ -1309,8 +1309,8 @@ Afer q<ue> fue fijo de don Abrahan. E esta par-
 tida que dizen Africa que es la terçera partida
 de la tierra segun dize sant Ysidro es llamada
 Libia por rrazo<n> q<ue> alli comjença de feryr el vie<n>to
-que dize<n> segun el latyn libes. E a este vie<n>to que
-dizen libes dezjmos aufrico. & otrosi dize<n> otros
+que dize<n> segun el latyn {LAT. libes.} E a este vie<n>to que
+dizen {LAT. libes} dezjmos aufrico. & otrosi dize<n> otros
 que don Epafo que fue fijo de don Jupiter que
 ovo fecho en Egipto vna çibdat que dizen Me<n>-
 fys e ovo vna (^çibdat) fija en vna muger
@@ -1322,59 +1322,59 @@ partida comjença en oriente del rrio que dize<n>
 Yndus e va derechamente por la parte que
 dizen meredies e tiene fazja oçidente fasta
 el mo<n>te que dize<n> Proalante e acabase en la mar
-q<ue> dize<n> segun el latyn mare Gataneum.}
+q<ue> dize<n> segun el latyn {LAT. mare Gataneum.}}
 [fol. 144v]
 {CB1.
 {RUB. ¶ De la tierra de Libia.}
 La prymera provjnçia desta tierra de Africa es
-tyerra de Lybia e dizenle por no<n>bre en latyn Labia
-Çyrmesis porq<ue> en esta tierra ay vna çibdat q<ue> dizen en
-latyn Çirme e esta çibdat es madre e cabeça de
+tyerra de Lybia e dizenle por no<n>bre en latyn {LAT. Labia
+Çyrmesis} porq<ue> en esta tierra ay vna çibdat q<ue> dizen en
+latyn {LAT. Çirme} e esta çibdat es madre e cabeça de
 otras tres çibdades. E (^n) esta tierra de Libia comjença
 de çerca de tierra de Egipto e acabase en la mar
 de vnas gentes q<ue> dizen sylanos e porq<ue> dize<n> a la
 tierra Libia dizen a esa mar q<ue> corre por ay segun el
-latyn mare Lybicun.
+latyn {LAT. mare Lybicun.}
 {RUB. ¶ De la tierra q<ue>
 dize<n> Çirenea.}
 Açerca de tierra de Libia es otra tierra que dize<n>
-segun el latyn Çirenea e dize<n> a la tierra ansy
+segun el latyn {LAT. Çirenea} e dize<n> a la tierra ansy
 del no<n>bre de vna çibdat q<ue> es ay q<ue> dize<n> Çirene e
 del nonbre de vna rreyna q<ue> poblo esa tierra que
 ovo no<n>bre otrosy.
 {RUB. ¶ De la tierra q<ue>
 dize<n> Pe<n>tepolys.}
-E esta tierra mjsma dize<n> segun latyn Pe<n>tepolis
+E esta tierra mjsma dize<n> segun latyn {LAT. Pe<n>tepolis}
 por rrazo<n> q<ue> ay en ella çinco çibdades rricas e bien
 puestas e estas çibdades an tales no<n>bres segun
-latyn: a la vna dize<n> Byrenjce e a la otra Arsynee
-e a la otra Tolomaydis e a la otra Apolonja &
-a la otra Cirene. E estos no<n>bres an estas çibda-
+latyn: a la vna dize<n> {LAT. Byrenjce} e a la otra {LAT. Arsynee}
+e a la otra {LAT. Tolomaydis} e a la otra {LAT. Apolonja} &
+a la otra {LAT. Cirene.} E estos no<n>bres an estas çibda-
 des segun q<ue> oviero<n> aq<ue>llos q<ue> prymero las
 poblaron.}
 [fol. 145r]
 {CB1.
 {RUB. ¶ De la tierra q<ue> dize<n> Tynpolys.}
 E desy luego açerca desta tierra es otra q<ue> dize<n>
-segun el latyn Tynpolis & ha este nonbre porque ha
+segun el latyn {LAT. Tynpolis} & ha este nonbre porque ha
 en sy tres çibdades rricas e bie<n> puestas & an tales
-no<n>bres segun latyn: e a la vna dize<n> Arcasa e a la
-otra dizen Letysmana e a la otra dize<n> Fetete.
+no<n>bres segun latyn: e a la vna dize<n> {LAT. Arcasa} e a la
+otra dizen {LAT. Letysmana} e a la otra dize<n> {LAT. Fetete.}
 {RUB. ¶ De la tierra de By-
 sançe que dizen.}
 E desy ay luego ay otra tierra q<ue> dizen segund el
-latyn Bisançe e esta tierra ha tal no<n>bre por rrazo<n>
+latyn {LAT. Bisançe} e esta tierra ha tal no<n>bre por rrazo<n>
 q<ue> ay en ella dos çibdades bien abastadas e muy
 nobles e an tales no<n>bres segun el latyn: e a la
-vna dizen Andronjos e a la otra Bisançiun.
+vna dizen {LAT. Andronjos} e a la otra {LAT. Bisançiun.}
 {RUB. ¶ De la tierra de
 Cartago.}
 E desy es luego otra tierra q<ue> dize<n> segun latyn
-Çensys e aquj ay vna rrica çibdat q<ue> dize<n> (^carta)
+{LAT. Çensys} e aquj ay vna rrica çibdat q<ue> dize<n> (^carta)
 la gran Cartagena donde fue la rreyna Dido (^e)
 & dixero<n> a esta çibdat Cartago prymeramente por
 nonbre de vn castillo que avia ay q<ue> dezja<n> segun
-latyn Carca. Sobre esta gran Cartagena segu<n> dize<n>
+latyn {LAT. Carca.} Sobre esta gran Cartagena segu<n> dize<n>
 algunos sabios es Marruecos a do vjno gra<n> poder
 de Rroma e destruyola e despues fue poblada
 de cabo e guarneçida noblemente e despues
@@ -1391,17 +1391,17 @@ Mumjdia.}
 E desy luego es tierra de Mumjdia donde fue vn
 rrey q<ue> dezjan Yngurçia e rreyno ay gra<n> tyenpo.
 E en esta tierra de Mumjdia es vna buena çibdat
-que dize<n> segun latyn por no<n>bre Ypone & en esta
+que dize<n> segun latyn por no<n>bre {LAT. Ypone} & en esta
 çibdat fue ob<is>po el bienaventurado sant Agostyn.
 {RUB. ¶ De la tierra de
 Mauritanja.}
 E desy luego es otra tierra q<ue> dize<n> segun latyn
-Mauritanja e esta es la tierra de los negros.
+{LAT. Mauritanja} e esta es la tierra de los negros.
 Esta es muy gran tierra e ha muy gran termjno.
 {RUB. ¶ De la tierra de
 Estyfensys.}
 En esta tierra de Mauritanja es vna tierra que
-dizen segun el latyn Estyfensys e esta tierra ha
+dizen segun el latyn {LAT. Estyfensys} e esta tierra ha
 no<n>bre Estyfensys del nonbre de vn castillo que
 ende ay que le dizen por nonbre Estyfysys.
 {RUB. ¶ De la tierra q<ue> dize<n> Çesarea.}
@@ -1412,8 +1412,8 @@ que dize<n> Çesarea.}
 {RUB. ¶ De la tierra de Mauri-
 tanja Tyrgyntanja.}
 E ende luego es otra tierra a q<ue> dize<n> Mauritanja
-e dize<n>le por sobrenonbre segun el latyn Maurita-
-nja Tyrgyntanja e ha esta tierra nonbre del no<n>bre
+e dize<n>le por sobrenonbre segun el latyn {LAT. Maurita-
+nja Tyrgyntanja} e ha esta tierra nonbre del no<n>bre
 de vna çibdat que ende ay que dize<n> Tyngy e es
 madre e cabeça de otras muchas çibdades.
 {RUB. ¶ De la tierra q<ue>
@@ -1457,7 +1457,7 @@ asi como el caldero fyerue sobre el fuego.
 {RUB. ¶ De la tierra de Gades.}
 En las postrymeras partidas de Africa de par-
 tes de oçidente es vna çibdat que dize<n> segun
-el latyn Gades e esta çibdat oviero<n> poblada
+el latyn {LAT. Gades} e esta çibdat oviero<n> poblada
 vnas gentes q<ue> dizen los fenjçianus & del no<n>bre
 desta çibdat dizen a esa mar que corre por ay
 el mar Gadataneo.}
@@ -1534,7 +1534,7 @@ cuajada toda.
 {RUB. ¶ De las ynsulas Orcades
 & son treynta & tres.}
 E otrosy en el mar Oçeano allende de Bretan<n>a
-son vnas ynsulas que dize<n> segun el latyn Orcades
+son vnas ynsulas que dize<n> segun el latyn {LAT. Orcades}
 e son por cuento treynta e tres & destas yslas
 son pobladas las treze e las otras veynte son por
 poblar.
@@ -1542,7 +1542,7 @@ poblar.
 Gorgones.}
 Açerca del monte que dizen Atalante en la
 mar que dizen Oçeano ay vnas yslas que
-dizen Gorgones ynsule en latyn e aquj mo-
+dizen {LAT. Gorgones ynsule} en latyn e aquj mo-
 raron en otro tienpo vnas mugeres q<ue> dezjan
 gorgones. E segun que leemos en los actores
 por pecado que fezjeron estas mugeres co<n>tra Dios}
@@ -1553,7 +1553,7 @@ mudaronse en culebras e todos sus cuerpos fuero<n>
 a desora cobiertos de culebras.
 {RUB. ¶ De la ysla Esperide.}
 E otrosy ay luego ay otras yslas que dizen
-segun el latyn Esperide. E dizenles Esperide del
+segun el latyn {LAT. Esperide.} E dizenles Esperide del
 nonbre de vna çibdat que ende ay q<ue> dize<n> Esperide.
 E estas yslas son de partes de tierra de Mauri-
 tanja e son so el monte q<ue> dize<n> Atalante. & segu<n>
@@ -1577,7 +1577,7 @@ en la tierra.}
 {CB1.
 {RUB. ¶ De la ysla Pardjta.}
 E otrosy en el mar Oçeano ay otra ysla q<ue> dizen
-Pardita segun el latyn. E esta tierra es muy rrica
+{LAT. Pardita} segun el latyn. E esta tierra es muy rrica
 e muy abastada de todas las cosas del mundo e
 es muy viçiosa sobre todas las tierras del mundo
 e a esta tierra dize<n> Pardita porq<ue> quando la busca<n>
@@ -1606,7 +1606,7 @@ sienpre durasen e q<ue> nunca se podiesen perder}
 fizo ay fazer dos pilares & pusoles nonbres: Gades
 Hercoles que los que eran por venjr sopiesen que
 fasta alli conquyriera el toda tierra de Espan<n>a
-e q<ue> aq<ue>llos eran sus mojones ca Gades tanto quj-
+e q<ue> aq<ue>llos eran sus mojones ca {LAT. Gades} tanto quj-
 ere dezjr en latyn como mojones.
 {RUB. ¶ De la ysla de Fortunante.}
 E otrosy otras yslas ay en el mar Oçeano que
@@ -1635,7 +1635,7 @@ En el mar Mediterrano es vna ysla q<ue> dizen Çi-
 prus e es contra tierra de Syria. E a esta ysla
 dize<n> Çiprus del nonbre de vna çibdat q<ue> ende ay q<ue>
 dizen Çipre. E a esta ysla mjsma dizen otrosy
-segun el latyn Pafus del nonbre de vna çibdat q<ue>
+segun el latyn {LAT. Pafus} del nonbre de vna çibdat q<ue>
 ende ay q<ue> dizen otrosy Pafo en esta ysla fezjero<n>
 en otro tienpo sacrifiçio a Don<n>a Venus.
 {RUB. ¶ De la ysla Creta.}
@@ -1722,8 +1722,8 @@ E desy es otra ysla q<ue> dize<n> Melos. E es vna de las
 mjsma ysla es llamada Paro<n> del no<n>bre de Do<n> Pare-
 atan fijo de don Filomelo e en esta ysla nasçe
 el marmol mucho aluo e dize<n>le por sobreno<n>bre
-segun el latyn Marmor puryum e aquj fallan
-aquella piedra preçiosa q<ue> dize<n> Sardyys.
+segun el latyn {LAT. Marmor puryum} e aquj fallan
+aquella piedra preçiosa q<ue> dize<n> {LAT. Sardyys.}
 {RUB. ¶ De la ysla Çios.}
 E ay luego es otra ysla a q<ue> dize<n> Çios e aquy
 naçe vna espeçia que dize<n> Mastich.
@@ -1742,14 +1742,14 @@ rrey don Syculo que dixero<n> q<ue> fue hermano del}
 {CB1.
 rrey don Ytalo q<ue> fue rrey de toda Ytalia. E es
 otrosy llamada Tynacria por rrazo<n> q<ue> ay en ella tres
-montes: el vno ha nonbre segun el latyn Pelorus
-e el otro Pasçinus & el otro Libenes.
+montes: el vno ha nonbre segun el latyn {LAT. Pelorus}
+e el otro {LAT. Pasçinus} & el otro {LAT. Libenes.}
 {RUB. ¶ De la ysla Etana.}
 En esta ysla es el mo<n>te q<ue> dize<n> Etana a
 do sale vn fumo que fiede como piedra sufre e
 en la mar çerca desta ysla son dos lugares peligro-
-sos q<ue> dize<n> por nonbre segun el latyn Estilla e
-Cabredis e son tales lugares que sy por ave<n>tu-
+sos q<ue> dize<n> por nonbre segun el latyn {LAT. Estilla} e
+{LAT. Cabredis} e son tales lugares que sy por ave<n>tu-
 ra acaesçe ay naves qujebra<n> por pedaços o se
 funde<n> de todo en todo. E aquj fueron en esta
 ysla en otro tienpo vnas gentes que dezjan
@@ -1775,15 +1775,15 @@ fumo e de la njebla grande destas yslas se leua<n>-
 tarian grandes vientos semejo a los neçios e a los
 desentendidos q<ue> el tenja en su poder a los vientos.
 E estas mjsmas yslas son otrosy llamadas segu<n>
-el latyn Clecunee porq<ue> arde<n> entre si todo sienpre
+el latyn {LAT. Clecunee} porq<ue> arde<n> entre si todo sienpre
 asy como el monte que dize<n> Etana. E estas ys-
 las son contra vna tierra que dize<n> tierra de Mu-
 mjdia por no<n>bre e estas yslas son por cuenta
 nueue e han no<n>bre segun el latyn: e la vna
-es Liparus e la otra es Erifusa e la otra es Fasta
-e la otra q<ue> dize<n> Hieran e a la otra Astrogile di-
-dicue e la otra Erifusa & la otra Fasta e la otra
-Evon e la otra Mentipodes & la otra Sen<n>ores.
+es {LAT. Liparus} e la otra es {LAT. Erifusa} e la otra es {LAT. Fasta}
+e la otra q<ue> dize<n> {LAT. Hieran} e a la otra {LAT. Astrogile di-
+dicue} e la otra {LAT. Erifusa} & la otra {LAT. Fasta} e la otra
+{LAT. Evon} e la otra {LAT. Mentipodes} & la otra {LAT. Sen<n>ores.}
 {RUB. ¶ De las yslas çerca de Marsella.}
 E desy luego ay son otras yslas açerca de
 Marsella e son enfruente de la provjnçia de
@@ -1830,7 +1830,7 @@ dizen culubria e esta es bestia de tal natura q<ue> es
 toda cobierta de culebras.
 {RUB. ¶ De las yslas Bareales.}
 En Espan<n>a ay otrosy dos yslas q<ue> an nonbre segun
-al latyn Bareales ynsule e a estas yslas llaman los
+al latyn {LAT. Bareales ynsule} e a estas yslas llaman los
 omes segun el rromançe: Mallorca e Mjnorca aquj fue-
 ron falladas prymeramente las fondas q<ue> son vnos
 de los buenos ystrumentos q<ue> son para tyrar piedras.
@@ -1875,7 +1875,7 @@ es el ynfierno en medio de la tierra donde dize
 el Evangelio que el ynfierno es en medio de la
 tierra e dizenlo los filosofos que es en el mas
 baxo lugar & en el mas fondo onde por esta rrazo<n>
-es llamado el ynfierno en latyn Novisyma tierra.
+es llamado el ynfierno en latyn {LAT. Novisyma tierra.}
 E este lugar es muy espa<n>table e es lleno de fuego}
 [fol. 154v]
 {CB1.
@@ -1991,8 +1991,8 @@ los montes q<ue> dize<n> Acroçeranuy e an este nonbre}
 estos montes por rrazo<n> q<ue> son mucho altos & porq<ue> suele<n>
 ay caer muchos rrayos ca en lengua de griego ta<n>-
 to qujere dezjr çeranuos como rrayo e estos mo<n>tes
-comjençan de vn lugar q<ue> dizen en latyn Porte cas-
-pie e tiene<n> fasta la fuente a do naçe el Tybre.
+comjençan de vn lugar q<ue> dizen en latyn {LAT. Porte cas-
+pie} e tiene<n> fasta la fuente a do naçe el Tybre.
 {RUB. ¶ De los mo<n>tes q<ue> dize<n> Proborey.}
 En tierra de Escoçia son los mo<n>tes q<ue> dize<n> Proborey
 montes e dize<n> a estos montes Proborey porq<ue>
@@ -2061,7 +2061,7 @@ con el vjnagre e co<n> otros muchos engenos fizo
 rronper las pen<n>as e q<ue>brantar muy grandes sie-
 rras e fizo por ay pasada el e toda su hueste
 e por ende dize<n> aq<ue>llos lugares q<ue> el q<ue>branto e<n>
-latyn Arpenjne Alpes.
+latyn {LAT. Arpenjne Alpes.}
 {RUB. ¶ Del mo<n>te q<ue> dize<n> Etna
 que es en Seçilya.}
 En tierra de Seçilia es el monte q<ue> dize<n> Etua &
@@ -2140,13 +2140,13 @@ rra e q<ue> no<n>bres an e por q<ue> rrazo<n>.
 {RUB. ¶ De los collados de los mo<n>tes.}
 E deuedes saber q<ue> [^lo] q<ue> nos llamamos en los montes
 collados an los no<n>bres en latyn por dos rrazon<e>s
-segun q<ue> vos començe e an no<n>bres en laty<n> Colles
-e Julga. Colles dezjmos lo q<ue> apareçe en los mo<n>-
+segun q<ue> vos començe e an no<n>bres en laty<n> {LAT. Colles}
+e {LAT. Julga.} Colles dezjmos lo q<ue> apareçe en los mo<n>-
 tes mas altos e por esta semejança q<ue> asy
 como el cuello pareçe mas alto de los otros
 mjenbros so sy e otrosy los collados que nos
-llamamos en latyn Colles pareçe mas alto en
-los montes q<ue> lo al so sy. Juga que es palabra
+llamamos en latyn {LAT. Colles} pareçe mas alto en
+los montes q<ue> lo al so sy. {LAT. Juga} que es palabra
 e dezjmos nos q<ue> son vnos lugares e<n> los mo<n>-
 tes q<ue> esta<n> mas baxos en rrespeto de lo al q<ue>
 esta a derredor de sy.}
@@ -2154,8 +2154,8 @@ esta a derredor de sy.}
 {CB1.
 {RUB. ¶ Del otero por q<ue> se dize.}
 E otrosy deuedes saber que lo q<ue> nos llamamos
-en rromançe otero llama la escriptura por laty<n> cu-
-mulus. E dezjmos otero logar q<ue> es alto algund
+en rromançe otero llama la escriptura por laty<n> {LAT. cu-
+mulus.} E dezjmos otero logar q<ue> es alto algund
 poco e segun q<ue> dize sant Ysidro al otero podemos
 dezjr mo<n>te peq<ue>n<n>o ca mo<n>te no<n> qujere al dezjr syno<n>
 tierra alta. Otrosy dezjmos valles a aq<ue>llos lugar<e>s
@@ -2166,7 +2166,7 @@ llano e es dicho Canpo porq<ue> non es lugar alto co-
 mo los mo<n>tes mas porq<ue> es lugar que tiene buen
 espaçio e porq<ue> yaze en plano de todas partes.
 {RUB. ¶ De los lugares estrechos.}
-E otrosy llama la escriptura fauçes en el laty<n>
+E otrosy llama la escriptura {LAT. fauçes} en el laty<n>
 a aq<ue>llos lugares q<ue> son estrechos & angostos entra-
 dos entre los mo<n>tes o do qujer q<ue> sea<n> en otro lu-
 gar e tales lugares como estos suelen llamar
@@ -2185,24 +2185,24 @@ dos asy como son vnas montan<n>as en q<ue> non ay}
 njnguna cosa sy no<n> son syluas e otros arboles
 syn fruto njngu<n>o.
 {RUB. ¶ De los lugares q<ue> son fuera de carrera.}
-Evia llama la escriptura a los lugares q<ue> son desa<n>-
+{LAT. Evia} llama la escriptura a los lugares q<ue> son desa<n>-
 parados e son fuera de carreras e estos lugares
 mjsmos llama la escriptura segun derecha rrazon
-juvia porq<ue> no<n> sigue<n> njn pasan por ay njngunos &
+{LAT. juvia} porq<ue> no<n> sigue<n> njn pasan por ay njngunos &
 tales lugares como estos son dichos segun latyn
-amana porq<ue> tan solame<n>te sygue<n> e anda<n> ay las
-aves. Lucus llama(^n) la escriptura lugar do aves es-
+{LAT. amana} porq<ue> tan solame<n>te sygue<n> e anda<n> ay las
+aves. {LAT. Lucus} llama(^n) la escriptura lugar do aves es-
 parze<n> la tierra ayuso de la gran muchedunbre de
-los arboles. Otrosy puede ser dicho lucus por lugar
+los arboles. Otrosy puede ser dicho {LAT. lucus} por lugar
 de gran lunbre e porq<ue> los gentiles suelen fazer
 su sacrifiçio e su onrra a sus dioses.
 {RUB. ¶ Del lugar q<ue> sie<n>pre corre el vie<n>to.}
-Confages llama la escriptura a aq<ue>llos lugar<e>s
+{LAT. Confages} llama la escriptura a aq<ue>llos lugar<e>s
 do sienpre corren los vientos e de la gra<n> viole<n>-
 çia q<ue> se conbate<n> q<ue>bra<n>tan todavia el lugar o que
 qujera q<ue> fallan ay.
 {RUB. ¶ De los sotos.}
-Saltus es palabra de laty<n> e tanto qujere
+{LAT. Saltus} es palabra de laty<n> e tanto qujere
 dezir como lo q<ue> nos dezjmos sotos. E dezjmos so-
 tos a los lugares q<ue> son grandes a todas partes e
 logares atales en q<ue> se faze<n> los arboles muy gra<n>-
@@ -2258,10 +2258,10 @@ el fierro e q<ue> lo faga andar en derredor segun q<ue> faze
 esta piedra q<ue> es en tierra de Yndia e toda piedra
 maguet quanto mas jalde es es mejor.
 {RUB. ¶ De la piedra gaga<n>tes.}
-La piedra q<ue> dize<n> en latyn gagantes fue falla-
+La piedra q<ue> dize<n> en latyn {LAT. gagantes} fue falla-
 da en tierra de Seçilia e fallarla an en la rribera de
-vn rrio que es ay q<ue> dize<n> por no<n>bre en el latyn Ga-
-gatys e del no<n>bre deste rrio posiero<n> nonbre a
+vn rrio que es ay q<ue> dize<n> por no<n>bre en el latyn {LAT. Ga-
+gatys} e del no<n>bre deste rrio posiero<n> nonbre a
 esta piedra gaga<n>tes maguer q<ue> fallan muchas destas}
 [fol. 161v]
 {CB1.
@@ -2275,7 +2275,7 @@ noçer las q<ue> son vyrgenes sy lo son o non lo son e
 lo que es mayor maravilla ençiendese en el agua
 e amatase con el olio.
 {RUB. ¶ De la piedra q<ue> dize<n> abosto<n>.}
-En tierra de Arcadia es vna piedra q<ue> dize<n> abosto<n>
+En tierra de Arcadia es vna piedra q<ue> dize<n> {LAT. abosto<n>}
 en latyn e dize<n>le abosto<n> por esta rrazo<n>: q<ue> despues
 q<ue> es ençendida vna vegada nunca se puede ama-
 tar. E co<n> esta piedra solia<n> fazer los ge<n>tiles mu-
@@ -2288,7 +2288,7 @@ vna lunbre q<ue> todavia ardia e q<ue> vie<n>to njn llu-
 via no<n> lo podia amatar.
 {RUB. ¶ De la piedra q<ue> dize<n> pyrytus.}
 En tierra de Persia dize<n> q<ue> falla<n> vna piedra
-que ha no<n>bre en latyn pyritus e es vna pie-
+que ha no<n>bre en latyn {LAT. pyritus} e es vna pie-
 dra atal amarilla e de color de ala<n>bre & asy
 es foguen<n>a de natura q<ue> muy ligeramente}
 [fol. 162r]
@@ -2296,18 +2296,18 @@ es foguen<n>a de natura q<ue> muy ligeramente}
 echa de sy grandes çentellas. E esta piedra ha no<n>bre
 pyritus porq<ue> q<ue>ma la mano a quje<n> la mucho aprieta.
 {RUB. ¶ De la piedra q<ue> dize<n> pyritis.}
-E otrosy ay otra piedra q<ue> dize<n> en laty<n> pyritys &
+E otrosy ay otra piedra q<ue> dize<n> en laty<n> {LAT. pyritys} &
 dize<n>le los omes piedra byua o pedrenal. & esta pye-
 dra echa grandes çentellas quando la fiere<n> co<n> fierro
 o co<n> piedra e destas çentellas suelen los omes en-
 çender fuego con la yesca e co<n> otras cosas secas.
 {RUB. ¶ De la piedra q<ue> dize<n> selenjtes.}
 En tierra de Persia se faze la piedra q<ue> dizen en
-latyn selenjtes e nos le dezjmos en nuestro latyn
-lunagis por rrazo<n> q<ue> la luna q<ue> ha esta piedra dentro
+latyn {LAT. selenjtes} e nos le dezjmos en nuestro latyn
+{LAT. lunagis} por rrazo<n> q<ue> la luna q<ue> ha esta piedra dentro
 creçe e descreçe segun q<ue> faze la luna.
 {RUB. ¶ De la piedra q<ue> dize<n> dionjsyus.}
-La piedra q<ue> dize<n> en latyn dionjsyus es fosca de
+La piedra q<ue> dize<n> en latyn {LAT. dionjsyus} es fosca de
 color e es rrayada de rrayas bermejas. E esta piedra
 ha nonbre dionjsyus porq<ue> se qujebra de q<ue> se mes-
 cla con el agua. E esta piedra sy la meten en el
@@ -2321,7 +2321,7 @@ de color negro e es piedra q<ue> suena muy bien. E}
 [fol. 162v]
 {CB1.
 en tierra de Frigia dize<n> q<ue> naçe la piedra q<ue> dyzen
-frigyus por nonbre en el latyn. & esta piedra es jal-
+{LAT. frigyus} por nonbre en el latyn. & esta piedra es jal-
 de de color e no<n> es muy pesada njn muy lyujana.
 E esta piedra para la fazer bermeja suelenla me-
 ter en el vjno e desy mete<n>la en el fuego & yaze ay
@@ -2337,7 +2337,7 @@ agua e despues q<ue> es algun poco menguada toda-
 via se va al fondon.
 {RUB. ¶ De la piedra q<ue> dize<n> arabycus.}
 En tierra de Aravia dize<n> q<ue> naçe la piedra q<ue> dize<n>
-segun latyn arabjcus. E esta piedra semeja puro
+segun latyn {LAT. arabjcus.} E esta piedra semeja puro
 marfyl e non ay en ella mancha njn ma<n>zjlla nj<n>guna.
 E esta piedra es de tal natura q<ue> sy la frega<n> a algu<n>a
 cosa sale della vn fuego jalde como el açafran.
@@ -2358,8 +2358,8 @@ llagas o otros lugares algunos en el cuerpo q<ue> deua<n>
 tajar o q<ue>mar asy faze todo el cuerpo adormeçer
 q<ue> no<n> sie<n>te el ome njngun dolor del mundo.
 {RUB. ¶ De la piedra q<ue> dize<n> sarcofagus.}
-La piedra q<ue> dizen sarcofagus en el latyn nasçe en
-vn lugar q<ue> dize<n> en el latyn Troades. E esta piedra
+La piedra q<ue> dizen {LAT. sarcofagus} en el latyn nasçe en
+vn lugar q<ue> dize<n> en el latyn {LAT. Troades.} E esta piedra
 ha no<n>bre sarcofagus porq<ue> los cueros de los omes
 muertos q<ue> son enterrados en esta piedra luego so<n>
 desatados e todos comjdos en menos de quare<n>ta
@@ -2368,7 +2368,7 @@ riente & es luzjente e mas fermosa. Esta piedra es
 contra todos los otros malefiçios e contra todos
 sus enca<n>tamjentos de los magicos.
 {RUB. ¶ De la piedra batraçites.}
-Otra piedra ay q<ue> dize<n> en laty<n> batraçites. & esta
+Otra piedra ay q<ue> dize<n> en laty<n> {LAT. batraçites.} & esta
 piedra es fea e no<n> semeja syno<n> casco lauado &
 esta piedra es rrefez de tajar.
 {RUB. ¶ De la piedra q<ue> dize<n>
@@ -2381,7 +2381,7 @@ sabor e de gostar. E esta piedra ha no<n>bre galatites
 porq<ue> quando la q<ue>bra<n>ta<n> sale della vn humor blanco
 bien asy como leche.
 {RUB. ¶ De la piedra q<ue> dize<n> obsyus.}
-E otra piedra ay q<ue> dize<n> en laty<n> obsyus & esta pie-
+E otra piedra ay q<ue> dize<n> en laty<n> {LAT. obsyus} & esta pie-
 dra es negra de color e trasluzese toda porque ha
 semejança del vidrio q<ue> se trasluze. Suelenla poner
 en las paredes e en los espejos e muchos suele<n> desta
@@ -2393,7 +2393,7 @@ tros poluos e de otras yeruas. & esta piedra na-
 en tierra de Ytalia.
 {RUB. ¶ De la piedra q<ue> dize<n> metridas.}
 En el rrio q<ue> dize<n> Eufrates naçe otra piedra q<ue> dize<n>
-en laty<n> metridas. E esta piedra luze & es clara & de
+en laty<n> {LAT. metridas.} E esta piedra luze & es clara & de
 dyuersos colores & quando fieren en ella los rrayos
 del sol es muy clara.
 {RUB. ¶ De la piedra q<ue> dize<n> eutes.}
@@ -2414,7 +2414,7 @@ las tienen consigo e otrosy luego q<ue> son dese<n>bar-
 gadas sy ge las no<n> tyran dan<n>anse con ella.
 {RUB. ¶ De la piedra fyngites.}
 En tierra de Capadoçia naçe la piedra q<ue> dizen
-por no<n>bre en latyn fyngites. E esta piedra es baça
+por no<n>bre en latyn {LAT. fyngites.} E esta piedra es baça
 e dura como el marmol & trasluzese toda segu<n>
 q<ue> el vidrio. E desta piedra en otro tienpo fizo
 el rrey fazer vn tenplo ta<n> rrico & ta<n> noble q<ue> le
@@ -2424,7 +2424,7 @@ dat avian dentro e tan gran rresplandor como
 sy ardiesen ay dentro çien entorchas grandes
 o como sy oviese ay çien fynjestras.
 {RUB. ¶ De la piedra q<ue> dize<n> emjtes.}
-E otra piedra ay q<ue> dize<n> en latyn emytes & es asy
+E otra piedra ay q<ue> dize<n> en latyn {LAT. emytes} & es asy
 clara & fermosa q<ue> no<n> semeja syno<n> marfil. & segun
 dize<n> muchos desta piedra fue fecho el sopulcro
 en q<ue> fizo el rrey Alixandre enterrar al rrey Dario.
@@ -2434,40 +2434,40 @@ llamanla en otro nonbre perus.}
 [fol. 164v]
 {CB1.
 {RUB. ¶ De la piedra q<ue> dize<n> ofrates.}
-Otra piedra ay q<ue> dize<n> por no<n>bre en latyn ofrates
+Otra piedra ay q<ue> dize<n> por no<n>bre en latyn {LAT. ofrates}
 e esta piedra ha no<n>bre atalfea e es como casco
 lauado. Con esta piedra suelen allanar & fazer eso (^n)
 mjsmo q<ue> con la esponza.
 {RUB. ¶ De la piedra q<ue> dize<n> malanjtes.}
-E otra piedra ay q<ue> dize<n> en latyn malanjtes. & esta
+E otra piedra ay q<ue> dize<n> en latyn {LAT. malanjtes.} & esta
 piedra ha este no<n>bre atal porq<ue> quando la q<ue>bra<n>tan
 sale della vn xugo atal q<ue> es duçe como la mjel.
 {RUB. ¶ De la piedra esmyris.}
-Otra piedra ay q<ue> dize<n> en latyn ysmyris & esta es
+Otra piedra ay q<ue> dize<n> en latyn {LAT. ysmyris} & esta es
 vna piedra mucho aspera e de leue nunca se puede
 q<ue>brantar. E esta piedra es tan fuerte de natura
 q<ue> todas cosas q<ue>branta.
 {RUB. ¶ De la piedra q<ue> dize<n> erisytes.}
 En tierra de Egipto naçe la piedra q<ue> dize<n> en laty<n>
-erisites amnjtes q<ue> es piedra q<ue> semeja al vidryo
+{LAT. erisites amnjtes} q<ue> es piedra q<ue> semeja al vidryo
 en la color synon q<ue> es dura e esta piedra nasçe en
 tierra de Arabia e en tierra de Egipto.
-{RUB. ¶ De la piedra q<ue> dize<n> en latyn vn<ar>
+{RUB. ¶ De la piedra q<ue> dize<n> en latyn {LAT. vn<ar>}
 & nasçe en tierra de Etiopia.}
-La piedra q<ue> ha nonbre en latyn vn<ar> nasçe en tie-
+La piedra q<ue> ha nonbre en latyn {LAT. vn<ar>} nasçe en tie-
 rra de Etiopia e es de color como verde mas
 quando la q<ue>brantan mas alua es q<ue> la leche.
 {RUB. ¶ De la piedra q<ue>
 dize<n> coranus.}}
 [fol. 165r]
 {CB1.
-Otra piedra ay q<ue> dize<n> en latyn coranus & esta pie-
+Otra piedra ay q<ue> dize<n> en latyn {LAT. coranus} & esta pie-
 dra es mucho alua e mas dura q<ue> el marmol.
 {RUB. ¶ De la piedra meloçius.}
 En tierra de Egipto naçe otra piedra q<ue> dizen
-en latyn meloçius e es piedra como verde de color
+en latyn {LAT. meloçius} e es piedra como verde de color
 & es grande. E en tierra de Ytalia naçe la piedra q<ue>
-dize<n> en latyn tusculanus e dize<n>la tusculanus del
+dize<n> en latyn {LAT. tusculanus} e dize<n>la tusculanus del
 nonbre del lugar donde naçe esta piedra e es
 de natura de fuego e quando la mete<n> en el fuego
 rrespenda muy fuerte e echa de si gra<n>des çe<n>tellas.
@@ -2478,19 +2478,19 @@ muy clara quando la vntan con olio.
 {RUB. ¶ De la piedra sysmyus.}
 E otrosy desta natura ay otra piedra de color
 verde e esta piedra es muy contraria al fuego.
-Otra piedra ay q<ue> dize<n> en latyn sysmyus & es piedra
+Otra piedra ay q<ue> dize<n> en latyn {LAT. sysmyus} & es piedra
 muy tierna mas es mucho alua. E esta piedra a
 tal vyrtud que quando la vnta<n> co<n> olio & la esca-
 lientan al fuego fazese toda negra e paresçe
 dura.
 {RUB. ¶ De la piedra especularis.}
-E otra piedra ay que dize<n> en latyn especularis
+E otra piedra ay que dize<n> en latyn {LAT. especularis}
 & ha no<n>bre especularis porq<ue> se trasluze toda se-
 gun q<ue> faze el vidrio. E esta piedra fue fallada}
 [fol. 165v]
 {CB1.
 prymeramente en Espan<n>a çerca de vna çibdat que
-dize<n> en latyn Segobica. E esta piedra fallan de yuso
+dize<n> en latyn {LAT. Segobica.} E esta piedra fallan de yuso
 de la tierra e desy sacanla luego fuera e fiendenla
 e fazen della quatro pedaços en q<ue> qujere<n> fazer.
 {RUB. ¶ Agora co<n>taremos del
@@ -2501,7 +2501,7 @@ sidro en su libro e segun q<ue> nos ensen<n>a vn filosofo
 en el libro q<ue> dize<n> (N)[M]apa Mundi. E agora veamos en-
 çima del eleme<n>to del agua. E el agua es dicho ele-
 mento porq<ue> es ygual de suso onde segun esta rrazo<n>
-mjsma la mar ha no<n>bre en latyn equor porque la
+mjsma la mar ha no<n>bre en latyn {LAT. equor} porque la
 mar o otra agua qualqujer q<ue> sea es ygual de su-
 so todavia quando esta queda e no<n> faze tenpes-
 tad. E deuedes saber q<ue> este elemento es asy como
@@ -2543,7 +2543,7 @@ vyrtud.
 {RUB. ¶ De la fuente Çiteronjs
 para enfermedat.}
 En tierra de Ytalia ay vna fuente que dizen
-segun el latyn Fones Çiteronjs e esta agua desta
+segun el latyn {LAT. Fones Çiteronjs} e esta agua desta
 fuente guaresçe maravillosamente qualqujer
 malatia de enfermedat.}
 [fol. 166v]
@@ -2556,7 +2556,7 @@ q<ue> se ban<n>an ay asy sanos e fermosos como vna
 olyua.
 {RUB. ¶ De la fue<n>te q<ue> faze
 las bozes claras.}
-En vn lugar q<ue> dize<n> en laty<n> Zame & es en la party-
+En vn lugar q<ue> dize<n> en laty<n> {LAT. Zame} & es en la party-
 da de Africa ay vna fuente e es de tal natura q<ue>
 faze las bozes de todos aq<ue>llos q<ue> della beue<n> muy
 claras e muy sanas & fazeles cantar muy duçeme<n>-
@@ -2564,7 +2564,7 @@ te.
 {RUB. ¶ De la fue<n>te Licoryus q<ue>
 faze aborreçer el vjno.}
 En tierra de Ytalia ay vna agua q<ue> dize<n> en laty<n>
-sycoryus e esta agua a tal vyrtud q<ue> faze abo-
+{LAT. sycoryus} e esta agua a tal vyrtud q<ue> faze abo-
 rreçer el vjno a todos quantos della beuen.
 {RUB. ¶ De la fuente Çios.}
 En la ysla que dize<n> Çios ay vna fuente q<ue> ha tal
@@ -2581,7 +2581,7 @@ todos aq<ue>llos q<ue> della beuen.}
 {CB1.
 {RUB. ¶ De la fue<n>te q<ue> dize<n> Çiçiçi & de su vyrtud.}
 E otrosy ay vna fue<n>te en vn lugar e dizenle a la
-fuente en laty<n> Çiçiçi. E esta fue<n>te ha tal vjrtud
+fuente en laty<n> {LAT. Çiçiçi.} E esta fue<n>te ha tal vjrtud
 q<ue> faze a todos aq<ue>llos que della beue<n> q<ue> olujde<n> ente<n>-
 der en duen<n>as e q<ue> se parta<n> de todo pleyto dellas.
 {RUB. ¶ Del estanq<ue> de Boeçia & de sus
@@ -2602,7 +2602,7 @@ q<ue> faze ser loco a todo ome q<ue> della beua.
 {RUB. ¶ De la fuente Letemus
 & de sus vyrtudes.}
 En tierra de Arcadia ay vna fue<n>te q<ue> dize<n> en laty<n>
-Letemus & esta fue<n>te ha tal vyrtud q<ue> toda duen<n>a
+{LAT. Letemus} & esta fue<n>te ha tal vyrtud q<ue> toda duen<n>a
 q<ue> della beua non se puede dan<n>ar porque aya de
 encaeçer syn tie<n>po.}
 [fol. 167v]
@@ -2625,13 +2625,13 @@ tura de amos a dos beue<n> faze<n>se negras & blancas de dos
 colores.
 {RUB. ¶ De la vyrtud de la a-
 gua clytunjnus.}
-En la tierra que dize<n> en latyn Ymbria ay vna agua
-que dize<n> en latyn clitunjnus laos. Esta agua a tal
+En la tierra que dize<n> en latyn {LAT. Ymbria} ay vna agua
+que dize<n> en latyn {LAT. clitunjnus laos.} Esta agua a tal
 vyrtud q<ue> faze a todos aq<ue>llos bueyes q<ue> della beuen
 ser muy grandes e muy gruesos.
 {RUB. ¶ De la agua beatyna paulus.}
 En esta mjsma tierra ay vna agua duçe q<ue> dize<n> en latyn
-beatyna paulus. E esta tierra & agua ha tal vyrtud
+{LAT. beatyna paulus.} E esta tierra & agua ha tal vyrtud
 q<ue> faze creçer las vn<n>as a las bestias q<ue> beue<n> della e
 fazelas que sean muy duras & muy fuertes.}
 [fol. 168r]
@@ -2639,31 +2639,31 @@ fazelas que sean muy duras & muy fuertes.}
 {RUB. ¶ De la agua q<ue> ha no<n>bre
 Afabates.}
 En tierra de Judea ay vna çibdat & ay vna agua &
-ha nonbre en latyn Afabates lacus. E esta agua
+ha nonbre en latyn {LAT. Afabates lacus.} E esta agua
 a tal natura que no<n> dexa ay somorgujar nj<n>gu<n>a
 cosa byua que sea njn cria njnguna cosa nj<n>
 njngun pescado q<ue> sea.
 {RUB. ¶ De la agua q<ue> dize<n> estagu<n>.}
 En tierra de Yndia ay vna agua q<ue> dize<n> en latyn
-syden estagnun. E es agua de tal natura q<ue> nj<n>gu<n>a
+{LAT. syden estagnun.} E es agua de tal natura q<ue> nj<n>gu<n>a
 cosa q<ue> sea no<n> puede ay nadar mas mano a mano
 se va al fondon.
 {RUB. ¶ De la agua q<ue> dize<n> alçes
 lacus & de otras.}
-Otrosy ay otra agua que dize<n> en latyn alçes
-lacus e es de natura contraria desta otra agua
+Otrosy ay otra agua que dize<n> en latyn {LAT. alçes
+lacus} e es de natura contraria desta otra agua
 q<ue> oystes de suso. E esta agua es de tal natura q<ue>
 njnguna cosa q<ue> sea no<n> va al fondo<n> mas todavia
 va & anda a de suso nadando. E en la tierra que dize<n>
-en latyn Frigia ay vna fue<n>te q<ue> ha no<n>bre Agua
+en latyn {LAT. Frigia} ay vna fue<n>te q<ue> ha no<n>bre Agua
 corre piedras con vn poco de agua q<ue> corre abuel-
 tas della. E en la tierra que dize<n> segun latyn
-Acaya corre vna agua q<ue> naçe de vnas piedras &
+{LAT. Acaya} corre vna agua q<ue> naçe de vnas piedras &
 corre a[ ]bueltas dellas. En tierra de Seçilia ay vna
-agua q<ue> dize<n> estis lacus en laty<n> e esta agua es
+agua q<ue> dize<n> {LAT. estis lacus} en laty<n> e esta agua es
 de tal natura q<ue> mano a mano muere<n> con ella los
 q<ue> la beuen. E en tierra de Seçilia ay vna agua q<ue>
-dize<n> en latyn çelonjun estangun & esta agua es
+dize<n> en latyn {LAT. çelonjun estangun} & esta agua es
 de tal natura q<ue> ta<n> fuertemente fiede q<ue> no<n> pue-
 de ay llegar nj<n>gun ome q<ue> sea byuo.}
 [fol. 168v]
@@ -2681,7 +2681,7 @@ esta agua es de tal natura q<ue> se faze amargo tres
 vezes en el dia e otras tres vezes duze.
 {RUB. ¶ De la fue<n>te q<ue> dize<n> Syloa.}
 A rrayz del mo<n>te q<ue> dize<n> Syon ay vna agua q<ue> dize<n>
-en laty<n> fones Syloa. E esta agua es de tal natu-
+en laty<n> {LAT. fones Syloa.} E esta agua es de tal natu-
 ra q<ue> a vegadas asy bulle segun q<ue> faze el agua
 en la caldera sobre el fuego. E esta agua segund
 q<ue> vos dixe fyerue no<n> cada dia njn en çiertas o-
@@ -2883,7 +2883,7 @@ cayan e entren en la mar por vna parte [^&] sale<n> por o-
 tra e caense alla ayuso so tierra son can<n>os por do<n>de
 se tornan a sus madres e a sus lugares.
 {RUB. ¶ Del mar Bermejo.}
-E otrosy deuedes saber q<ue> el mar q<ue> dize<n> Rrubro mare
+E otrosy deuedes saber q<ue> el mar q<ue> dize<n> {LAT. Rrubro mare}
 en laty<n> q<ue> nos llamamos en rromançe el mar Bermejo
 viene del mar Oçeano e deste mar q<ue> oydes dize<n> mar
 Rrubrun porq<ue> ha el agua bermeja. E esta agua es ber-
@@ -2985,7 +2985,7 @@ Seçilia q<ue> es agua atal co<n> q<ue> muere<n> todos aq<ue>llos que
 della beue<n>.
 {RUB. ¶ De la mar Muerta.}
 E otrosy deuedes saber q<ue> en tierra de Judea es vn
-mar q<ue> dize<n> mare Mortun en latyn e deste mar
+mar q<ue> dize<n> {LAT. mare Mortun} en latyn e deste mar
 segun q<ue> vos digo dize<n>le el mar Muerto porq<ue> non
 cria en el njnguna cosa njn dexa otrosy en sy byujr
 njnguna cosa e otrosy porq<ue> no<n> dexa somorgujar
@@ -3031,8 +3031,8 @@ muchos peligros e muy grandes tenpestades e
 entre los otros lugares todos los q<ue> en la mar son
 en q<ue> se faze<n> otrosy muy grandes tenpestades e no-
 tamos mayorme<n>te en la escriptura tres lugares &
-llamamoslos en latyn al vno Stilla e al otro Cabri-
-dis e al otro Syrtes. Stilla llama<n> los sabidores a
+llamamoslos en latyn al vno {LAT. Stilla} e al otro {LAT. Cabri-
+dis} e al otro {LAT. Syrtes.} Stilla llama<n> los sabidores a
 vna pen<n>a q<ue> ha en la mar e ha semejança de vysta
 de ome pareçe de muchas gujsas a los q<ue> la veen de
 luen<n>e. Onde los actores en sus libros dan a aq<ue>lla
@@ -3101,14 +3101,14 @@ E deuedes saber q<ue> flume<n> llama la escriptura a la
 agua propiame<n>te. E este no<n>bre tanto qujere dezjr
 en nuestro rromançe como rrio e por esta rrazo<n> pry-
 mero deue ome contar desta palabra q<ue> dezjmos
-en el latyn flume<n> q<ue> es propiame<n>te dicho por
+en el latyn {LAT. flume<n>} q<ue> es propiame<n>te dicho por
 el agua a qujen nos llamamos rrio q<ue> no<n> de fluvio
 q<ue> es vna tal palabra q<ue> ta<n> solame<n>te es dicha por
 el correr q<ue> corre el agua.
 {RUB. ¶ Del flume<n> q<ue> qujere
 dezjr rrio.}
 E deuedes saber q<ue> esta palabra q<ue> es dicha en
-latyn flume<n> por q<ue> nos entendemos en el rromançe
+latyn {LAT. flume<n>} por q<ue> nos entendemos en el rromançe
 los rrios q<ue> sienpre corre<n> por otras rrazones q<ue> oyre-
 des adelante. E departense en otros nonbres}
 [fol. 176r]
@@ -3137,7 +3137,7 @@ Puteus llama la escriptura logar q<ue> es cavado
 muy fondo e de q<ue> sacan agua e este lugar
 atal llamamos en rromançe pozo.
 {RUB. ¶ De las fue<n>tes q<ue> corre<n>.}
-Fones llama la escriptura al lugar de q<ue> nasçen
+{LAT. Fones} llama la escriptura al lugar de q<ue> nasçen
 las aguas e este lugar llamamos nos en rro-
 mançe fue<n>tes.}
 [fol. 176v]
@@ -3308,7 +3308,7 @@ Meande. E a este rrio dize<n> Meande porq<ue> non ha
 e porq<ue> no<n> ha otrosy çierta madre e este rrio anda
 aca e alla q<ue> semeja q<ue> corre atras & esta atal se-
 mejança deste correr da consigo en vn braço de
-mar que dizen en latyn Mjletus synus entre tie-
+mar que dizen en latyn {LAT. Mjletus synus} entre tie-
 rra q<ue> dize<n> Cafria e la tierra q<ue> dize<n> Jonja.
 {RUB. ¶ Del rrio q<ue> dize<n> en Asya Tanays.}
 E otrosy en la partida de Asya corre vn rrio que
@@ -3441,7 +3441,7 @@ q<ue> llama la escriptura mare Po<n>ticu<m>.
 {RUB. ¶ Del rrio q<ue> dize<n> Rruedano.}
 En la tierra q<ue> llama la escriptura Galia corre el rrio
 que dize<n> Rruedano del no<n>bre de vn castyllo q<ue> ende ay
-q<ue> llama la escriptura en laty<n> Rrodus. E este rrio es
+q<ue> llama la escriptura en laty<n> {LAT. Rrodus.} E este rrio es
 muy rrezjo e muy ayrado e ta<n>to es este rrio gra<n>-
 de q<ue> se no<n> puede pasar sin navio.
 {RUB. ¶ Del rrio q<ue> dize<n> Rreno.}
@@ -3457,7 +3457,7 @@ via derechamente fasta q<ue> cae en la mar q<ue> dizen
 oçeano.
 {RUB. ¶ Del rrio q<ue> dize<n> Ebro.}
 En Espan<n>a corre el rrio q<ue> dize<n> Ebro e a este rrio dize<n>
-en latyn Yberus donde asy fue q<ue> en otro tie<n>po
+en latyn {LAT. Yberus} donde asy fue q<ue> en otro tie<n>po
 ovo no<n>bre Espan<n>a Yberia.}
 [fol. 182r]
 {CB1.
@@ -3581,30 +3581,30 @@ parte de vn vie<n>to que llama la escriptura vulturnus}
 [fol. 184r]
 {CB1.
 e ha por co<n>pan<n>ero a la synjestra el vie<n>to q<ue> dizen
-en latyn currus.
+en latyn {LAT. currus.}
 {RUB. ¶ Del vie<n>to segundo q<ue>
 dize<n> auster abrigo.}
 El segundo viento de los quatro cardjnales o pry<n>-
-çipales qualqujer q<ue> digamos llama la Escriptua aus-
-ter e nos en rromançe llamamosle abrigo. E este
+çipales qualqujer q<ue> digamos llama la Escriptura {LAT. aus-
+ter} e nos en rromançe llamamosle abrigo. E este
 viento ha por conpan<n>ero a la diestra parte el vie<n>to
-que dize<n> en laty<n> euroauste e ha por co<n>pan<n>ero o-
+que dize<n> en laty<n> {LAT. euroauste} e ha por co<n>pan<n>ero o-
 trosy a la synjestra parte el vie<n>to q<ue> llama la (la) Escrip-
-tura austro africus.
+tura a{LAT. ustro africus.}
 {RUB. ¶ Del terçero vie<n>to q<ue> dize<n> favonus.}
 El terçero viento de los quatro prynçipales es el
-viento q<ue> dize<n> en laty<n> favonus e nos le llamamos
+viento q<ue> dize<n> en laty<n> {LAT. favonus} e nos le llamamos
 a este viento en el rromançe favono. E este viento
 ha por co<n>pan<n>ero a la diestra parte el vie<n>to q<ue> llama
 la escriptura africus e ha por co<n>pan<n>ero otrosy
-a la synjestra parte el viento q<ue> dize<n> corrus en laty<n>.
+a la synjestra parte el viento q<ue> dize<n> {LAT. corrus} en laty<n>.
 {RUB. ¶ Del q<u><<a>>rto vie<n>to q<ue> dize<n> sete<n>trio<n>.}
 El quarto viento de los quatro prynçipales lla-
 ma la escriptura setentrion. E este vie<n>to ha por
 co<n>pan<n>ero a la diestra parte el vie<n>to q<ue> llama la Escri-
 tura çirecus e nos llamamosle en rromançe çierço.
 E ha este vie<n>to setentrion por co<n>pan<n>ero a la synjestra
-parte el vie<n>to q<ue> dize<n> en latyn aqujlo<n>. & estos doze
+parte el vie<n>to q<ue> dize<n> en latyn {LAT. aqujlo<n>.} & estos doze
 vie<n>tos fiere<n> & corre<n> por todo el mundo en derredor.}
 [fol. 184v]
 {CB1.
@@ -3636,7 +3636,7 @@ este mjsmo viento es llamado por otro no<n>bre cal-
 {RUB. ¶ Del segundo vie<n>to q<ue>
 dizen auster.}
 El segundo viento de los q<u><<a>>tro prynçipales dize<n>
-en latyn auster e es el vie<n>to q<ue> nos llamamos abrigo.}
+en latyn {LAT. auster} e es el vie<n>to q<ue> nos llamamos abrigo.}
 [fol. 185r]
 {CB1.
 E a este viento dize<n> auster porq<ue> toma mas de las a-
@@ -3662,7 +3662,7 @@ por rrazo<n> que estos vie<n>tos fiere<n> mas bajos e
 mas çerca de la tierra.
 {RUB. ¶ Del viento q<ue> dize<n> ehuro.}
 En la parte diestra del abrigo es el viento q<ue>
-dizen en latyn ehuro auster. E este vie<n>to ha
+dizen en latyn {LAT. ehuro auster.} E este vie<n>to ha
 no<n>bre ehuro auster porq<ue> de la vna parte ha a-
 çerca de sy el vie<n>to que dize<n> auster q<ue> nos lla-mamos}
 [fol. 185v]
@@ -3687,7 +3687,7 @@ e fazelas venjr mas ayna a granar.
 {RUB. ¶ Del vie<n>to de la diestra
 q<ue> dize<n> africus.}
 En la parte diestra deste viento q<ue> dezjmos favo-
-no es el vie<n>to q<ue> dize<n> en laty<n> africus. E segu<n> vna
+no es el vie<n>to q<ue> dize<n> en laty<n> {LAT. africus.} E segu<n> vna
 rrazo<n> a este vie<n>to dize<n> africus porq<ue> naçe en t<ie>rra
 de Africa e alli comjença prymeramente a feryr.
 E deste viento naçe<n> muchas te<n>pestades e con
@@ -3697,7 +3697,7 @@ este vie<n>to se faze<n> muchos tronjdos e rrela<n>pagos.}
 {RUB. ¶ Del vie<n>to de la synjestra
 q<ue> dizen corrus.}
 E otrosy a la parte synjestra del viento favono
-es el viento q<ue> dize<n> en latyn corrus. E este vie<n>to fiere
+es el viento q<ue> dize<n> en latyn {LAT. corrus.} E este vie<n>to fiere
 en el tienpo de la siesta e viene de partes de oçidente.
 E a este vie<n>to llama la escriptura por otro nonbre
 argeste<n>. E deste vie<n>to se faze<n> grandes nublos e
@@ -3716,10 +3716,10 @@ aparçias. Deste vie<n>to se faze<n> muy grandes frios &
 njeues.
 {RUB. ¶ Del vie<n>to ortycus.}
 A la diestra parte del vie<n>to q<ue> dize la escriptura
-setentrio<n> es el vie<n>to q<ue> dize<n> en latyn ortycus
+setentrio<n> es el vie<n>to q<ue> dize<n> en latyn {LAT. ortycus}
 el q<ue> nos llamamos en rromançe çierço. E este vie<n>to
 ha este no<n>bre atal porq<ue> ayunta al vie<n>to q<ue> dize<n>
-currus segun el latyn. E este mjsmo vie<n>to q<ue> dezjmos
+{LAT. currus} segun el latyn. E este mjsmo vie<n>to q<ue> dezjmos
 çierço llama la escriptura atraharas por rrazo<n> q<ue> se
 fazen con el grandes njeues & muchos granjzos.}
 [fol. 186v]
@@ -3743,18 +3743,18 @@ todos son de natura vmjda e caliente.
 de los otros.}
 E deuedes saber q<ue> syn aq<ue>stos doze vientos otro-
 sy del movjmje<n>to del ayre faze<n>se otros dos e
-segun latyn el vno ha no<n>bre altanus e el otro
-ahura. E llama la escriptura el q<ue> nos llamamos
-en el rromançe oriella ahura tanto qujere dezjr
+segun latyn el vno ha no<n>bre {LAT. altanus} e el otro
+{LAT. ahura.} E llama la escriptura el q<ue> nos llamamos
+en el rromançe oriella {LAT. ahura} tanto qujere dezjr
 como ayre manso & bueno e suaue: onde asy es q<ue>
 q<u><<a>>ndo faze bue<n> ayre e suaue solemos dezjr o que
 bue<n> oriella faze. & asy como este vie<n>to q<ue> dezjmos
 ahura de la gra<n> benjnjdat del ayre todavia fiere
 en la tierra otrosy este otro vie<n>to q<ue> llama la escry-
-tura altanus fiere todo sienpre en la mar. E este}
+tura {LAT. altanus} fiere todo sienpre en la mar. E este}
 [fol. 187r]
 {CB1.
-viento ha no<n>bre altanus por rrazo<n> que viene de
+viento ha no<n>bre {LAT. altanus} por rrazo<n> que viene de
 lugar alto.
 {RUB. ¶ De las nuves como se faze<n>.}
 E deuedes saber q<ue> las nuves se faze<n> de natura
@@ -3894,7 +3894,7 @@ me<n>to mjsmo estan siete estrellas cada vna su
 çerco e van todo sienpre co<n>tra el mundo.
 {RUB. ¶ De las planetas.}
 Estas estrellas porq<ue> son vagarosas en su cur-
-so que han de fazer han no<n>bre en latyn planeta
+so que han de fazer han no<n>bre en latyn {LAT. planeta}
 que qujere dezjr tanto como estrellas erraticas e}
 [fol. 189v]
 {CB1.
@@ -3998,9 +3998,9 @@ do su çerco en derredor en q<ue> ella esta en trezje<n>tos
 & tryenta e vn dias.
 {RUB. ¶ De la planeta q<ue> dize<n> Venus.}
 La terçera planeta llama la escriptura Venus
-& ha otrosy otro no<n>bre segun el latyn Espus A-
-hurore e Gefalifylyus e ha otrosy no<n>bre Luc-
-çifer e Vesper. & esta planeta es rredonda de for-
+& ha otrosy otro no<n>bre segun el latyn {LAT. Espus A-
+hurore} e {LAT. Gefalifylyus} e ha otrosy no<n>bre {LAT. Luc-
+çifer} e {LAT. Vesper.} & esta planeta es rredonda de for-
 ma e es otrosy de natura de fuego & esfuerça-
 se otrosy de yr syenpre co<n>tra el mundo segu<n> q<ue>
 faze la otra planeta q<ue> dize<n> Mercurio. & esta pla-
@@ -4045,7 +4045,7 @@ e cunple todo su çerco en derredor en q<ue> esta en vey<n>te
 & ocho an<n>os.
 {RUB. ¶ De la planeta q<ue> dize<n> Mares.}
 La qujnta planeta llama la escriptura Mares e ha
-otrosy nonbre en latyn Pyroyfo. E esta planeta
+otrosy nonbre en latyn {LAT. Pyroyfo.} E esta planeta
 es rredonda de forma e es de natura de fuego &
 es muy fervie<n>te. E esta planeta anda & cunple
 su çerco en derredor en q<ue> esta en dos an<n>os.

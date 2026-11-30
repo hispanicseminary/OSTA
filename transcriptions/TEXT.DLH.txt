@@ -793,9 +793,9 @@ rece que deven usar: hasta que por otros se
 hallen otras mejores. Barbaras son las
 palabras que tomadas de alguna lengua
 peregrina los auctores mezclaron al latin.
-Assi virgilio dela lengua tudesca (c)[t]omo cate-
-ia que es asta para tirar. Assi delos de africa
-magalia: que son casas de pastores. Assi tul-lio}
+Assi virgilio dela lengua tudesca (c)[t]omo {LAT. cate-
+ia} que es asta para tirar. Assi delos de africa
+{LAT. magalia:} que son casas de pastores. Assi tul-lio}
 [fol. 6r]
 {CB2.
 {LAT. quod est uestis genus. sic iuuenalis rhe-
@@ -847,8 +847,8 @@ Orthographia uero quia simplex no<n> e<st>: at-
 q<ue> ut ait Quintilianus consuetudini s<er>uit
 et cum temporibus s<a>epe mutatur: littera-turam}}
 {CB2.
-delos sardos mastruga que es cierto vesti-
-do. Assi juvenal rheda q<ue> es palabra france-
+delos sardos {LAT. mastruga} que es cierto vesti-
+do. Assi juvenal {LAT. rheda} q<ue> es palabra france-
 sa: & significa un linaje de carro. mas como
 dize Quintiliano escusa se este vicio o por cos-
 tumbre o por autoridad. o por vejedad. o fi-
