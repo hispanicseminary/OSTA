@@ -34,7 +34,7 @@
       /* 3 columnas exactas: fila 1 (Autor, Título, Biblioteca) y fila 2 (Lugar, Productor, Formato) */
       .hsms-filter-grid {
         display: grid;
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 14px;
       }
       @media (max-width: 768px) {
@@ -45,6 +45,7 @@
       .hsms-field {
         display: flex;
         flex-direction: column;
+        min-width: 0;
       }
       .hsms-field label {
         font-size: 0.85rem;
@@ -55,11 +56,19 @@
       .hsms-field input,
       .hsms-field select {
         width: 100%;
-        padding: 8px 10px;
+        height: 2.4rem;
+        padding: 6px 10px;
         border: 1px solid #ced4da;
         border-radius: 4px;
-        font-size: 0.95rem;
+        font-size: 0.92rem;
         background: #fff;
+        color: #222;
+      }
+      .hsms-field select {
+        -webkit-appearance: menulist;
+        -moz-appearance: menulist;
+        appearance: auto;
+        cursor: pointer;
       }
       .hsms-field input:focus,
       .hsms-field select:focus {
@@ -94,29 +103,46 @@
       .hsms-btn-reset:hover {
         background: #5a6268;
       }
-      /* Contenedor con barras de desplazamiento vertical y horizontal (cabecera + ~10 filas) */
+      /* Contenedor con altura y anchura fijas: nunca se expande ni contrae al filtrar */
       .hsms-table-wrapper {
-        max-height: 460px;
-        overflow-y: auto;
+        width: 100%;
+        height: 460px;
+        overflow-y: scroll;
         overflow-x: auto;
         border: 1px solid #dee2e6;
         border-radius: 6px;
         background: #fff;
       }
+      /* Tabla con layout fijo para que las 10 columnas mantengan siempre su ancho exacto */
       .hsms-table {
         width: 100%;
-        min-width: 1050px;
+        table-layout: fixed;
         border-collapse: separate;
         border-spacing: 0;
-        font-size: 0.9rem;
+        font-size: 0.85rem;
         background: #fff;
         text-align: left;
       }
+      /* Anchuras fijas por columna (suman 100%) */
+      .hsms-col-autor       { width: 14%; }
+      .hsms-col-titulo      { width: 18%; }
+      .hsms-col-biblioteca  { width: 16%; }
+      .hsms-col-signatura   { width: 9%;  }
+      .hsms-col-lugar       { width: 9%;  }
+      .hsms-col-productor   { width: 11%; }
+      .hsms-col-inicio      { width: 7%;  }
+      .hsms-col-fin         { width: 7%;  }
+      .hsms-col-formato     { width: 5%;  }
+      .hsms-col-abrev       { width: 4%;  }
+
       .hsms-table th,
       .hsms-table td {
-        padding: 10px 12px;
+        padding: 9px 8px;
         border-bottom: 1px solid #dee2e6;
         vertical-align: top;
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+        line-height: 1.35;
       }
       .hsms-table th {
         background: #e9ecef;
@@ -128,6 +154,8 @@
         cursor: pointer;
         user-select: none;
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
         transition: background-color 0.15s ease;
       }
       .hsms-table th:hover {
@@ -135,19 +163,18 @@
       }
       .hsms-sort-icon {
         display: inline-block;
-        margin-left: 5px;
-        font-size: 0.75rem;
+        margin-left: 3px;
+        font-size: 0.72rem;
         color: #6c757d;
-        width: 12px;
       }
       .hsms-table th.hsms-sorted .hsms-sort-icon {
         color: #212529;
       }
+      .hsms-table tbody tr:nth-child(even) {
+        background-color: #fcfcfc;
+      }
       .hsms-table tbody tr:hover {
         background-color: #f1f3f5;
-      }
-      .hsms-nowrap {
-        white-space: nowrap;
       }
       .hsms-link {
         color: #0d6efd;
@@ -159,13 +186,13 @@
       }
       .hsms-empty {
         text-align: center;
-        padding: 25px;
+        padding: 40px 25px;
         color: #6c757d;
         font-style: italic;
       }
       .hsms-error {
         text-align: center;
-        padding: 25px;
+        padding: 30px 25px;
         color: #842029;
         background-color: #f8d7da;
       }
@@ -174,7 +201,9 @@
   <body>
     <div class="hsms-search-widget">
       <!-- Título alineado con el buscador y la tabla -->
-      <h2 class="hsms-title">Catálogo de Códices y Obras (Old Spanish Textual Archive)</h2>
+      <h2 class="hsms-title">Catálogo de Códices y Obras (<em>Old Spanish Textual Archive</em>)</h2>
+      <p>La interfaz de búsqueda interactiva permite explorar y filtrar los contenidos del <em>Old Spanish Textual Archive</em> (OSTA). Los usuarios pueden filtrar los resultados según seis campos: autor, título, biblioteca, lugar de producción, productor específico y formato (manuscrito, incunable, post-incunable o raro). La búsqueda es flexible e insensible a los acentos, lo que permite realizar búsquedas parciales en todos los campos de texto. Los resultados se muestran en una tabla ordenable —con los valores vacíos situados automáticamente al final— que incluye las siguientes columnas: autor, título, biblioteca, signatura, lugar de producción, productor específico, intervalo de fechas de producción (SPDT), formato y abreviatura. Cada abreviatura en los resultados enlaza directamente con el archivo de transcripción correspondiente en GitHub</p>
+      <p>The interactive search interface allows browsing and filtering the contents of the <em>Old Spanish Textual Archive</em> (OSTA). Users can filter results across six fields: author, title, library, place of production, specific producer, and format (manuscript, incunable, post-incunable, or rare). Search is flexible and accent-insensitive, allowing partial matches across all text fields. Results are displayed in a sortable table —with empty values automatically placed at the end— showing author, title, library, call number, place of production, specific producer, production date range (SPDT), format, and abbreviation. Each abbreviation in the results links directly to the corresponding transcription file on GitHub</p>
 
       <!-- Panel de filtros en 2 filas de 3 columnas -->
       <div class="hsms-filter-panel">
@@ -229,21 +258,33 @@
         </div>
       </div>
 
-      <!-- Tabla de resultados (Cabecera fija + ~10 filas visibles con scroll) -->
+      <!-- Tabla de resultados de dimensiones fijas -->
       <div class="hsms-table-wrapper">
         <table class="hsms-table">
+          <colgroup>
+            <col class="hsms-col-autor">
+            <col class="hsms-col-titulo">
+            <col class="hsms-col-biblioteca">
+            <col class="hsms-col-signatura">
+            <col class="hsms-col-lugar">
+            <col class="hsms-col-productor">
+            <col class="hsms-col-inicio">
+            <col class="hsms-col-fin">
+            <col class="hsms-col-formato">
+            <col class="hsms-col-abrev">
+          </colgroup>
           <thead>
             <tr>
               <th data-sort="autor" title="Ordenar por Autor">Autor <span class="hsms-sort-icon">⇅</span></th>
               <th data-sort="titulo" title="Ordenar por Título">Título <span class="hsms-sort-icon">⇅</span></th>
               <th data-sort="biblioteca" title="Ordenar por Biblioteca">Biblioteca <span class="hsms-sort-icon">⇅</span></th>
               <th data-sort="signatura" title="Ordenar por Signatura">Signatura <span class="hsms-sort-icon">⇅</span></th>
-              <th data-sort="lugar" title="Ordenar por Lugar de producción">Lugar de producción <span class="hsms-sort-icon">⇅</span></th>
-              <th data-sort="productor" title="Ordenar por Productor específico">Productor específico <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="lugar" title="Ordenar por Lugar de producción">Lugar <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="productor" title="Ordenar por Productor específico">Productor <span class="hsms-sort-icon">⇅</span></th>
               <th data-sort="spdt_inicio" title="Ordenar por SPDT_inicio">SPDT_inicio <span class="hsms-sort-icon">⇅</span></th>
               <th data-sort="spdt_fin" title="Ordenar por SPDT_fin">SPDT_fin <span class="hsms-sort-icon">⇅</span></th>
               <th data-sort="formato" title="Ordenar por Formato">Formato <span class="hsms-sort-icon">⇅</span></th>
-              <th data-sort="abreviatura" title="Ordenar por Abreviatura">Abreviatura <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="abreviatura" title="Ordenar por Abreviatura">Texto <span class="hsms-sort-icon">⇅</span></th>
             </tr>
           </thead>
           <tbody id="hsms-results-body">
@@ -263,11 +304,15 @@
       // =========================================================================
       const CODICES_URLS = [
         'codices.tsv',
-        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/codices.tsv'
+        'tables/codices.tsv',
+        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/codices.tsv',
+        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/tables/codices.tsv'
       ];
       const OBRAS_URLS = [
         'obras.tsv',
-        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/obras.tsv'
+        'tables/obras.tsv',
+        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/obras.tsv',
+        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/tables/obras.tsv'
       ];
       const GITHUB_TEXT_BASE_URL = 'https://github.com/hispanicseminary/OSTA/blob/main/transcriptions/TEXT.';
 
@@ -464,13 +509,13 @@
             <td>${escapeHTML(item.autor)}</td>
             <td>${escapeHTML(item.titulo)}</td>
             <td>${escapeHTML(item.biblioteca)}</td>
-            <td class="hsms-nowrap">${escapeHTML(item.signatura)}</td>
+            <td>${escapeHTML(item.signatura)}</td>
             <td>${escapeHTML(item.lugar)}</td>
             <td>${escapeHTML(item.productor)}</td>
-            <td class="hsms-nowrap">${escapeHTML(item.spdt_inicio)}</td>
-            <td class="hsms-nowrap">${escapeHTML(item.spdt_fin)}</td>
-            <td class="hsms-nowrap">${escapeHTML(item.formato)}</td>
-            <td class="hsms-nowrap">${renderAbreviatura(item.abreviatura)}</td>
+            <td>${escapeHTML(item.spdt_inicio)}</td>
+            <td>${escapeHTML(item.spdt_fin)}</td>
+            <td>${escapeHTML(item.formato)}</td>
+            <td>${renderAbreviatura(item.abreviatura)}</td>
           </tr>
         `).join('');
       }
