@@ -1,0 +1,607 @@
+HSMS_ID	Biblioteca	Signatura	SPDT_inicio	SPDT_fin	Lugar_de_producción	productor_específico	formato
+HSMS-0001	Alba de Tormes: Archivo Histórico Municipal		1251 ca.	1350 ca.		desconocido	manuscrito
+HSMS-0002	Alcalá de Henares: Archivo Municipal	AMA [H] F.V.A	1223-01-27	1223-03-04		desconocido	manuscrito
+HSMS-0003	Ann Arbor: William L. Clements Library, University of Michigan	PQ 6426 .A1 1502	1513 ca.	1515 ca.	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0004	Avilés: Archivo Municipal		1289	1289		desconocido	manuscrito
+HSMS-0005	Barcelona: Biblioteca de Catalunya	Bonsoms 7-III-28	1525	1525	Barcelona	Carles Amorós	raro
+HSMS-0006	Barcelona: Biblioteca de Catalunya	Bonsoms 8-III-20	1521-04-10	1521-04-10	Valencia	Juan Joffre	raro
+HSMS-0007	Béjar: Archivo Municipal		1291 ca.	1310 ca.		desconocido	manuscrito
+HSMS-0008	Bethesda: National Library of Medicine	WZ 240 L697 1519	1519-03-12	1519-03-12	Granada	Andrés de Burgos	post-incunable
+HSMS-0009	Bogotá: Biblioteca Nacional de Colombia	F. Cuervo 3196	1539	1539	Sevilla	Juan Cromberger	raro
+HSMS-0010	Cambridge, MA: Arnold Arboretum	Ka.H43.1598	1598	1598	Madrid	Luis Sánchez	raro
+HSMS-0011	Cambridge, MA: Harvard University Baker Library	46.E3.13	1581	1581	Granada	René Rabut	raro
+HSMS-0012	Cambridge, MA: Houghton Library	SC6 C3375 A609c	1609	1609	Barcelona	Sebastián de Cormellas	raro
+HSMS-0013	Chicago: Newberry	folio Inc. 9511	1493	1493	Zaragoza	Pablo Hurus	incunable
+HSMS-0014	Cologny: Fondation Martin Bodmer. Bibliothèque et Musée	Inc. 66	1500	1500	Toledo	Pedro Hagenbach	incunable
+HSMS-0015	Girona: Archivo de la Catedral de Girona	20,a,5	1426 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0016	Granada: Biblioteca Universitaria	BHR/Caja B-11	1509-08-11	1509-08-11		desconocido	manuscrito
+HSMS-0017	Ledesma: Archivo Municipal		1291 ca.	1310 ca.		desconocido	manuscrito
+HSMS-0018	León: Real Colegiata de San Isidoro	ms. XXI	1301 ca.	1350 ca.		Martín Pérez	manuscrito
+HSMS-0019	León: Real Colegiata de San Isidoro	ms. XXIII	1389-01-20	1389-01-20	Puebla del	Martín Pérez	manuscrito
+HSMS-0020	Londres: The British Library	243.a.8	1530	1540	Medina del Campo	Pedro Tovans	raro
+HSMS-0021	Londres: The British Library	C.20.d.23	1526	1526	Toledo	Miguel de Eguía	raro
+HSMS-0022	Londres: The British Library	C.57.g.10	1524-07-10	1524-07-10	Salamanca	Alfonso de Porras y Lorenzo de Liomdedei	raro
+HSMS-0023	Londres: The British Library	C.57.g.17	1525-05-30	1525-05-30	Sevilla	Juan Varela de Salamanca	raro
+HSMS-0024	Londres: The British Library	C.63.c.24	1526-06-23	1526-06-23	Toledo	Ramón de Petras	raro
+HSMS-0025	Londres: The British Library	C.63.f.25	1529-02-12	1529-02-12	Valencia	Juan Viñao	raro
+HSMS-0026	Londres: The British Library	C.64.d.4	1518-03-27	1518-03-27	Valencia	Juan Joffre	post-incunable
+HSMS-0027	Londres: The British Library	C.7.a.17	1524-11-08	1524-11-08	Burgos	Alonso de Melgar	raro
+HSMS-0028	Londres: The British Library	G.10223	1525-11	1525-11	Sevilla	Jacobo y Juan Cromberger	raro
+HSMS-0029	Londres: The British Library	G.10285	1530-05-21	1530-05-21	Zaragoza	Pedro Hardouyn	raro
+HSMS-0030	Londres: The British Library	C.62.b.28	1513-07-27	1513-07-27	Toledo	Juan Varela de Salamanca	post-incunable
+HSMS-0031	Londres: The British Library	Add. 20787	1284 ad quem	1284 ad quem		Escritorio real de Alfonso X	manuscrito
+HSMS-0032	Londres: The British Library	IA.53510	1491-05-27	1491-05-27	Toledo	Juan Vázquez	incunable
+HSMS-0033	Londres: The British Library	IA.52435	1499-08-25	1499-08-25	Sevilla	Pedro Brun	incunable
+HSMS-0034	Bruselas: Koninklijke Bibliotheek van België	Inc. B 840	1489	1489	Toulouse	Juan Párix y Etienne Clebat	incunable
+HSMS-0035	Londres: The British Library	Add. 16392	1401	1500		desconocido	manuscrito
+HSMS-0036	Londres: The British Library	Egerton MS 287	1454	1500		desconocido	manuscrito
+HSMS-0037	Londres: The British Library	IA.53204	1485	1485	Burgos	Fadrique de Basilea	incunable
+HSMS-0038	Londres: The British Library	IA.53205	1485	1485	Burgos	Fadrique de Basilea	incunable
+HSMS-0039	Londres: The British Library	C.7.a.18	1519-12-10	1519-12-10	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0040	Londres: The British Library	C.20.d.24	1501-02-12	1501-02-12	Valladolid	Juan de Burgos	post-incunable
+HSMS-0041	Londres: The British Library	G.10241	1535-10-12	1535-10-12	Sevilla	desconocido	raro
+HSMS-0042	Londres: The British Library	C.62.b.3	1521-12-20	1521-12-20	Burgos	Alonso de Melgar	raro
+HSMS-0043	Londres: The British Library	C.39.f.28 (9)	1542-02-17	1542-02-17	Medina del Campo	Pedro de Castro	raro
+HSMS-0044	Londres: The British Library	C.20.c.17	1511	1511	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0045	Londres: The British Library	C.20.b.9	1510	1510	Toledo	Pedro Hagenbach	post-incunable
+HSMS-0046	Londres: The British Library	C.20.b.15	1516	1516	Roma	Marcelo Silber	post-incunable
+HSMS-0047	Londres: The British Library	G.10224	1520	1520	Roma	Antonio de Salamanca	post-incunable
+HSMS-0048	Londres: The British Library	C.20.e.11	1525-09-01	1525-09-01	Roma	Jacobo de Junta y Antonio de Salamanca	raro
+HSMS-0049	Londres: The British Library	C.20.e.34	1510-04-15	1510-04-15	Salamanca	Juan de Porras	post-incunable
+HSMS-0050	Los Angeles: J. Paul Getty Museum	Ludwig XIV 6	1261 ca.	1280 ca.	Barcelona	Miguel López de Zandio	manuscrito
+HSMS-0051	Madrid: Biblioteca del Marqués de Morbecq		1543-09-11	1543-09-11	Medina del Campo	Pedro de Castro	raro
+HSMS-0052	Madrid: Biblioteca Francisco de Zabálburu y Basabe	11-109	1401 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0053	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH MSS 156	1276	1277		Escritorio real de Alfonso X	manuscrito
+HSMS-0054	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH MED 1961	1598	1598	Zaragoza	Juan Pérez de Valdivielso	raro
+HSMS-0055	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH MED 1930	1580	1580	Alcalá de Henares	Juan Gracián	raro
+HSMS-0056	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH MED 1105	1586	1586	Medina del Campo	Francisco del Canto	raro
+HSMS-0057	Madrid: Biblioteca Nacional de España	2/62350	1651	1651	Córdoba	Salvador de Cea Tesa	raro
+HSMS-0058	Madrid: Biblioteca Nacional de España	R/3867	1513	1513	Alcalá de Henares	Arnaldo Guillén de Brocar	post-incunable
+HSMS-0059	Madrid: Biblioteca Nacional de España	R/12736	1563	1563	Burgos	Felipe de Junta	raro
+HSMS-0060	Madrid: Biblioteca Nacional de España	R/13034	1542	1542	Sevilla	Andrés de Burgos	raro
+HSMS-0061	Madrid: Biblioteca Nacional de España	R/15538	1674	1674	Córdoba	Francisco Sanz	raro
+HSMS-0062	Madrid: Biblioteca Nacional de España	R/1872	1572	1572	Madrid	Francisco Sánchez	raro
+HSMS-0063	Madrid: Biblioteca Nacional de España	R/1879	1599	1599	Madrid	Luis Sánchez	raro
+HSMS-0064	Madrid: Biblioteca Nacional de España	2/51863	1604	1604	Valladolid	Luis Sánchez	raro
+HSMS-0065	Madrid: Biblioteca Nacional de España	R/620	1527-06-18	1527-06-18	Valladolid	Miguel de Eguía	raro
+HSMS-0066	Madrid: Biblioteca Nacional de España	R/71	1526	1526	Sevilla	Juan y Jacobo Cromberger	raro
+HSMS-0067	Madrid: Biblioteca Nacional de España	R/8536	1519-05-30	1519-05-30	Valencia	Juan Viñao	post-incunable
+HSMS-0068	Madrid: Biblioteca Nacional de España	R/8965	1527-02-15	1527-02-15	Sevilla	Jacobo y Juan Cromberger	raro
+HSMS-0069	Madrid: Biblioteca Nacional de España	R/8966	1516-05-10	1516-05-10	Valencia	Diego de Gumiel	post-incunable
+HSMS-0070	Madrid: Biblioteca Nacional de España	R/9186	1556	1556	Amberes	Christoual Plantin	raro
+HSMS-0071	Madrid: Biblioteca Nacional de España	RI/113	1547	1547	Burgos	Martín Muñoz	raro
+HSMS-0072	Madrid: Biblioteca Nacional de España	U/8571 (1)	1525	1525	Sevilla	Jacobo y Juan Cromberger	raro
+HSMS-0073	Madrid: Biblioteca Nacional de España	MSS/7583	1401	1450		desconocido	manuscrito
+HSMS-0074	Madrid: Biblioteca Nacional de España	MSS/5764	1301	1400		desconocido	manuscrito
+HSMS-0075	Madrid: Biblioteca Nacional de España	MSS/816	1272 ca.	1272 ca.		Escritorio real de Alfonso X	manuscrito
+HSMS-0076	Madrid: Biblioteca Nacional de España	MSS/10237	1301	1400		desconocido	manuscrito
+HSMS-0077	Madrid: Biblioteca Nacional de España	MSS/3065	1254-03-12	1300		Escritorio real de Alfonso X	manuscrito
+HSMS-0078	Madrid: Biblioteca Nacional de España	MSS/9294	1259-02-26	1259-02-26		Escritorio real de Alfonso X	manuscrito
+HSMS-0079	Madrid: Biblioteca Nacional de España	MSS/23	1425-10-08 a quo	1432-03-06 a quo	Murcia	Juan del Castillo y Diego González de Sevilla	manuscrito
+HSMS-0080	Madrid: Biblioteca Nacional de España	MSS/10123	1371 ad quem	1371 ad quem		desconocido	manuscrito
+HSMS-0081	Madrid: Biblioteca Nacional de España	VITR/7/17	1301 ca.	1350 ca.		desconocido	manuscrito
+HSMS-0082	Madrid: Biblioteca Nacional de España	MSS/829	1489-03-20	1489-03-20		Sancho de Segorbe	manuscrito
+HSMS-0083	Madrid: Biblioteca Nacional de España	MSS/458	1341 ca.	1360 ca.	Huesca	desconocido	manuscrito
+HSMS-0084	Madrid: Biblioteca Nacional de España	MSS/431	1301	1400		desconocido	manuscrito
+HSMS-0085	Madrid: Biblioteca Nacional de España	MSS/248	1330-09-10 a quo	1330-09-10 a quo		desconocido	manuscrito
+HSMS-0086	Madrid: Biblioteca Nacional de España	MSS/1187	1293	1300		desconocido	manuscrito
+HSMS-0087	Madrid: Biblioteca Nacional de España	MSS/9055	1401	1500		desconocido	manuscrito
+HSMS-0088	Madrid: Biblioteca Nacional de España	MSS/9611	1501	1600		desconocido	manuscrito
+HSMS-0089	Madrid: Biblioteca Nacional de España	VITR/5/10	1301	1400		Juan Lorenzo de Astorga	manuscrito
+HSMS-0090	Madrid: Biblioteca Nacional de España	MSS/11309	1426 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0091	Madrid: Biblioteca Nacional de España	MSS/1997	1458-03-25	1458-03-25		desconocido	manuscrito
+HSMS-0092	Madrid: Biblioteca Nacional de España	MSS/3369	1455-03	1455-03		desconocido	manuscrito
+HSMS-0093	Madrid: Biblioteca Nacional de España	VITR/6/1	1330 a quo	1400 ca.		desconocido	manuscrito
+HSMS-0094	Madrid: Biblioteca Nacional de España	INC/187	1495-05-16	1495-05-16	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0095	Madrid: Biblioteca Nacional de España	INC/1994	1493-03-30	1493-03-30	Zaragoza	Pablo Hurus	incunable
+HSMS-0096	Madrid: Biblioteca Nacional de España	INC/733	1500 ca.	1501 ca.	Pamplona	Arnaldo Guillén de Brocar	incunable
+HSMS-0097	Madrid: Biblioteca Nacional de España	INC/2438	1495-04-18	1495-04-18	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0098	Madrid: Biblioteca Nacional de España	MSS/684	1401 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0099	Madrid: Biblioteca Nacional de España	MSS/2165	1451 ca.	1500 ca.	Córdoba	Juan Rodríguez de Córdoba	manuscrito
+HSMS-0100	Madrid: Biblioteca Nacional de España	MSS/27	1446-11 ad quem	1446-11 ad quem	Burgos	desconocido	manuscrito
+HSMS-0101	Madrid: Biblioteca Nacional de España	MSS/9302	1301	1400		desconocido	manuscrito
+HSMS-0102	Madrid: Biblioteca Nacional de España	MSS/7815	1422	1500 ca.		Alonso de Cartagena	manuscrito
+HSMS-0103	Madrid: Biblioteca Nacional de España	MSS/3384	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0104	Madrid: Biblioteca Nacional de España	MSS/2153	1493-02	1493-02		Juanico de Arruzuriaga	manuscrito
+HSMS-0105	Madrid: Biblioteca Nacional de España	MSS/1341	1477 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0106	Madrid: Biblioteca Nacional de España	MSS/2211	1376	1396	Avignon	Escritorio de Juan Fernández de Heredia	manuscrito
+HSMS-0107	Madrid: Biblioteca Nacional de España	MSS/10133	1385-01-13	1385-01-13	Avignon	Alvar Pérez de Sevilla	manuscrito
+HSMS-0108	Madrid: Biblioteca Nacional de España	MSS/10134 (1)	1376 a quo	1396 ad quem	Avignon	Fernando de Medina	manuscrito
+HSMS-0109	Madrid: Biblioteca Nacional de España	MSS/10131	1393-03-05	1393-03-05	Avignon	Bernardo de Jaca	manuscrito
+HSMS-0110	Madrid: Biblioteca Nacional de España	MSS/10801	1384 a quo	1396 ad quem	Avignon	Escritorio de Juan Fernández de Heredia	manuscrito
+HSMS-0111	Madrid: Biblioteca Nacional de España	INC/382	1495 ca.	1495 ca.	Lérida	Enrique Botel	incunable
+HSMS-0112	Madrid: Biblioteca Nacional de España	INC/401	1493 ca.	1493 ca.	Zaragoza	Pablo Hurus	incunable
+HSMS-0113	Madrid: Biblioteca Nacional de España	MSS/6559	1401	1500		desconocido	manuscrito
+HSMS-0114	Madrid: Biblioteca Nacional de España	MSS/9218	1401 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0115	Madrid: Biblioteca Nacional de España	MSS/9256	1401 ca.	1420 ca.		desconocido	manuscrito
+HSMS-0116	Madrid: Biblioteca Nacional de España	INC/1350	1498	1498	Salamanca	Juan de Porras	incunable
+HSMS-0117	Madrid: Biblioteca Nacional de España	MSS/6376	1451 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0118	Madrid: Biblioteca Nacional de España	MSS/1356	1451 ca.	1475 ca.		desconocido	manuscrito
+HSMS-0119	Madrid: Biblioteca Nacional de España	INC/1778 (1)	1492	1492	Salamanca	Impresor de la Gramática de Nebrija	incunable
+HSMS-0120	Madrid: Biblioteca Nacional de España	INC/1778 (2)	1495	1495	Salamanca	Impresor de la Gramática de Nebrija	incunable
+HSMS-0121	Madrid: Biblioteca Nacional de España	INC/2142	1492-08-18	1492-08-18	Salamanca	Impresor de la Gramática de Nebrija	incunable
+HSMS-0122	Madrid: Biblioteca Nacional de España	INC/566	1500-04-24	1500-04-24	Sevilla	Estanislao Polono	incunable
+HSMS-0123	Madrid: Biblioteca Nacional de España	INC/2134	1492-03-03	1492-03-03	Sevilla	Cuatro Compañeros alemanes	incunable
+HSMS-0124	Madrid: Biblioteca Nacional de España	MSS/6603	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0125	Madrid: Biblioteca Nacional de España	MSS/2147	1481-03-07	1481-03-07	Guadalupe	Alfonso Fernández	manuscrito
+HSMS-0126	Madrid: Biblioteca Nacional de España	INC/1338	1484-11-11	1484-11-11	Huete	Alvaro de Castro	incunable
+HSMS-0127	Madrid: Biblioteca Nacional de España	MSS/10211	1385-07 a quo	1385-07 a quo		desconocido	manuscrito
+HSMS-0128	Madrid: Biblioteca Nacional de España	MSS/3338	1401	1500		desconocido	manuscrito
+HSMS-0129	Madrid: Biblioteca Nacional de España	MSS/10051	1401	1500		desconocido	manuscrito
+HSMS-0130	Madrid: Biblioteca Nacional de España	MSS/22019	1476 ca.	1505		desconocido	manuscrito
+HSMS-0131	Madrid: Biblioteca Nacional de España	INC/1424	1493 ca.	1493 ca.	Burgos	Juan de Burgos	incunable
+HSMS-0132	Madrid: Biblioteca Nacional de España	INC/196	1498-02-26	1498-02-26	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0133	Madrid: Biblioteca Nacional de España	INC/2157	1490 ca.	1490 ca.	Zaragoza	Pablo Hurus	incunable
+HSMS-0134	Madrid: Biblioteca Nacional de España	INC/51	1494-08-15	1494-08-15	Zaragoza	Pablo Hurus	incunable
+HSMS-0135	Madrid: Biblioteca Nacional de España	INC/2165 (4)	1498-06-17	1498-06-17	Salamanca	Juan de Porras	incunable
+HSMS-0136	Madrid: Biblioteca Nacional de España	MSS/10288	1426 ca.	1458-03-25		desconocido	manuscrito
+HSMS-0137	Madrid: Biblioteca Nacional de España	RES/270	1250-04-09	1250-04-09		desconocido	manuscrito
+HSMS-0138	Madrid: Biblioteca Nacional de España	MSS/10289	1419-08-25	1432-02-08	Zafra, Sevilla	Alfonso Pérez de Cáceres	manuscrito
+HSMS-0139	Madrid: Biblioteca Nacional de España	INC/1335	1495-10-10	1495-10-10	Pamplona	Arnaldo Guillén de Brocar	incunable
+HSMS-0140	Madrid: Biblioteca Nacional de España	MSS/10144	1458-03-25	1458-03-25		Alfonso Gómez de Zamora	manuscrito
+HSMS-0141	Madrid: Biblioteca Nacional de España	MSS/10198	1401	1500		desconocido	manuscrito
+HSMS-0142	Madrid: Biblioteca Nacional de España	RES/9	1348-02-28	1351-09-19		Nicolás González	manuscrito
+HSMS-0143	Madrid: Biblioteca Nacional de España	MSS/10106	1401 ca.	1420 ca.		desconocido	manuscrito
+HSMS-0144	Madrid: Biblioteca Nacional de España	MSS/9219	1467	1467	Toledo o Madrid	Ginés de Bestracán	manuscrito
+HSMS-0145	Madrid: Biblioteca Nacional de España	MSS/9199	1351 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0146	Madrid: Biblioteca Nacional de España	MSS/21549	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0147	Madrid: Biblioteca Nacional de España	MSS/10134 (2)	1376 a quo	1396 ad quem	Avignon	Escritorio de Juan Fernández de Heredia	manuscrito
+HSMS-0148	Madrid: Biblioteca Nacional de España	MSS/18052	1381	1381		Estéfano de Sevilla	manuscrito
+HSMS-0149	Madrid: Biblioteca Nacional de España	MSS/17812	1451 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0150	Madrid: Biblioteca Nacional de España	MSS/6401	1451 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0151	Madrid: Biblioteca Nacional de España	INC/2165 (3)	1492	1492	Sevilla	Cuatro Compañeros alemanes	incunable
+HSMS-0152	Madrid: Biblioteca Nacional de España	MSS/5784	1501	1600		desconocido	manuscrito
+HSMS-0153	Madrid: Biblioteca Nacional de España	MSS/17653	1301 ca.	1310 ca.		desconocido	manuscrito
+HSMS-0154	Madrid: Biblioteca Nacional de España	VITR/15/7	1351-09-19	1352-08-29		Nicolás González	manuscrito
+HSMS-0155	Madrid: Biblioteca Nacional de España	MSS/7553	1501 ca.	1550 ca.		desconocido	manuscrito
+HSMS-0156	Madrid: Biblioteca Nacional de España	MSS/18136	1441 ca. a quo	1500 ca.		desconocido	manuscrito
+HSMS-0157	Madrid: Biblioteca Nacional de España	R/30652	1545	1545	Sevilla	Andrés de Burgos	raro
+HSMS-0158	Boston: Boston Public Library	D.160a.83	1483-02-07	1483-02-07	Zamora	Antonio de Centenera	incunable
+HSMS-0159	Madrid: Biblioteca Nacional de España	MSS/17567	1545	1545	Sevilla	Jácome Cromberger	raro
+HSMS-0160	Madrid: Biblioteca Nacional de España	R/1363	1517-05-12	1517-05-12	Alcalá de Henares	Arnaldo Guillén de Brocar	post-incunable
+HSMS-0161	Madrid: Biblioteca Nacional de España	R/518 V.1 R/519 V.2	1503-06-21	1503-06-21	Salamanca	Hans Giesser	post-incunable
+HSMS-0162	Madrid: Biblioteca Nacional de España	R/3145	1543-01-16	1543-01-16	Medina del Campo	Pedro de Castro	raro
+HSMS-0163	Madrid: Biblioteca Nacional de España	R/14133	1599	1599	Madrid	Pedro Madrigal	raro
+HSMS-0164	Madrid: Biblioteca Nacional de España	R/4277	1567	1567	Valladolid	Francisco Fernández de Córdoba	raro
+HSMS-0165	Madrid: Biblioteca Nacional de España	R/3398	1551-11-02	1551-11-02	Valladolid	Sebastián Martínez	raro
+HSMS-0166	Madrid: Biblioteca Nacional de España	R/5735	1583	1583	Sevilla	Fernando Díaz	raro
+HSMS-0167	Madrid: Biblioteca Nacional de España	R/4870	1514-02-21	1514-02-21	Valencia	Juan Joffre	post-incunable
+HSMS-0168	Madrid: Biblioteca Nacional de España	R/6605	1511-01-11	1511-01-11	Toledo	Sucesor a Hagenbach	post-incunable
+HSMS-0169	Madrid: Biblioteca Nacional de España	R/26575 (4)	1518 ca.	1520 ca.	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0170	Madrid: Biblioteca Nacional de España	MSS/691 (2)	1483 ca. a quo	1483 ca. a quo		desconocido	manuscrito
+HSMS-0171	Madrid: Biblioteca Nacional de España	R/9017	1518-10-08	1518-10-08	Granada	Andrés de Burgos	post-incunable
+HSMS-0172	Madrid: Biblioteca Nacional de España	R/12270	1553	1553	Sevilla	Gregorio de la Torre	raro
+HSMS-0173	Madrid: Biblioteca Nacional de España	R/1322	1541-12-24	1541-12-24	Mallorca	Hernando de Cansoles	raro
+HSMS-0174	Madrid: Biblioteca Nacional de España	VE/109/12	1594	1594	Madrid	desconocido	raro
+HSMS-0175	Madrid: Biblioteca Nacional de España	R/5434	1570	1570	Madrid	Alonso Gómez	raro
+HSMS-0176	Madrid: Biblioteca Nacional de España	R/27991	1589	1589	Zaragoza	Lorenço y Diego de Robles	raro
+HSMS-0177	Madrid: Biblioteca Nacional de España	R/432 (2)	1594	1594	Madrid	desconocido	raro
+HSMS-0178	Madrid: Biblioteca Nacional de España	R/4276	1598	1598	Madrid	Luis Sánchez	raro
+HSMS-0179	Madrid: Biblioteca Nacional de España	R/26692	1598	1598	Pamplona	Matias Mares	raro
+HSMS-0180	Madrid: Biblioteca Nacional de España	R/3612	1600	1600	Madrid	Luis Sánchez	raro
+HSMS-0181	Madrid: Biblioteca Nacional de España	INC/2329 (1)	1491-05-13	1491-05-13	Zaragoza	Pablo Hurus	incunable
+HSMS-0182	Madrid: Biblioteca Nacional de España	MSS/1182	1436-02-05 a quo	1450 ca.		desconocido	manuscrito
+HSMS-0183	Madrid: Biblioteca Nacional de España	INC/644	1494-10-24	1494-10-24	Zaragoza	Pablo Hurus	incunable
+HSMS-0184	Madrid: Fundación Lázaro Galdiano	Inv. 15361	1526 a quo	1526 a quo		desconocido	manuscrito
+HSMS-0185	Madrid: Fundación Lázaro Galdiano	Inv. 14998	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0186	Madrid: Fundación Lázaro Galdiano	Inv. 15539	1482 a quo	1492 ad quem		desconocido	manuscrito
+HSMS-0187	Madrid: Real Academia de la Historia	Códice 87	1401 ca.	1459 ca.		desconocido	manuscrito
+HSMS-0188	Madrid: Real Academia de la Historia	2-7-2/3566	1507	1507	Zaragoza	Jorge Coci	post-incunable
+HSMS-0189	Madrid: Real Academia Española	4	1325 ca.	1325 ca.	San Millán de la Cogolla	desconocido	manuscrito
+HSMS-0190	Madrid: Real Academia Española	I-8 (1)	1496-06-20	1496-06-20	Salamanca	Juan de Porras	incunable
+HSMS-0191	Madrid: Real Academia Española	19	1389-07-23	1389-07-23		desconocido	manuscrito
+HSMS-0192	Madrid: Real Academia Española	293	1289-03-28	1289-03-28		Pedro, escribano	manuscrito
+HSMS-0193	Madrid: Real Academia Española	9	1351 ca.	1400 ca.		desconocido	manuscrito
+HSMS-0194	Madrid: Real Academia Española	Rodríguez Moñino: M-RAE, RM-73	1456 a quo	1480 ad quem		desconocido	manuscrito
+HSMS-0195	Madrid: Real Biblioteca	II/3063	1471-12	1471-12		Juan de Mayórica	manuscrito
+HSMS-0196	Madrid: Real Biblioteca	II/1963	1451 ca.	1550 ca.		desconocido	manuscrito
+HSMS-0197	Madrid: Real Biblioteca	II/3088	1430	1430		desconocido	manuscrito
+HSMS-0198	Madrid: Real Biblioteca	II/1520 (2)	1501 ca.	1510 ca.		desconocido	manuscrito
+HSMS-0199	Manchester: University of Manchester John Rylands University Library	JRULM 19562	1488	1488	Toulouse	Johann París y Etienne Clebat	incunable
+HSMS-0200	Milán: Biblioteca Trivulziana dell’Archivio Storico-Civico	Cod. Triv. 940	1512 a quo	1546-06-13 ad quem		desconocido	manuscrito
+HSMS-0201	New Haven: Yale University. Beinecke Rare Book and Manuscript Library	ms. 182	1500 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0202	Nueva York: Hispanic Society of America		1526-07-02	1526-07-02	Toledo	Miguel de Eguía	raro
+HSMS-0203	Nueva York: Hispanic Society of America		1522-11-05	1522-11-05	Toledo	Juan de Villaquirán	raro
+HSMS-0204	Nueva York: Hispanic Society of America		1489	1489	Toulouse	Johann París y Etienne Clebat	incunable
+HSMS-0205	Nueva York: Hispanic Society of America		1586	1586	Alcalá de Henares	Sebastián Martínez	raro
+HSMS-0206	Nueva York: Hispanic Society of America		1527-03-15	1527-03-15	Sevilla	Juan Varela de Salamanca	raro
+HSMS-0207	Nueva York: Hispanic Society of America	B2193	1410 ca.	1410 ca.		desconocido	manuscrito
+HSMS-0208	Nueva York: Hispanic Society of America		1491-10-25	1491-10-25	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0209	Nueva York: Hispanic Society of America	B2567	1260 ca. a quo	1300 ca.		desconocido	manuscrito
+HSMS-0210	Nueva York: Hispanic Society of America	Inc 146	1488 ca.	1488 ca.	Zaragoza	Pablo Hurus	incunable
+HSMS-0211	Nueva York: Hispanic Society of America		1499-05-25	1499-05-25	Burgos	Fadrique de Basilea	incunable
+HSMS-0212	Nueva York: Hispanic Society of America		1492-03-27	1492-03-27	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0213	Nueva York: Hispanic Society of America	HC397/810	1516 ca.	1517 ca.	Alcalá de Henares	Arnaldo Guillén de Brocar	post-incunable
+HSMS-0214	Nueva York: Hispanic Society of America	olim HC397/821	1515-11-25	1515-11-25	Valladolid	Arnaldo Guillén de Brocar	post-incunable
+HSMS-0215	Nueva York: Hispanic Society of America	B1196	1476-12-30	1476-12-30	Brujas	desconocido	manuscrito
+HSMS-0216	Nueva York: Hispanic Society of America		1512-03-31	1512-03-31	Burgos	Fadrique de Basilea	post-incunable
+HSMS-0217	Nueva York: Hispanic Society of America		1518-04-15	1518-04-15	Valladolid	Arnaldo Guillén de Brocar	post-incunable
+HSMS-0218	Nueva York: Hispanic Society of America		1523	1523	Sevilla	desconocido	raro
+HSMS-0219	Nueva York: Hispanic Society of America		1528-03	1528-03	Sevilla	Jacobo y Juan Cromberger	raro
+HSMS-0220	Nueva York: Hispanic Society of America		1500 ca.	1500 ca.	Valencia	Nicolás Spindeler	incunable
+HSMS-0221	Nueva York: Hispanic Society of America		1510	1510	Valencia	Alfonso de Orta	post-incunable
+HSMS-0222	Nueva York: Hispanic Society of America	Inc. 75	1499	1499	Burgos	Fadrique de Basilea	incunable
+HSMS-0223	Nueva York: New York Public Library	*KB + 1493 Columbus	1493-03-14	1493-03-14	Barcelona	Pedro Posa	incunable
+HSMS-0224	Oporto: Biblioteca Pública	Y1-3-37[1]	1521-09-12	1521-09-12	Lisboa	Germain Gaillard	raro
+HSMS-0225	Oviedo: Archivo Municipal	C-20-1 t.1 n.1.	1295-08-08	1295-08-08	Valladolid	desconocido	manuscrito
+HSMS-0226	Oviedo: Biblioteca de la Universidad de Oviedo	R-33215	1498-02-10	1498-02-10	Burgos	Juan de Burgos	incunable
+HSMS-0227	Oxford: Bodleian Library	1 Q 6.29	1488	1491	Zaragoza	Pablo Hurus	incunable
+HSMS-0228	Oxford: Bodleian Library	Inc. d. S6. 1500. 1	1500-04-12	1500-04-12	Salamanca	Juan de Porras	incunable
+HSMS-0229	París: Bibliothèque de l’Arsenal	MS-8322	1284 ad quem	1284 ad quem		Escritorio real de Alfonso X	manuscrito
+HSMS-0230	París: Bibliothèque de l’Arsenal	MS-8324	1376 a quo	1396 ad quem	Avignon	Escritorio de Juan Fernández de Heredia	manuscrito
+HSMS-0231	París: Bibliothèque Mazarine	Res 369	1523-10-12	1523-10-12	Toledo	Juan de Villaquirán	raro
+HSMS-0232	París: Bibliothèque Mazarine	Res 369A	1533-05-25	1533-05-25	Sevilla	Juan Cromberger	raro
+HSMS-0233	París: Bibliothèque Nationale de France	Richelieu: Espagnol 216	1451 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0234	París: Bibliothèque Nationale de France	Richelieu: Espagnol 227	1444-02-22 a quo	1500 ca.		Escribano del Cancionero del Conde de Haro	manuscrito
+HSMS-0235	París: Bibliothèque Nationale de France	Richelieu: Espagnol 313	1470 ca.	1470 ca.	Nápoles	desconocido	manuscrito
+HSMS-0236	París: Bibliothèque Nationale de France	Richelieu: Espagnol 231	1401	1600	Nápoles	desconocido	manuscrito
+HSMS-0237	París: Bibliothèque Nationale de France	Richelieu: Espagnol 226	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0238	París: Bibliothèque Nationale de France	Richelieu: Espagnol 510	1460 a quo	1460 a quo		desconocido	manuscrito
+HSMS-0239	París: Bibliothèque Nationale de France	Richelieu: Espagnol 12	1441 ca.	1460 ca.	Nápoles	desconocido	manuscrito
+HSMS-0240	París: Bibliothèque Nationale de France	Richelieu: Espagnol 36	1454-07-21 a quo	1460 ca. ad quem		desconocido	manuscrito
+HSMS-0241	París: Bibliothèque Nationale de France	Richelieu: Espagnol 70	1376 ca.	1400 ca.		desconocido	manuscrito
+HSMS-0242	París: Bibliothèque Nationale de France	Richelieu: Espagnol 233	1458 a quo	1500 ca.	Nápoles 	Escribano del Cancionero del Conde de Haro	manuscrito
+HSMS-0243	París: Bibliothèque Nationale de France	Richelieu: Espagnol 214	1401	1500		desconocido	manuscrito
+HSMS-0244	París: Bibliothèque Nationale de France	Richelieu: Espagnol 458	1450 ca.	1450 ca.	Guadalajara	Escritorio del marqués de Santillana	manuscrito
+HSMS-0245	París: Bibliothèque Nationale de France	Richelieu: Espagnol 71	1376 ca.	1400 ca.		desconocido	manuscrito
+HSMS-0246	París: Bibliothèque Nationale de France	Richelieu: Espagnol 72	1376 ca.	1400 ca.		desconocido	manuscrito
+HSMS-0247	París: Bibliothèque Nationale de France	Tolbiac Rez-de-jardin: RES-YG-63	1501	1501	Sevilla	Estanislao Polono	post-incunable
+HSMS-0248	París: Bibliothèque Nationale de France	Richelieu: Espagnol 37	1445 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0249	Philadelphia: Free Library of Philadelphia	Lewis E.-245	1291 ca.	1300 ca.		desconocido	manuscrito
+HSMS-0250	Roma: Biblioteca Apostólica Vaticana	Urb. Lat. 539	1280	1280		Escritorio real de Alfonso X	manuscrito
+HSMS-0251	Roma: Biblioteca Apostólica Vaticana	Reg. Lat. 1283a	1256	1256		desconocido	manuscrito
+HSMS-0252	Roma: Biblioteca Apostólica Vaticana	6428	1391  ca.	1410 ca.		desconocido	manuscrito
+HSMS-0253	Roma: Biblioteca Nazionale Casanatense	MSS/1098	1462	1465		desconocido	manuscrito
+HSMS-0254	Salamanca: Archivo del Ayuntamiento		1301	1400		desconocido	manuscrito
+HSMS-0255	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1947	1330 ca. a quo	1400 ca.		desconocido	manuscrito
+HSMS-0256	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1890	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0257	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1997	1211 ca.	1235 ca.		desconocido	manuscrito
+HSMS-0258	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	I.190	1491	1491	Burgos	Fadrique de Basilea	incunable
+HSMS-0259	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	2663	1421 ca.	1440 ca.	Salamanca	Alfonso de Paradinas	manuscrito
+HSMS-0260	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1743	1401	1500		desconocido	manuscrito
+HSMS-0261	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	2086	1401	1500		desconocido	manuscrito
+HSMS-0262	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	2262	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0263	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	2178	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0264	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	2652	1301	1400		desconocido	manuscrito
+HSMS-0265	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1862	1401	1500		desconocido	manuscrito
+HSMS-0266	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	2056	1501	1600		desconocido	manuscrito
+HSMS-0267	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1962	1401	1500		desconocido	manuscrito
+HSMS-0268	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Y-I-2	1272 ca. a quo	1284		Escritorio real de Alfonso X	manuscrito
+HSMS-0269	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	X-I-4	1284 ad quem	1360 ca.		desconocido	manuscrito
+HSMS-0270	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-II-8	1301	1400		Juan García	manuscrito
+HSMS-0271	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-III-11	1301	1400		desconocido	manuscrito
+HSMS-0272	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	I-I-2	1272 ca. a quo	1400		desconocido	manuscrito
+HSMS-0273	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	R-I-10	1401	1500		desconocido	manuscrito
+HSMS-0274	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-I-15	1250 ca	1250 ca.		Escritorio real de Alfonso X	manuscrito
+HSMS-0275	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-III-16	1291 ca.	1310 ca.		desconocido	manuscrito
+HSMS-0276	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-II-5	1401	1500		desconocido	manuscrito
+HSMS-0277	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-I-16	1276	1279		Escritorio real de Alfonso X	manuscrito
+HSMS-0278	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	T-I-6	1283	1283	Sevilla	Escritorio real de Alfonso X	manuscrito
+HSMS-0279	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-I-6	1412 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0280	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-I-8	1438 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0281	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-I-9	1404 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0282	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-II-4	1401	1500		desconocido	manuscrito
+HSMS-0283	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-II-6	1401	1600		desconocido	manuscrito
+HSMS-0284	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	I-I-8	1301	1400		desconocido	manuscrito
+HSMS-0285	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Y-II-19	1350-03-26 ad quem	1350-03-26 ad quem		desconocido	manuscrito
+HSMS-0286	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	X-III-4	1467-04-21 a quo	1467-04-30 ad quem	Valladolid	García de Medina	manuscrito
+HSMS-0287	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	a-IV-5 (1)	1401	1500		desconocido	manuscrito
+HSMS-0288	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Y-I-12	1401 ca.	1410 ca.		desconocido	manuscrito
+HSMS-0289	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-I-13	1391 ca.	1500-10		desconocido	manuscrito
+HSMS-0290	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	V-II-19	1326 ca.	1350 ca.		desconocido	manuscrito
+HSMS-0291	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-IV-21 (1)	1465 ca.	1479 ca.		desconocido	manuscrito
+HSMS-0292	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	&-II-18	1454-02-17	1460		desconocido	manuscrito
+HSMS-0293	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	K-III-4	1301	1400		desconocido	manuscrito
+HSMS-0294	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	L-III-2	1291 ca.	1300 ca.		desconocido	manuscrito
+HSMS-0295	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-IV-31	1301	1400		desconocido	manuscrito
+HSMS-0296	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-III-12	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0297	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	f-IV-1	1423-09-06 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0298	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	ç-III-23	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0299	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-III-24	1441 ca.	1460 ca.		Pedro López del Trigo	manuscrito
+HSMS-0300	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	32-I-13 (2)	1489	1489	Zaragoza	Juan Hurus	incunable
+HSMS-0301	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	M-III-7	1357 a quo	1400 ca.		desconocido	manuscrito
+HSMS-0302	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	S-II-13 (1)	1465 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0303	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-II-22	1481-12-20 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0304	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-III-13	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0305	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	T-II-12	1435 a quo	1500 ca.		desconocido	manuscrito
+HSMS-0306	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	X-II-22	1401 ca.	1410 ca.		desconocido	manuscrito
+HSMS-0307	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-III-20	1448-08-26 ad quem	1448-08-26 ad quem		desconocido	manuscrito
+HSMS-0308	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-I-2	1376 a quo	1396 ad quem		Fernando de Medina	manuscrito
+HSMS-0309	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	32-V-19 (3)	1490 ca.	1490 ca.	Zaragoza	Mateo de Flandes	incunable
+HSMS-0310	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-III-4	1401	1483-04-13 ad quem		desconocido	manuscrito
+HSMS-0311	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	g-III-11	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0312	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	M-I-28	1451 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0313	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-III-10	1466-07-10	1466-07-10		Alfonso de Contreras	manuscrito
+HSMS-0314	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-IV-26	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0315	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-III-17	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0316	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	h-II-19	1441 ca.	1460 ca.		desconocido	manuscrito
+HSMS-0317	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Z-II-14	1401 ca.	1410 ca.		desconocido	manuscrito
+HSMS-0318	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	ç-IV-9	1401	1500		desconocido	manuscrito
+HSMS-0319	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	32-V-19 (4)	1479	1484	Zaragoza	Pablo Hurus	incunable
+HSMS-0320	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-IV-21 (2)	1461 ca.	1480 ca.	Burgos	desconocido	manuscrito
+HSMS-0321	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-IV-34	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0322	San Marino: The Huntington Library	90954	1497-02-10	1497-02-10	Salamanca	Leonardo Hutz y Lope Sanz	incunable
+HSMS-0323	San Petersburgo: Biblioteca Nacional de Rusia - Российская национальная библиотека	6.20.4.24	1526	1526	Valladolid	Nicolás Tierry	raro
+HSMS-0324	Sevilla: Biblioteca Capitular y Colombina	5-3-20	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0325	Sevilla: Biblioteca Capitular y Colombina	7-6-27	1401	1500		Juan González	manuscrito
+HSMS-0326	Sevilla: Biblioteca Capitular y Colombina	5-1-17	1401	1500		desconocido	manuscrito
+HSMS-0327	Sevilla: Biblioteca Capitular y Colombina	7-7-2	1391 ca.	1410 ca.		Martín Pérez	manuscrito
+HSMS-0328	Sevilla: Biblioteca Capitular y Colombina	7-7-17	1401	1500		desconocido	manuscrito
+HSMS-0329	Soria: Biblioteca Pública del Estado	25-H	1401 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0330	Stockholm: Kungliga Biblioteket	D 1272a	1385 a quo	1396 ad quem	Avignon	Escritorio de Juan Fernández de Heredia	manuscrito
+HSMS-0331	Toledo: Biblioteca Capitular de Toledo	43-20	1301 ca.	1350 ca.		desconocido	manuscrito
+HSMS-0332	Toledo: Biblioteca de Castilla-La Mancha	R/1010(4)	1507	1507	Salamanca	Hans Giesser	post-incunable
+HSMS-0333	Toledo: Biblioteca de Castilla-La Mancha	R/1010(3)	1507 ca.	1507 ca.	Salamanca	Hans Giesser	post-incunable
+HSMS-0334	Toledo: Biblioteca de Castilla-La Mancha	R/1010(2)	1506	1506	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0335	Valencia: Real Colegio Seminario de Corpus Christi	V-27-co	1376 a quo	1396 ad quem	Avignon	Escritorio de Juan Fernández de Heredia	manuscrito
+HSMS-0336	Valencia: Facultad de Medicina	BH Z-05/179	1580	1580	Sevilla	Fernando Díaz	raro
+HSMS-0337	Valladolid: Archivo de la Real Chancillería	Pergaminos: Caja, 1,1	1505-03-07 a quo	1505-03-14 ad quem	Salamanca	Juan de Porras; Pedro de Pascua	post-incunable
+HSMS-0338	Valladolid: Biblioteca Histórica de Santa Cruz	U/Bc Ms 139	1491 ca.	1500 ca.		desconocido	manuscrito
+HSMS-0339	Valladolid: Biblioteca Histórica de Santa Cruz	U/Bc Ms 434	1501	1600		Jerónimo Zurita	manuscrito
+HSMS-0340	Viena: Österreichische Nationalbibliothek	Ink. 5.G.39	1498-10-20	1498-10-20	Sevilla	Tres Compañeros alemanes	incunable
+HSMS-0341	Viena: Österreichische Nationalbibliothek	MF 299	1533-07-20	1533-07-20	León	Juan de León	raro
+HSMS-0342	Madrid: Biblioteca Nacional de España	VITR/5/9	1201 ca.	1250 ca.		desconocido	manuscrito
+HSMS-0343	Londres: The British Library	C.58.e.38	1515 ca.	1520 ca.	Toledo	Juan de Villaquirán	post-incunable
+HSMS-0344	París: Bibliothèque Nationale de France	Richelieu: Espagnol 230	1491 ca.	1510 ca.	Nápoles	desconocido	manuscrito
+HSMS-0345	Madrid: Archivo Histórico Nacional de España	Clero: carp. 279, n. 22	1201 a quo	1210 ca.		desconocido	manuscrito
+HSMS-0346	Londres: The British Library	C.57.aa.21	1554-02-26	1554-02-26	Alcalá de Henares	Salcedo	raro
+HSMS-0347	desconocida		1554	1554	Burgos	Juan de Junta	raro
+HSMS-0348	Nueva York: Hispanic Society of America		1554	1554	Amberes	Martín Nucio	raro
+HSMS-0349	Madrid: Biblioteca Nacional de España	INC/947	1496-07 ca.	1496-07 ca.	Burgos	Fadrique de Basilea	incunable
+HSMS-0350	Lisboa: Biblioteca Nacional de Portugal	Res. 218-1-V	1501 ca. a quo	1600	s.l.	desconocido	raro
+HSMS-0351	Peñafiel: Ayuntamiento		1345-04-10	1345-04-10	Peñafiel	desconocido	manuscrito
+HSMS-0352	Madrid: Biblioteca Nacional de España	MSS/2208	1416	1434	Sevilla	Diego de Lombrana	manuscrito
+HSMS-0353	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH INC M-29	1498-04-04	1498-04-04	Toledo	Pedro Hagenbach	incunable
+HSMS-0354	Madrid: Biblioteca Nacional de España	INC/2353	1496-03-03	1496-03-03	Zaragoza	Pablo Hurus	incunable
+HSMS-0355	Badajoz: Biblioteca de Extremadura	FA 259	1554-03-01	1554-03-01	Medina del Campo	Mateo y Francisco del Canto	raro
+HSMS-0356	Madrid: Biblioteca Nacional de España	INC/1884	1494-09-18	1494-09-18	Toulouse	Heinrich Meyer	incunable
+HSMS-0357	Londres: The British Library	C.20.e.19	1501	1501	Lisboa	Valentín Fernández	post-incunable
+HSMS-0358	Munich: Bayerische Staatsbibliothek	4 P.o.hisp. 50 n	1540	1540	Alcalá de Henares	Juan de Brocar	raro
+HSMS-0359	Munich: Bayerische Staatsbibliothek	4 P.o.hisp. 50 m#Beibd.1	1541	1541	Salamanca	Pedro de Castro	raro
+HSMS-0360	Madrid: Biblioteca Nacional de España	R/12748	1548	1548	León	Pedro Compadre y Blas Guidón	raro
+HSMS-0361	Viena: Österreichische Nationalbibliothek	32.T.23	1550	1550	Sevilla	Dominico de Robertis	raro
+HSMS-0362	Madrid: Biblioteca Nacional de España	MSS/17681	1551-03-25	1551-03-25	Segovia		manuscrito
+HSMS-0363	Madrid: Biblioteca Nacional de España	R/3169	1552	1552	Valladolid	Francisco Fernández de Córdoba	raro
+HSMS-0364	Madrid: Biblioteca Nacional de España	U/744	1554	1554	Amberes	Juan Lacio	raro
+HSMS-0365	Lisboa: Biblioteca Nacional de Portugal	Res. 218-3-V	1545-07 a quo	1561 ad quem	s.l.	desconocido	raro
+HSMS-0366	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	BG/34696(3)	1561-04-12	1561-04-12	Valladolid	Sebastián Martínez	raro
+HSMS-0367	Nueva York: Hispanic Society of America		1576	1576	Valencia	Joan Navarro	raro
+HSMS-0368	Madrid: Biblioteca Nacional de España	R/1863	1582	1582	Granada	Fernando de Aguilar	raro
+HSMS-0369	Madrid: Biblioteca Nacional de España	R/2857	1581	1581	Alcalá de Henares	Querino Gerardo	manuscrito
+HSMS-0370	Madrid: Biblioteca Nacional de España	MSS/4052	1600 ca.	1750 ca.			manuscrito
+HSMS-0371	Madrid: Biblioteca Nacional de España	R/5205	1592	1592	México	Pedro Ocharte	raro
+HSMS-0372	Madrid: Biblioteca Nacional de España	R/36482	1674	1674	México	Francisco Rodríguez Lupercio	raro
+HSMS-0373	Madrid: Biblioteca Nacional de España	MSS/4236	1451 ca.	1500 ca.			manuscrito
+HSMS-0374	Madrid: Biblioteca Nacional de España	MSS/279	1301 ca.	1350		desconocido	manuscrito
+HSMS-0375	Madrid: Biblioteca Nacional de España	MSS/707	1426 ca.	1450 ca.		desconocido	manuscrito
+HSMS-0376	París: Bibliothèque Nationale de France	Richelieu: Espagnol 260	1301	1400		desconocido	manuscrito
+HSMS-0377	Dresden: Sächsische Landesbibliothek	App. 1761	1301 ca.	1350 ca.		desconocido	manuscrito
+HSMS-0378	Dresden: Sächsische Landesbibliothek	App. 1762	1301 ca.	1350 ca.		desconocido	manuscrito
+HSMS-0379	Madrid: Biblioteca Nacional de España	MSS/280	1331 a quo	1400 ca.		desconocido	manuscrito
+HSMS-0380	Madrid: Biblioteca Nacional de España	MSS/800	1391 ca.	1410 ca.		desconocido	manuscrito
+HSMS-0381	Pamplona: Archivo General de Navarra	A-1	1330 ca. a quo	1400 ca.		desconocido	manuscrito
+HSMS-0382	Pamplona: Archivo General de Navarra	A-2	1301	1400		desconocido	manuscrito
+HSMS-0383	Pamplona: Archivo General de Navarra	A-3	1330 a quo	1330 a quo		desconocido	manuscrito
+HSMS-0384	Barcelona: Biblioteca de Catalunya	1015	1341 ca.	1360 ca.		desconocido	manuscrito
+HSMS-0385	Pamplona: Biblioteca Capitular de Pamplona	Cod. 106	1330 a quo	1330 a quo		desconocido	manuscrito
+HSMS-0386	París: Bibliothèque Nationale de France	Richelieu: Espagnol 65	1301 ca.	1330-09-09		desconocido	manuscrito
+HSMS-0387	Stockholm: Kungliga Biblioteket	B 702	1330 a quo	1330 a quo		desconocido	manuscrito
+HSMS-0388	Madrid: Real Academia de la Historia	Salazar y Castro: 9/1111	1301 ca.	1325 ca.		desconocido	manuscrito
+HSMS-0389	Madrid: Biblioteca Nacional de España	INC/543	1497	1497	Burgos	Fadrique de Basilea	incunable
+HSMS-0390	Lisboa: Biblioteca Nacional de Portugal	res-6272-2-p	1526 ca.	1526 ca.	Sevilla	Juan Cromberger	raro
+HSMS-0391	Madrid: Biblioteca Nacional de España	R/3645	1562	1562	Burgos	Felipe de Junta	raro
+HSMS-0392	Madrid: Biblioteca Nacional de España	R/30627	1565 ca.	1565 ca.	Burgos	Felipe de Junta	raro
+HSMS-0393	Londres: The British Library	G.10215	1603	1603	Alcalá de Henares	Juan Gracián	raro
+HSMS-0394	Cambridge, MA: Houghton Library	27283.8.3	1607	1607	Salamanca	Antonia Ramírez	raro
+HSMS-0395	Nueva York: Hispanic Society of America		1700	1700	Sevilla	Lucas Martín de Hermosilla	raro
+HSMS-0396	Madrid: Biblioteca Nacional de España	R/19426	1720 ca.	1720 ca.	s.l.	desconocido	raro
+HSMS-0397	Madrid: Biblioteca Nacional de España	R/14152	1725 ca.	1725 ca.	Valladolid	Alonso del Riego	raro
+HSMS-0398	Nueva York: Hispanic Society of America	PQ6529 .H661	1747 ca.	1747 ca.	Valladolid	Alonso del Riego	raro
+HSMS-0399	Londres: The British Library	T.1986.(1)	1750 ca.	1750 ca.	Barcelona	Pedro Escuder	raro
+HSMS-0400	París: Bibliothèque Nationale de France	Y2-2954	1750 ca.	1750 ca.	Barcelona	Pedro Escuder	raro
+HSMS-0401	Londres: The British Library	C.109.l.32	1770 ca.	1770 ca.	Lérida	Cristóbal Escuder	raro
+HSMS-0402	Madrid: Biblioteca Nacional de España	MSS/1182	1436-02-05 a quo	1450 ca.			manuscrito
+HSMS-0403	Madrid: Biblioteca Nacional de España	R/6918	1525-11-21	1525-11-21	Toledo	Ramón de Petras	raro
+HSMS-0404	Madrid: Biblioteca Nacional de España	R/12273	1529-11-24	1529-11-24	Logroño	Miguel de Eguía	raro
+HSMS-0405	Madrid: Real Academia Española	15	1450	1460		desconocido	manuscrito
+HSMS-0406	Madrid: Real Academia Española	15	1429-08-12 a quo	1600		desconocido	manuscrito
+HSMS-0407	San Marino: The Huntington Library	85071	1497-01 ad quem	1497-01 ad quem	Salamanca	Juan de Porras	incunable
+HSMS-0408	Madrid: Biblioteca Nacional de España	INC/510	1496 a quo	1499 ad quem	Salamanca	Lope Sanz y Leonardo Hutz	incunable
+HSMS-0409	Madrid: Biblioteca Nacional de España	R/9018	1514-11-10	1514-11-10	Salamanca	Lorenzo de Liomdedei	post-incunable
+HSMS-0410	Viena: Österreichische Nationalbibliothek	*44.V.75	1543-12-18	1543-12-18	Alcalá de Henares	Juan de Brocar	raro
+HSMS-0411	Munich: Bayerische Staatsbibliothek	2  J.rel. 315#Beibd.1	1593	1593	Madrid	Pedro Madrigal	raro
+HSMS-0412	Zaragoza: Biblioteca Universitaria	AN.7.5.12	1520	1520	Zaragoza	Jorge Coci	post-incunable
+HSMS-0413	Nueva York: Hispanic Society of America	PQ 6412.L29 C87 1618	1618	1618	Barcelona	Sebastián de Cormellas	raro
+HSMS-0414	Madrid: Biblioteca Nacional de España	R/41696/1	1542-04-27	1542-04-27	Medina del Campo	Pedro de Castro	raro
+HSMS-0415	Londres: The British Library	C.63.d.27 (4)	1543-04-16	1543-04-16	Medina del Campo	Pedro de Castro	raro
+HSMS-0416	Madrid: Biblioteca Nacional de España	R/8836	1549-01-30	1549-01-30	Zaragoza	desconocido	raro
+HSMS-0417	Madrid: Biblioteca Nacional de España	R/2057	1524	1524	Burgos	Alonso de Melgar	raro
+HSMS-0418	Madrid: Biblioteca Nacional de España	R/11877	1528	1528	Burgos	Juan de Junta	raro
+HSMS-0419	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	32-v-29	1526 ca.	1529 ca.	s.l.	desconocido	raro
+HSMS-0420	Zaragoza: Archivo Histórico de Protocolos	Juan de Longares jr 1503 y 1507	1500	1550	s.l.	desconocido	raro
+HSMS-0421	Viena: Österreichische Nationalbibliothek	CP.1.A.18	1550	1550	s.l.	desconocido	raro
+HSMS-0422	Madrid: Biblioteca Nacional de España	R/4888	1518	1520	Burgos	Alonso de Melgar	post-incunable
+HSMS-0423	Colección privada		1520-09	1520-09	Valencia	Juan Joffre	post-incunable
+HSMS-0424	Londres: The British Library	C.63.f.13	1521	1521	Burgos	Alonso de Melgar	raro
+HSMS-0425	Madrid: Biblioteca Nacional de España	R/12209	1526	1526	s.l.	desconocido	raro
+HSMS-0426	Madrid: Biblioteca Nacional de España	R/31884	1542	1542	Toledo	Juan de Ayala	raro
+HSMS-0427	Madrid: Biblioteca Nacional de España	R/31092	1543	1543	Medina del Campo	Pedro de Castro	raro
+HSMS-0428	Londres: The British Library	C.63.d.27 (3)	1543	1543	Medina del Campo	Pedro de Castro	raro
+HSMS-0429	Madrid: Biblioteca Nacional de España	R/8839	1550	1550	Valencia	Joan de Mey	raro
+HSMS-0430	Aix-en-Provence: Bibliotèque Méjanes	C. 3798	1568	1568	Valencia	Joan Navarro	raro
+HSMS-0431	Barcelona: Biblioteca de Catalunya	Res 31-12º	1519-04-23	1519-04-23	Valladolid	Arnaldo Guillén de Brocar	post-incunable
+HSMS-0432	Madrid: Biblioteca Nacional de España	R/2092	1511-01-15	1511-01-15	Valencia	Christofol Kofmann	post-incunable
+HSMS-0433	Rouen: Bibliothèque patrimoniale Villon	Ms. A-283	1440	1460			manuscrito
+HSMS-0434	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH MSS 148 (2)	1441 ca.	1460 ca.			manuscrito
+HSMS-0435	París: Bibliothèque Nationale de France	RES-Y2-856	1514-06-09	1514-06-09	Burgos	Fadrique de Basilea	post-incunable
+HSMS-0436	Madrid: Biblioteca Nacional de España	MSS/4055	1426 ca.	1450 ca.			manuscrito
+HSMS-0437	Madrid: Real Academia de la Historia	101	1485	1496			manuscrito
+HSMS-0438	Madrid: Biblioteca Nacional de España	INC/1788	1487-12-06	1487-12-06	Murcia	Lope de la Roca	incunable
+HSMS-0439	Madrid: Real Academia de la Historia	Inc. San Román 23	1487-07-18	1487-05-18	Murcia	Lope de la Roca	incunable
+HSMS-0440	Nueva York: Hispanic Society of America		1502-04-03	1502-04-03	Sevilla	Estanislao Polono	post-incunable
+HSMS-0441	Madrid: Biblioteca Nacional de España	INC/249(3)	1487-03-26	1487-03-26	Murcia	Gabriel Luis Ariño y Lope de la Roca	incunable
+HSMS-0442	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	32573(1)	1518-05-16	1518-05-16	Sevilla	Juan Varela de Salamanca	post-incunable
+HSMS-0443	Madrid: Biblioteca Nacional de España	R/13148	1524-10-13	1524-10-13	Valencia	desconocido	raro
+HSMS-0444	Stuttgart: Württembergische Landesbibliothek	Inc.fol.3965	1498-01-16	1498-01-16	Zaragoza	Pablo Hurus	incunable
+HSMS-0445	Nueva York: Hispanic Society of America	Inc. 156 [copy 2]	1492-06-30	1492-06-30	Sevilla	Pedro Brun y Juan Gentil	incunable
+HSMS-0446	Madrid: Biblioteca Nacional de España	MSS/6958	1531-08-16	1531-08-16	Burgos		manuscrito
+HSMS-0447	Madrid: Biblioteca Nacional de España	MSS/12793	1301	1400			manuscrito
+HSMS-0448	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-III-1	1444-02-12	1500 ca.	Toledo	Alvar Gómez de Castro	manuscrito
+HSMS-0449	Madrid: Biblioteca Nacional de España	MSS/5795	1326 ca.	1350 ca.			manuscrito
+HSMS-0450	Madrid: Real Biblioteca	II/793	1477-04-01	1477-04-01			manuscrito
+HSMS-0451	Madrid: Biblioteca Nacional de España	INC/1732	1482	1482	Sevilla	Alonso del Puerto	incunable
+HSMS-0452	Madrid: Biblioteca Nacional de España	INC/2258	1499-09-12	1499-09-12	Zaragoza	Pablo Hurus	incunable
+HSMS-0453	Madrid: Biblioteca Nacional de España	INC/2442	1486	1486	Burgos	Fadrique de Basilea	incunable
+HSMS-0454	Minneapolis: University of Minnesota	Z946.02/fC88I	1466 ca.	1470 ca.			manuscrito
+HSMS-0455	Santander: Biblioteca de Menéndez Pelayo	M-550 (=316)	1351 ca.	1400 ca.			manuscrito
+HSMS-0456	Madrid: Biblioteca Nacional de España	INC/1801	1499-06-26 a quo	1499-06-26 a quo	Salamanca	Juan de Porras	incunable
+HSMS-0457	Salamanca: Caja Duero de Ahorros	40	1401 ca.	1410 ca.			manuscrito
+HSMS-0458	París: Bibliothèque Nationale de France	Richelieu: Latin 3576	1251 ca.	1260 ca.			manuscrito
+HSMS-0459	Madrid: Biblioteca Nacional de España	MSS/3369	1455-03	1455-03			manuscrito
+HSMS-0460	Palma de Mallorca: Fundación Bartolomé March	MA26-5-07	1545 ca.	1555 ca.			manuscrito
+HSMS-0461	París: Bibliothèque Nationale de France	Espagnol 295	1491 ca.	1510 ca.			manuscrito
+HSMS-0462	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1866	1433-02-04	1433-02-04			manuscrito
+HSMS-0463	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1958	1391 ca.	1410 ca.		Juan González	manuscrito
+HSMS-0464	Madrid: Biblioteca Nacional de España	INC/2342	1499-10-16	1499-10-16	Zaragoza	Jorge Coci, Leonardo Hutz, Lope Appentegger	incunable
+HSMS-0465	Madrid: Biblioteca Nacional de España	INC/2553	1487-06-20	1487-06-20	Burgos	Fadrique de Basilea	incunable
+HSMS-0466	Washington: Library of Congress	PN6490.R4 1490	1490 ca.	1500 ca.	Burgos	Fadrique de Basilea	incunable
+HSMS-0467	Madrid: Biblioteca Nacional de España	MSS/18734/5	1663	1725			manuscrito
+HSMS-0468	Madrid: Real Academia de la Historia	Inc. 153	1491-11-25	1491-11-25	Burgos	Fadrique de Basilea	incunable
+HSMS-0469	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	b-IV-29 (4)	1490 ca.	1490 ca.	Zaragoza	Pablo Hurus	incunable
+HSMS-0470	Madrid: Biblioteca Nacional de España	MSS/285	1487-07-20 a quo	1500	Lequeitio		manuscrito
+HSMS-0471	Madrid: Biblioteca Nacional de España	MSS/17799	1296-02-03	1296-02-03	Murcia	Bartolomé de Uceda	manuscrito
+HSMS-0472	Madrid: Biblioteca Nacional de España	INC/2470(2)	1495-06-10	1495-06-10	Zaragoza	Pablo Hurus	incunable
+HSMS-0473	Segovia: Archivo de la Catedral de Segovia		1472-06-10	1472-06-10	Segovia	Juan Párix	incunable
+HSMS-0474	Londres: The British Library	G.10254,55 (vol.1)	1547-07-24	1547-07-24	Toledo	Fernando de Santa Catalina	raro
+HSMS-0475	Londres: The British Library	G.10254,55 (vol.2)	1548-07-16	1548-07-16	Toledo	Fernando de Santa Catalina	raro
+HSMS-0476	Madrid: Biblioteca Nacional de España	R/865	1549-06-14	1549-06-14	Sevilla	Dominico de Robertis	raro
+HSMS-0477	Cambridge (UK): University Library	F151.b.8.8	1512-07-03	1512-07-03	Salamanca	Juan de Porras	post-incunable
+HSMS-0478	Londres: The British Library	C.57.g.3	1533-05-16	1533-05-16	Valladolid	Nicolás Tierry	raro
+HSMS-0479	Madrid: Biblioteca Nacional de España	U/8571(2)	1535	1535	Burgos	Juan de Junta	raro
+HSMS-0480	Madrid: Biblioteca Nacional de España	MSS/9247	1380-06-05 ad quem	1380-06-05 ad quem	Santa María de Montemayor	Asensio González	manuscrito
+HSMS-0481	Madrid: Real Academia de la Historia	Cortes: Cód. 79	1327	1327			manuscrito
+HSMS-0482	Madrid: Biblioteca Nacional de España	MSS/11542	1347-12-18	1347-12-18		García Sánchez	manuscrito
+HSMS-0483	Madrid: Biblioteca Nacional de España	INC/1278	1498-12-22	1498-12-22	Salamanca	Juan de Porras	incunable
+HSMS-0484	Barcelona: Biblioteca de Catalunya	Inc. 84-8º	1498 ca.	1498 ca.	Salamanca	Juan de Porras	incunable
+HSMS-0485	Madrid: Biblioteca Nacional de España	INC/2674(1)	1488-07-04 a quo	1488-07-04 a quo	Híjar	Alfonso Fernández de Córdoba	incunable
+HSMS-0486	Boston: Boston Public Library	Q.403.88	1493	1493	Burgos	Fadrique de Basilea	incunable
+HSMS-0487	Madrid: Biblioteca Nacional de España	INC/1243(1)	1492-05-30 a quo	1492-05-30 a quo	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0488	Madrid: Biblioteca Nacional de España	INC/1243(2)	1492-05-30 a quo	1492-05-30 a quo	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0489	Madrid: Biblioteca Nacional de España	INC/1168	1492 ca.	1494 ca.	Zamora	Antonio de Centenera	incunable
+HSMS-0490	Madrid: Biblioteca Nacional de España	INC/2441	1483-01-15	1483-01-15	Zamora	Antonio de Centenera	incunable
+HSMS-0491	Madrid: Real Biblioteca	I/227(1)	1494-06-24 a quo	1494-06-24 a quo	Burgos	Fadrique de Basilea	incunable
+HSMS-0492	Madrid: Real Biblioteca	I/227(2)	1494-06-17 a quo	1494-06-17 a quo	Burgos	Fadrique de Basilea	incunable
+HSMS-0493	Madrid: Biblioteca Nacional de España	INC/2559	1500-11-26	1500-11-26	Sevilla	Estanislao Polono	incunable
+HSMS-0494	Madrid: Biblioteca Nacional de España	INC/1427	1500-06-09 a quo	1502 ca.	Sevilla	Juan Pegnitzer y Magno Herbst	incunable
+HSMS-0495	Barcelona: Biblioteca de Catalunya	ES. 5-Fol	1511 ca.	1511 ca.	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0496	Madrid: Real Biblioteca	I/172 (1)	1490 ca.	1490 ca.	Sevilla	Cuatro Compañeros alemanes	incunable
+HSMS-0497	Madrid: Biblioteca Nacional de España	INC/521(2)	1510 ca.	1512 ca.	Valladolid	Diego de Gumiel	post-incunable
+HSMS-0498	Madrid: Biblioteca Nacional de España	INC/1272	1488 ca.	1488 ca.	Salamanca	Alonso de Porras	incunable
+HSMS-0499	Madrid: Biblioteca Nacional de España	INC/495	1492-12-07 a quo	1492-12-07 a quo	Valladolid	Pedro Giraldi y Miguel de Planes	incunable
+HSMS-0500	Madrid: Biblioteca Nacional de España	INC/518(2)	1499-06-07	1499-06-07	Sevilla	Tres Compañeros alemanes	incunable
+HSMS-0501	Madrid: Biblioteca Nacional de España	INC/2182(2)	1516 ca. 	1520 ca.	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0502	Lisboa: Biblioteca Nacional de Portugal	INC. 1322	1488 ca.	1490 ca.	Zaragoza	Pablo Hurus	incunable
+HSMS-0503	Lisboa: Universidade de Lisboa	RES 196, RES 197, RES 198	1555-08-29	1555-08-29	Salamanca	Andrea de Portonariis	raro
+HSMS-0504	Viena: Österreichische Nationalbibliothek	Ink 4.H.58	1498-05	1498-05	Sevilla	Tres Compañeros alemanes	incunable
+HSMS-0505	New York: Hispanic Society of America	reg. 18635	1489	1489	Coria	Bartolomé de Lila	incunable
+HSMS-0506	Valladolid: Archivo Municipal de Valladolid	PER_00078	1549-07-20	1549-07-20	Valladolid	Juan Mosquera de Molina	manuscrito
+HSMS-0507	Madrid: Biblioteca Nacional de España	R/13136	1524-02-26	1524-02-26	Burgos	Alonso de Melgar	raro
+HSMS-0508	Madrid: Biblioteca Nacional de España	R/12650	1522-11-13 a quo	1522-11-13 a quo	Alcalá de Henares	Arnaldo Guillén de Brocar	raro
+HSMS-0509	Madrid: Biblioteca Nacional de España	R/34183/4	1520	1520	Toledo	Juan de Villaquirán	raro
+HSMS-0510	Valencia: Biblioteca Particular de Luis Caruana Font de Mora		1520-07-08 a quo	1520-07-08 a quo	Valladolid	Arnaldo Guillén de Brocar	raro
+HSMS-0511	Madrid: Biblioteca Histórica “Marqués de Valdecilla” de la Universidad Complutense de Madrid	BH MSS 345	1255-07-18 a quo	1255-07-18 a quo	Valladolid	Escritorio real de Alfonso X	manuscrito
+HSMS-0512	Lisboa: Biblioteca Nacional de Portugal	Res. 399-3-p	1552-01-03	1552-01-03	Valladolid	Francisco Fernández de Córdoba	raro
+HSMS-0513	Burgos: Archivo de la Catedral de Burgos		1338	1650 ca. ad quem	Burgos		manuscrito
+HSMS-0514	Madrid: Biblioteca Nacional de España	R/15431(4)	1558-04-16 a quo	1558-04-16 a quo	Valladolid	Francisco Fernández de Córdoba	raro
+HSMS-0515	Madrid: Biblioteca Nacional de España	R/15431(6)	1557-10-08	1557-10-08	Alcalá de Henares	Salcedo	raro
+HSMS-0516	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	&-II-15 (3º)	1558-09-07 a quo	1558-09-07 a quo	Valladolid	Sebastián Martínez	raro
+HSMS-0517	Madrid: Biblioteca Nacional de España	R/15431(3)	1559	1559	Valladolid	Sebastián Martínez	raro
+HSMS-0518	Madrid: Biblioteca Nacional de España	R/1350	1537-10-31	1537-10-31	Zaragoza	Jorge Coci	raro
+HSMS-0519	Barcelona: Biblioteca de Catalunya	R 5754	1500 ca.	1503 ca.	Toledo	Pedro Hagenbach	incunable
+HSMS-0520	Oviedo: Biblioteca de la Universidad de Oviedo	CEA-205	1562	1562	Valladolid	Francisco Fernández de Córdoba	raro
+HSMS-0521	Nueva York: Hispanic Society of America	R/34183(4)	1520-12	1520-12	Sevilla	Juan Varela de Salamanca	raro
+HSMS-0522	Washington: Library of Congress	Lessing J. Rosenwald collection, 1302	1593	1593	Manila	Keng Yong	raro
+HSMS-0523	Madrid: Biblioteca Nacional de España	R/34182/7	1511	1511	Valladolid	Diego de Gumiel	post-incunable
+HSMS-0524	Durham, NC: Duke University Library	Harold Jantz collection, #160 c.1	1528-12-08 a quo	1528-12-08 a quo	Montilla		manuscrito
+HSMS-0525	Madrid: Biblioteca Nacional de España	R/40041	1505 a quo	1520	s.l.	desconocido	post-incunable
+HSMS-0526	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	BG/1109(2)	1552	1552	Sevilla	Sebastián Trujillo	raro
+HSMS-0527	Madrid: Biblioteca Nacional de España	INC/1905	1493	1493	Sevilla	Tres Compañeros alemanes	incunable
+HSMS-0528	Madrid: Biblioteca Nacional de España	R/9432	1539-12-07 ad quem	1539-12-07 ad quem	s.l.	desconocido	raro
+HSMS-0529	Madrid: Biblioteca Nacional de España	R/9443	1539-12-07 ad quem	1539-12-07 ad quem	s.l.	desconocido	raro
+HSMS-0530	Toledo: Biblioteca Capitular de Toledo	43-16	1301	1400			manuscrito
+HSMS-0531	Toledo: Biblioteca Capitular de Toledo	43-13	1343-11-27	1344-03-04		Barnabás	manuscrito
+HSMS-0532	Madrid: Biblioteca Nacional de España	MSS/10814	1434-03-15	1434-03-15	Benavente	Manuel Rodríguez de Sevilla	manuscrito
+HSMS-0533	Providence: John Carter Brown Library 	1-SIZE B522 .C828c	1522-11-08	1522-11-08	Sevilla	Jacobo Cromberger	raro
+HSMS-0534	Providence: John Carter Brown Library 	1-SIZE B523 .C828ct	1523-03-30	1523-03-30	Sevilla	Jacobo Cromberger	raro
+HSMS-0535	Providence: John Carter Brown Library 	1-SIZE B523 .C828r	1525-10-25	1525-10-25	Toledo	Gaspar de Avila	raro
+HSMS-0536	Sevilla: Archivo General de Indias	Justicia 339, nº 1, ramo 1	1544	1544	Guadalajara	desconocido	manuscrito
+HSMS-0537	New York: Public Library	MssCol 2570	1596-10-26	1596-10-26	Sevilla	Bartolomé Niño Velázquez	manuscrito
+HSMS-0538	Valladolid: Biblioteca Histórica de Santa Cruz	U/Bc IyR 106 (5)	1552-09-12	1522-09-12	Sevilla	Sebastián Trujillo	raro
+HSMS-0539	Providence: John Carter Brown Library 	EA544 .D395e1	1544	1544	Tenochtitlan	Juan Cromberger	raro
+HSMS-0540	Providence: John Carter Brown Library 	[R] B555 .N972r	1555	1555	Valladolid	Francisco Fernández de Córdoba	raro
+HSMS-0541	Madrid: Biblioteca Nacional de España	R/12804(1)	1528-02-14	1528-02-14	Burgos	Juan de Junta	raro
+HSMS-0542	Providence: John Carter Brown Library 	1-SIZE B526 .F363d	1526-02-15	1526-02-15	Toledo	Ramón de Petras	raro
+HSMS-0543	Sevilla: Archivo General de Indias	Patronato 22,R4	1600-1602	1600-1602	San Gabriel, Nuevo México; Ciudad de México	desconocido	manuscrito
+HSMS-0544	Providence: John Carter Brown Library 	[R] B542.N972r	1542-10-06	1542-10-06	Zamora	Agustín de Paz y Juan Picardo	raro
+HSMS-0545	Madrid: Biblioteca Nacional	MSS/3191	1561-10-26 a quo	1561-10-26 a quo		desconocido	manuscrito
+HSMS-0546	Sevilla: Archivo General de Indias	Patronato 19,R.17	1565-09-29 ad quem	1565-9-29 ad quem		desconocido	manuscrito
+HSMS-0547	Boston: Boston Public Library	RARE BKS D.240a.32	1541-09-10	1541	s.l.	desconocido	raro
+HSMS-0548	Sevilla: Archivo General de Indias	Guadalajara, 252	1602 ca.	1602 ca.	Ciudad de México		manuscrito
+HSMS-0549	Providence: John Carter Brown Library 	B552.C334b R	1552	1552	Sevilla	Sebastián Trujillo	raro
+HSMS-0550	Madrid: Biblioteca Nacional	VITR/6/7	1552 ca.	1552 ca.		desconocido	manuscrito
+HSMS-0551	Providence: John Carter Brown Library 	1-SIZE B534 .X61	1534	1534	Sevilla	Bartolomé Pérez	raro
+HSMS-0552	Austin: University of Texas Libraries - Benson Latin American Collection		1544	1544	Ciudad de México	Juan Cromberger	raro
+HSMS-0553	Viena: Österreichische Nationalbibliothek	Cod. 5620 HAN MAG	1576 ad quem	1576 ad quem			manuscrito
+HSMS-0554	Madrid: Biblioteca Nacional de España	INC/1989	1490-01-31	1490-01-31	Burgos	Fadrique de Basilea	incunable
+HSMS-0555	París: Bibliothèque Nationale de France	RES-YG-86	1508 ca. a quo	1508 ca. a quo	s.l.	desconocido	post-incunable
+HSMS-0556	Madrid: Biblioteca Nacional de España	R/3642	1531 ca.	1531 ca.	Burgos	Juan de Junta	post-incunable
+HSMS-0557	París: Bibliothèque Nationale de France	RES-YG-112	1511 ca.	1515 ca.	Sevilla	Jacobo Cromberger	post-incunable
+HSMS-0558	Innsbruck: Universitäts und Landesbibliothek Tirol	156 F 13	1493	1493	Sevilla	Meinardo Ungut y Estanislao Polono	incunable
+HSMS-0559	Madrid: Biblioteca Nacional de España	R/11907(4)	1555	1555	Sevilla	desconocido	raro
+HSMS-0560	Madrid: Biblioteca Nacional de España	R/3894(2)	1505-03-14 a quo	1505-04-09 ad quem	Salamanca	Juan de Porras; Pedro de Pascua	post-incunable
+HSMS-0561	Madrid: Biblioteca Nacional de España	R/11907(1)	1531	1531	s.l.	desconocido	raro
+HSMS-0562	Madrid: Biblioteca Nacional de España	R/12804(2)	1535-08-19 ad quem	1535-08-19 ad quem	s.l.	desconocido	raro
+HSMS-0563	Madrid: Biblioteca Nacional de España	R/11907(7)	1577	1577	Valencia	Joan Navarro	raro
+HSMS-0564	Madrid: Biblioteca Nacional de España	R/11907(6)	1562-05-22 ad quem	1562-05-22 ad quem	Sevilla	Alonso de Coca	raro
+HSMS-0565	Madrid: Biblioteca Nacional de España	R/11907(5)	1556-08-21 ad quem	1556-08-21 ad quem	s.l.	desconocido	raro
+HSMS-0566	Madrid: Biblioteca Nacional de España	R/6559(3)	1540 a quo	1540 a quo	s.l.	desconocido	raro
+HSMS-0567	Viena: Österreichische Nationalbibliothek	61.J.11*	1529	1529	Alcalá de Henares	Miguel de Eguía	raro
+HSMS-0568	Madrid: Biblioteca Nacional de España	INC/662	1499 ad quem	1499 ad quem	Pamplona	Arnaldo Guillén de Brocar	incunable
+HSMS-0569	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	1877	1469	1470	León	Pedro Ortiz	manuscrito
+HSMS-0570	New York: Hispanic Society of America	Inc 143	1520 ca.	1520 ca.	Burgos	Alonso de Melgar	post-incunable
+HSMS-0571	Lisboa: Biblioteca Nacional de Portugal	IL. 46	1301	1400			manuscrito
+HSMS-0572	Dallas: Southern Methodist University. Bridwell Library	6721	1499-03-24	1499-03-24	Salamanca	Juan de Porras	incunable
+HSMS-0573	New York: Hispanic Society of America	INC 83	1500-11-11	1500-11-11	Valladolid	Juan de Burgos	incunable
+HSMS-0574	Madrid: Biblioteca Nacional de España	R/23407	1519	1520	Salamanca	Jorge Costilla	post-incunable
+HSMS-0575	Madrid: Biblioteca Nacional de España	R/41125	1505	1508	Salamanca	Juan de Porras	post-incunable
+HSMS-0576	Madrid: Biblioteca Nacional de España	INC/2892	1488 ca.	1490 ca.	Zaragoza	Pablo Hurus	incunable
+HSMS-0577	París: Bibliothèque Nationale de France	Tolbiac Rez-de-jardin: Rés. Vélins 1501	1499-11-22	1499-11-22	París	Philippe Pigouchet	incunable
+HSMS-0578	Madrid: Biblioteca Nacional de España	R/31044	1502-04-30	1502-04-30	París	Thielman Kerver	post-incunable
+HSMS-0579	Philadelphia: University of Pennsylvania	LJS 19	1553-06-16	1553-06-16	Granada		manuscrito
+HSMS-0580	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	BG/8501(2)	1562-08-12	1562-08-12	Santiago de Compostena	Luis de Paz	raro
+HSMS-0581	New York: Columbia University	SMITH 657 1522 C27	1522-05-30	1522-05-30	Burgos	Alonso de Melgar	raro
+HSMS-0582	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	BG/15175(2)	1543-06-28	1543-06-28	Toledo	Juan de Ayala	raro
+HSMS-0583	Salamanca: Biblioteca General Histórica de la Universidad de Salamanca	BG/37753	1528-04-28	1528-04-28	Valladolid	Nicolás Tierry	raro
+HSMS-0584	Madrid: Biblioteca Nacional de España	R/2261	1535	1535	Burgos	Juan de Junta	raro
+HSMS-0585	Madrid: Biblioteca Nacional de España	R/34512	1505	1505	Salamanca	Juan de Porras	post-incunable
+HSMS-0586	Madrid: Biblioteca Nacional de España	R/5843	1504-03-02	1504-03-02	Alcalá de Henares	Estanislao Polono	post-incunable
+HSMS-0587	Viena: Österreichische Nationalbibliothek	*38.F.86 ALT PRUNK	1548-02-20	1548-02-20	Toledo	Fernando Sancta Cathalina	raro
+HSMS-0588	Madrid: Biblioteca Nacional de España	R/35563	1538	1538	Salamanca	Pedro de Castro	raro
+HSMS-0589	Madrid: Biblioteca Nacional de España	R/9460	1540	1540	Burgos	Juan de Junta	raro
+HSMS-0590	Madrid: Biblioteca Nacional de España	R/35649(2)	1552	1552	s.l.	desconocido	raro
+HSMS-0591	Madrid: Biblioteca Nacional de España	R/26575(1)	1525-11-12	1525-11-12	Sevilla	Jacobo y Juan Cromberger	raro
+HSMS-0592	Madrid: Biblioteca Nacional de España	R/31788	1539-10-11 a quo	1539-10-11 a quo	s.l.	desconocido	raro
+HSMS-0593	Madrid: Biblioteca Nacional de España	R/9430	1539-10-11 a quo	1539-10-11 a quo	s.l.	desconocido	raro
+HSMS-0594	Madrid: Biblioteca Nacional de España	R/4459	1597-01-16 a quo	1597-01-16 a quo	Burgos	Felipe de Junta y Juan Bautista Varesio	raro
+HSMS-0595	Philadelphia: University of Pennsylvania	Oversize Ms. Codex 73	1589-06-17	1589-06-17	Granada		manuscrito
+HSMS-0596	Providence: John Carter Brown	B554 .H557m	1554-09-22 a quo	1554-09-22 a quo	Sevilla	desconocido	raro
+HSMS-0597	Providence: John Carter Brown	1-SIZE B571 .F634o	1571	1571	Sevilla	Hernando Díaz	raro
+HSMS-0598	Madrid: Biblioteca Nacional de España	R/31364/2	1596	1596	Burgos	Pedro de Santillana	raro
+HSMS-0599	Rostock: Universität Rostock	Rb-4095.2	1527	1529	s.l.	s.n.	raro
+HSMS-0600	Desconocido		1566	1566	Barcelona	Pau Cortey	raro
+HSMS-0601	Providence: John Carter Brown	B568 .C783d	1567	1568	Valencia	Miguel Martínez	raro
+HSMS-0602	Madrid: Biblioteca Nacional de España	MSS/19051					manuscrito
+HSMS-0603	San Lorenzo de El Escorial: Real Biblioteca del Monasterio de San Lorenzo de El Escorial	Y-I-8	1401	1500			manuscrito
+HSMS-0604	Madrid: Biblioteca Nacional de España	R/11366(2)	1534 ca.	1534 ca.	Salamanca	Rodrigo de Castañeda	raro
+HSMS-0605	Madrid: Biblioteca Nacional de España	R/9495	1524	1560 ca.	s.l.	s.n.	raro
+HSMS-0606	Madrid: Biblioteca Nacional de España	R/31364/8	1560 ca.	1570 ca.	Burgos	Felipe de Junta	raro
