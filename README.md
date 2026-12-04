@@ -2,6 +2,9 @@
 ## Repository of the semi-paleographical transcriptions
 [![DOI](https://zenodo.org/badge/1175500014.svg)](https://doi.org/10.5281/zenodo.18931375)
 
+## Codex and Works Catalog
+The [Codex and Works Catalog](https://hispanicseminary.github.io/OSTA/buscador.html) is an interactive search interface for browsing and filtering the contents of the Old Spanish Textual Archive (OSTA). Users can filter results across six fields: author, title, library, place of production, specific producer, and format (manuscript, incunable, post-incunable, or rare). Search is flexible and accent-insensitive, allowing partial matches across all text fields. Results are displayed in a sortable table—with empty values automatically placed at the end—showing author, title, library, call number, place of production, specific producer, production date range (SPDT), format, and abbreviation. Each abbreviation in the results links directly to the corresponding transcription file on GitHub.
+
 ## Tables
 This folder contains two Excel tables with metadata about the transcriptions, one with codicological and bibliographical data, and one with content descriptions.
 

@@ -1,0 +1,2228 @@
+HSMS_ID	Obra ID	Autor	Título	Abreviatura
+HSMS-0001	HSMS-0001-0001	Alfonso X el Sabio, rey de Castilla y León	Fuero de Alba de Tormes	FAL
+HSMS-0002	HSMS-0002-0001	Raimundo de Sauvetat, arzobispo de Toledo	Fuero de Alcalá de Henares	FVA
+HSMS-0003	HSMS-0003-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C05
+HSMS-0004	HSMS-0004-0001	Alfonso VI, rey de Castilla	Fuero de Avilés	FAV
+HSMS-0005	HSMS-0005-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C14
+HSMS-0006	HSMS-0006-0001	Alonso de Salazar	Crónica de Lepolemo	LPO
+HSMS-0007	HSMS-0007-0001	Sancho IV el Bravo, rey de Castilla y León	Fuero de Béjar	FBE
+HSMS-0008	HSMS-0008-0001	Macer	Macer herbolario	M19
+HSMS-0008	HSMS-0008-0002	Arnau de Vilanova	Las virtudes del romero	M19
+HSMS-0009	HSMS-0009-0001	Garci Rodríguez de Montalvo	Los cuatro libros del virtuoso caballero Amadís de Gaula	AMA
+HSMS-0010	HSMS-0010-0002	Juan de Valverde Arrieta	Despertador, que trata de la gran fertilidad riquezas, baratos, armas y cauallos que España solía tener	DES
+HSMS-0011	HSMS-0011-0001	Gonzalo de las Casas	Arte nuevo para criar seda	ANS
+HSMS-0012	HSMS-0012-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC10
+HSMS-0013	HSMS-0013-0001	Caius Salustius Crispus	Conjuración de Catilina	SLI
+HSMS-0013	HSMS-0013-0002	Caius Salustius Crispus	Guerra de Yugurtha	SL2
+HSMS-0014	HSMS-0014-0001	Fernando de Rojas	Comedia de Calisto y Melibea	C02
+HSMS-0015	HSMS-0015-0001	Brunetto Latini	Libro del tesoro	LAT
+HSMS-0016	HSMS-0016-0001	Teodorico Borgognoni	Cirugía	GRA
+HSMS-0017	HSMS-0017-0001	Fernando III, rey de Castilla	Fuero de Ledesma	FLE
+HSMS-0018	HSMS-0018-0001	Martín Pérez	Libro de las confesiones II	CF2
+HSMS-0019	HSMS-0019-0001	Martín Pérez	Libro de las confesiones I	CF1
+HSMS-0020	HSMS-0020-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C20
+HSMS-0021	HSMS-0021-0001	desconocido	Historia del invencible caballero don Polindo	PLN
+HSMS-0022	HSMS-0022-0001	Fernando Bernal	Reymundo de Grecia: Libro tercero de la historia del rey Floriseo	RGR
+HSMS-0023	HSMS-0023-0001	Francisco Vázquez	Palmerín de Oliva	PLO
+HSMS-0024	HSMS-0024-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C16
+HSMS-0025	HSMS-0025-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C19
+HSMS-0026	HSMS-0026-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C12
+HSMS-0027	HSMS-0027-0001	desconocido	La historia del noble caballero París y de la muy hermosa donzella Viana	PAV
+HSMS-0028	HSMS-0028-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C15
+HSMS-0029	HSMS-0029-0001	Fernando Basurto	Libro del noble y muy esforzado caballero don Florindo	FLN
+HSMS-0030	HSMS-0030-0001	desconocido	La crónica de los nobles caballeros Tablante de Ricamonte y de Jofre, hijo del conde Donasón	TRJ
+HSMS-0031	HSMS-0031-0001	Alfonso X el Sabio, rey de Castilla y León	Libro de las leyes / Siete Partidas	LEY
+HSMS-0032	HSMS-0032-0001	desconocido	La destrucción de Jerusalem / Historia del noble Vespasiano emperador de Roma	VS1
+HSMS-0033	HSMS-0033-0001	desconocido	La destrucción de Jerusalem / Historia del noble Vespasiano emperador de Roma	VS2
+HSMS-0034	HSMS-0034-0001	Jean d'Arras	Historia de la linda Melosina	MEL
+HSMS-0035	HSMS-0035-0001	Pedro López de Ayala, canciller mayor de Castilla y León	Libro de la caza de las aves	LCA
+HSMS-0036	HSMS-0036-0001	Alfonso Martínez de Toledo, arcipreste de Talavera de la Reina	Atalaya de las crónicas	ATA
+HSMS-0037	HSMS-0037-0001	Hernando del Pulgar	Glosa a las Coplas de Mingo Revulgo	MGO
+HSMS-0037	HSMS-0037-0002	desconocido	Coplas de Mingo Revulgo	MGO
+HSMS-0038	HSMS-0038-0001	Hernando del Pulgar	Letra contra los males de la vejez 	LTR
+HSMS-0038	HSMS-0038-0002	Hernando del Pulgar	Letra para un caballero que fue desterrado del reino	LTR
+HSMS-0038	HSMS-0038-0003	Hernando del Pulgar	Letra para don Alfonso Carrillo, arzobispo de Toledo 	LTR
+HSMS-0038	HSMS-0038-0004	Hernando del Pulgar	Letra para un caballero su amigo de Toledo 	LTR
+HSMS-0038	HSMS-0038-0005	Hernando del Pulgar	Letra para el obispo de Osma 	LTR
+HSMS-0038	HSMS-0038-0006	Hernando del Pulgar	Letra para un caballero criado del arzobispo de Toledo 	LTR
+HSMS-0038	HSMS-0038-0007	Hernando del Pulgar	Letra para el doctor de Talavera	LTR
+HSMS-0038	HSMS-0038-0008	Hernando del Pulgar	Letra para don Enrique, tío del rey, cuando le hirieron en Tajara	LTR
+HSMS-0038	HSMS-0038-0009	Hernando del Pulgar	Letra para el señor don Enrique	LTR
+HSMS-0038	HSMS-0038-0010	Hernando del Pulgar	Letra para el señor don Enrique	LTR
+HSMS-0038	HSMS-0038-0011	Hernando del Pulgar	Letra para la reina nuestra señora	LTR
+HSMS-0038	HSMS-0038-0012	Hernando del Pulgar	Letra para el condestable	LTR
+HSMS-0038	HSMS-0038-0013	Hernando del Pulgar	Letra para un su amigo de Toledo	LTR
+HSMS-0038	HSMS-0038-0014	Hernando del Pulgar	Letra para el Cardenal	LTR
+HSMS-0038	HSMS-0038-0015	Hernando del Pulgar	Letra para Pedro de Toledo, canónigo de Sevilla	LTR
+HSMS-0039	HSMS-0039-0001	desconocido	La historia de la linda Magalona y del muy esforzado caballero Pierres de Provenza	MAG
+HSMS-0040	HSMS-0040-0001	desconocido	Libro del esforzado caballero don Tristán de Leonís y de sus grandes hechos en armas	TRI
+HSMS-0041	HSMS-0041-0001	desconocido	Primer libro de la demanda del Santo Grial: Baladro del sabio Merlín con sus profecías	DSG
+HSMS-0042	HSMS-0042-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H01
+HSMS-0043	HSMS-0043-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC5
+HSMS-0044	HSMS-0044-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C04
+HSMS-0045	HSMS-0045-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C09
+HSMS-0046	HSMS-0046-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C07
+HSMS-0047	HSMS-0047-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C08
+HSMS-0048	HSMS-0048-0001	Garci Rodríguez de Montalvo	Las sergas del caballero Esplandián	AG5
+HSMS-0048	HSMS-0048-0002	Alonso de Proaza	Los claros ingenios que quieren saber	AG5
+HSMS-0049	HSMS-0049-0001	Ruy Páez de Ribera	Florisandro de Cantaria	AG6
+HSMS-0050	HSMS-0050-0001	Vidal de Canellas, obispo de Huesca	Vidal Mayor	VDL
+HSMS-0051	HSMS-0051-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC7
+HSMS-0052	HSMS-0052-0001	Pedro Alfonso de Portugal, conde de Barcelos	Crónica de 1344 (segunda redacción)	CRN
+HSMS-0053	HSMS-0053-0001	desconocido	Prólogo a los Libros del saber de astronomía	AST
+HSMS-0053	HSMS-0053-0002	Abu-l-Husayn al-Sufi	Libro de la ochava esfera II-III	AST
+HSMS-0053	HSMS-0053-0003	Qusta ibn Luqa al-Ba'albakki 	Libro del alcorá	AST
+HSMS-0053	HSMS-0053-0004	Isaac ibn Cid	Libro del astrolabio redondo	AST
+HSMS-0053	HSMS-0053-0005	desconocido	Libro del astrolabio llano	AST
+HSMS-0053	HSMS-0053-0006	Abu-l-Hasan Ali ibn Halaf ibn Galib al-Ansari 	Libro de la lámina universal	AST
+HSMS-0053	HSMS-0053-0007	al-Zarqali 	Libro de la azafea	AST
+HSMS-0053	HSMS-0053-0008	Isaac ibn Cid	Libro de las armellas	AST
+HSMS-0053	HSMS-0053-0009	al-Zarqali	Libro de las láminas de los siete planetas	AST
+HSMS-0053	HSMS-0053-0010	desconocido	Libro del cuadrante para rectificar	AST
+HSMS-0053	HSMS-0053-0011	Isaac ibn Cid	Libro del reloj de la piedra de la sombra	AST
+HSMS-0053	HSMS-0053-0012	Isaac ibn Cid	Libro del reloj del agua	AST
+HSMS-0053	HSMS-0053-0013	Isaac ibn Cid	Libro del reloj del argente vivo	AST
+HSMS-0053	HSMS-0053-0014	Samuel ha-Levi Abulafia	Libro del reloj de la candela	AST
+HSMS-0053	HSMS-0053-0015	Isaac ibn Cid	Libro del reloj del palacio de las horas	AST
+HSMS-0053	HSMS-0053-0016	Isaac ibn Cid	Libro del atacir	AST
+HSMS-0054	HSMS-0054-0001	Jerónimo Soriano	Libro de experimentos médicos fáciles y verdaderos	EXP
+HSMS-0055	HSMS-0055-0001	Francisco Núñez de Oria	Libro del parto humano	PAR
+HSMS-0056	HSMS-0056-0002	Francisco Núñez de Oria	Tratado del uso de las mujeres	TDM
+HSMS-0057	HSMS-0057-0001	Nicolás de Vargas Valenzuela	Trágico suceso, mortífero estrago, que la Justicia Divina obró en la Ciudad de Córdoba	TSM
+HSMS-0058	HSMS-0058-0001	Gabriel Alonso de Herrera	Obra de agricultura	GAH
+HSMS-0059	HSMS-0059-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC8
+HSMS-0060	HSMS-0060-0001	Ruy Díaz de Ysla	Tratado contra el mal serpentino	YSL
+HSMS-0061	HSMS-0061-0001	Tomás de Murillo y Velarde	Tratado de raras y peregrinas yerbas	RPY
+HSMS-0062	HSMS-0062-0001	Juan Fragoso	Discursos de las cosas aromáticas, árboles y frutales, y de otras muchas medicinas simples que se traen de la India Oriental	IND
+HSMS-0063	HSMS-0063-0001	Andrés Zamudio de Alfaro	Orden para la cura y preservación de las secas y carbuncos	ZAM
+HSMS-0064	HSMS-0064-0001	Cristobal Pérez de Herrera	Defensa de las criaturas de tierna edad	DCT
+HSMS-0065	HSMS-0065-0001	Macer	Macer herbolario	M27
+HSMS-0065	HSMS-0065-0002	Arnau de Vilanova	Las virtudes del romero	M27
+HSMS-0066	HSMS-0066-0001	Juan Díaz	Lisuarte de Grecia, libro VIII de Amadís	AG8
+HSMS-0067	HSMS-0067-0001	Gonzalo Fernández de Oviedo	Claribalte	CLB
+HSMS-0068	HSMS-0068-0001	Gabriel Velázquez de Castillo	Libro primero del esforzado caballero don Clarián de Landanís	CL1
+HSMS-0069	HSMS-0069-0001	Fernando Bernal	Floriseo	FLS
+HSMS-0070	HSMS-0070-0001	Andrés de Laguna	Discurso breve, sobre la cura y preservación de la pestilencia	LAG
+HSMS-0070	HSMS-0070-0002	Andrés de Laguna	Preceptos contra las viruelas y el sarampión	LAG
+HSMS-0071	HSMS-0071-0001	Jerónimo Fernández	Libro primero de don Belianís de Grecia	BGR
+HSMS-0072	HSMS-0072-0001	Feliciano de Silva	Lisuarte de Grecia, libro VII de Amadís	AG7
+HSMS-0073	HSMS-0073-0001	desconocido	Crónica de Flores y Blancaflor	FAB
+HSMS-0074	HSMS-0074-0001	desconocido	Leyes del estilo	AC5
+HSMS-0075	HSMS-0075-0001	Alfonso X el Sabio, rey de Castilla y León	General estoria 1	GE1
+HSMS-0076	HSMS-0076-0001	Alfonso X el Sabio, rey de Castilla y León	General estoria 2	G2K
+HSMS-0077	HSMS-0077-0001	Abu'l-Hasan 'Ali ibn Abi'r-Riyal	Judicios de las estrellas	JUZ
+HSMS-0078	HSMS-0078-0001	Abu Said 'Ubaid-Allah	Libro de las cruces	CRZ
+HSMS-0079	HSMS-0079-0001	desconocido	Tabla por menudo de los ordenamientos	TFH
+HSMS-0079	HSMS-0079-0002	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFH
+HSMS-0080	HSMS-0080-0001	Alfonso X el Sabio, rey de Castilla y León	Espéculo	SPC
+HSMS-0081	HSMS-0081-0001	desconocido	Cantar de mío Cid - Poema de mío Cid	CID
+HSMS-0082	HSMS-0082-0001	Fernán Sánchez de Valladolid, Notario Mayor de Castilla	Crónica de Alfonso X	CAX
+HSMS-0082	HSMS-0082-0002	Fernán Sánchez de Valladolid, Notario Mayor de Castilla	Crónica de Sancho IV	CS4
+HSMS-0083	HSMS-0083-0001	Vidal de Canellas, obispo de Huesca	Fueros de Aragón	FAR
+HSMS-0084	HSMS-0084-0001	Fernando III seudo	Libro de los fueros de Castilla	CAS
+HSMS-0084	HSMS-0084-0002	desconocido	Libro de las devisas	CAS
+HSMS-0084	HSMS-0084-0003	desconocido	Seudo-ordenamiento de Nájera	CAS
+HSMS-0084	HSMS-0084-0004	Alfonso X el Sabio, rey de Castilla y León	Testamento que hizo el muy noble rey don Alfonso	CAS
+HSMS-0084	HSMS-0084-0005	desconocido	Blasfemia de Alfonso X, el sabio	CAS
+HSMS-0084	HSMS-0084-0006	desconocido	Fazañas de Castilla	CAS
+HSMS-0085	HSMS-0085-0001	Pedro de Alfaro	página inicial: título	FNA
+HSMS-0085	HSMS-0085-0002	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	FNA
+HSMS-0085	HSMS-0085-0003	desconocido	Fuero general de Navarra, versión C	FNA
+HSMS-0085	HSMS-0085-0004	desconocido	Linaje de los reyes de España	FNA
+HSMS-0085	HSMS-0085-0005	desconocido	Linaje de Rodrigo Díaz, el Campeador	FNA
+HSMS-0085	HSMS-0085-0006	desconocido	Anales navarro-aragoneses II	FNA
+HSMS-0085	HSMS-0085-0007	Felipe III, rey de Navarra	Mejoramiento del fuero general de Navarra 1330	FNA
+HSMS-0085	HSMS-0085-0008	desconocido	Capítulas de las leyes	FNA
+HSMS-0085	HSMS-0085-0009	Carlos III, el Noble, rey de Navarra	Ley a petición de las cortes de Olite de 1398 para que las viudas o los viudos que amigasen pierdan la fidelidad	FNA
+HSMS-0086	HSMS-0086-0001	desconocido	Gran conquista de Ultramar	ULT
+HSMS-0087	HSMS-0087-0001	desconocido	Libro del conocimiento de todos los reinos	LC1
+HSMS-0087	HSMS-0087-0002	desconocido	Historia de la doncella Teodor	TEO
+HSMS-0087	HSMS-0087-0003	desconocido	Anales de los reyes godos	GOD
+HSMS-0087	HSMS-0087-0004	desconocido	Anales de los reyes de Castilla	ARC
+HSMS-0088	HSMS-0088-0001	desconocido	Lanzarote del Lago, libros 2 y 3	LNZ
+HSMS-0089	HSMS-0089-0001	Gautier de Châtillon	Libro de Alexandre	ALX
+HSMS-0089	HSMS-0089-0002	pseudo-Alexandre Magno	Testamento de Alexandre	ALX
+HSMS-0089	HSMS-0089-0003	pseudo-Alexandre Magno	Carta de Alexandre a su madre	ALX
+HSMS-0090	HSMS-0090-0001	desconocido	Libro del caballero Zifar	CZM
+HSMS-0091	HSMS-0091-0001	desconocido	Libro del conocimiento de todos los reinos	LC3
+HSMS-0092	HSMS-0092-0001	Isidorus Hispalensis	Semejanza del mundo	SMU
+HSMS-0093	HSMS-0093-0001	Juan Ruiz, arcipreste de Hita	Libro de buen amor	BAT
+HSMS-0093	HSMS-0093-0002	desconocido	Visión de Filiberto	FIL
+HSMS-0094	HSMS-0094-0001	al-Mubashshir ibn Fatik, Abu al-Wafa	Bocados de oro	BDS
+HSMS-0094	HSMS-0094-0002	Vincent de Beauvais	Vida de Segundo	BDS
+HSMS-0095	HSMS-0095-0001	Juan de Capua	Exemplario contra los engaños y peligros del mundo	CAP
+HSMS-0096	HSMS-0096-0001	Guido de Columna	Crónica Troyana	CTY
+HSMS-0097	HSMS-0097-0001	Bernardo de Gordonio	Lilio de medicina	GOR
+HSMS-0097	HSMS-0097-0002	Bernardo de Gordonio	Tratado de las tablas de los diez ingenios de curar enfermedades agudas	GOR
+HSMS-0097	HSMS-0097-0003	Bernardo de Gordonio	Regimiento de las enfermedades agudas	GOR
+HSMS-0097	HSMS-0097-0004	Bernardo de Gordonio	Tratado de los niños, con el regimiento del ama	GOR
+HSMS-0097	HSMS-0097-0005	Bernardo de Gordonio	Las pronósticas	GOR
+HSMS-0098	HSMS-0098-0001	Jacobo de Vitriaco, patriarca de Jerusalén	Historia de Jerusalén abreviada	HJA
+HSMS-0099	HSMS-0099-0001	Guido Lanfranco	Arte complida de cirugía, Cirugía mayor	CMN
+HSMS-0100	HSMS-0100-0002	Enrique de Aragón, marqués de Villena	Los doce trabajos de Hércules	HER
+HSMS-0101	HSMS-0101-0001	Alfonso de Valladolid, rabí	Libro de las tres creencias	TRE
+HSMS-0101	HSMS-0101-0002	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	TRE
+HSMS-0102	HSMS-0102-0001	Marcus Tullius Cicero	Libro de la vejez	SEN
+HSMS-0102	HSMS-0102-0002	Marcus Tullius Cicero	De los oficios	OFI
+HSMS-0103	HSMS-0103-0001	Alfonso Chirino	Espejo de medicina	ESP
+HSMS-0104	HSMS-0104-0001	Diego de Cobos	Cirugía rimada	CIR
+HSMS-0105	HSMS-0105-0001	Diego de Valera	Tratado en defensa de virtuosas mujeres	DFN
+HSMS-0105	HSMS-0105-0002	Diego de Valera	Tratado de las armas - Tratado de los retos y desafíos	TA2
+HSMS-0106	HSMS-0106-0001	Juan Fernández de Heredia	Crónica de los conqueridores 1	CQ1
+HSMS-0107	HSMS-0107-0001	Juan Fernández de Heredia	Grant crónica de Espanya I	GC1
+HSMS-0108	HSMS-0108-0001	Juan Fernández de Heredia	Grant crónica de Espanya III	GC3
+HSMS-0109	HSMS-0109-0001	Johannes Zonaras	Crónica de los emperadores	EMP
+HSMS-0109	HSMS-0109-0002	desconocido	Crónica de Morea	MOR
+HSMS-0110	HSMS-0110-0001	Thucydides	Guerra del Peloponeso	TUC
+HSMS-0110	HSMS-0110-0002	Guido de Columna	Historia Troyana	TRY
+HSMS-0111	HSMS-0111-0001	Juan de Flores	Grimalte y Gradissa	GYG
+HSMS-0112	HSMS-0112-0001	pseudo-Dionisio Catón	El Catón en latín y en romance	DC2
+HSMS-0113	HSMS-0113-0001	Sancho IV el Bravo, rey de Castilla y León	Castigos y documentos para bien vivir, versión interpolada	CD2
+HSMS-0113	HSMS-0113-0002	Pedro Gómez Barroso, obispo de Cartagena	Libro del consejo y de los consejeros	CC2
+HSMS-0114	HSMS-0114-0001	Ruy González de Clavijo	Historia del gran Tamorlán	TAM
+HSMS-0115	HSMS-0115-0001	desconocido	Quien vivir libre desea	LEO
+HSMS-0115	HSMS-0115-0002	desconocido	Leomarte: Sumas de la historia troyana	LEO
+HSMS-0116	HSMS-0116-0001	Francisco López de Villalobos	Sumario de la medicina	SUM
+HSMS-0117	HSMS-0117-0001	Juan Manuel, infante	Prólogo general	MCE
+HSMS-0117	HSMS-0117-0002	Juan Manuel, infante	Libro del caballero y del escudero	MCE
+HSMS-0117	HSMS-0117-0003	Juan Manuel, infante	Libro de las armas / Libro de las tres razones	MAR
+HSMS-0117	HSMS-0117-0004	Juan Manuel, infante	Libro infinido / Libro de los castigos y consejos que hizo don Juan Manuel para su hijo	MIN
+HSMS-0117	HSMS-0117-0005	Juan Manuel, infante	Libro de los estados	MES
+HSMS-0117	HSMS-0117-0006	Juan Manuel, infante	Conde Lucanor / Libro de los ejemplos del conde Lucanor y de Patronio	LUC
+HSMS-0117	HSMS-0117-0007	Juan Manuel, infante	Tratado de la asunción de la Virgen	MAS
+HSMS-0117	HSMS-0117-0008	Juan Manuel, infante	Libro de la caza	MCA
+HSMS-0118	HSMS-0118-0001	Juan Manuel, infante	Crónica abreviada	MCR
+HSMS-0119	HSMS-0119-0001	Antonio de Nebrija	Dictionarium latino-hispanicum	DLH
+HSMS-0120	HSMS-0120-0001	Antonio de Nebrija	Dictionarium hispano-latinum	DHL
+HSMS-0121	HSMS-0121-0001	Antonio de Nebrija	Gramática castellana	GRM
+HSMS-0122	HSMS-0122-0001	Hernando del Pulgar	Claros varones de Castilla	CLV
+HSMS-0122	HSMS-0122-0002	Hernando del Pulgar	Letra contra los males de la vejez 	CLV
+HSMS-0122	HSMS-0122-0003	Hernando del Pulgar	Letra para un caballero que fue desterrado del reino	CLV
+HSMS-0122	HSMS-0122-0004	Hernando del Pulgar	Letra para don Alfonso Carrillo, arzobispo de Toledo 	CLV
+HSMS-0122	HSMS-0122-0005	Hernando del Pulgar	Letra para un caballero su amigo de Toledo 	CLV
+HSMS-0122	HSMS-0122-0006	Hernando del Pulgar	Letra para el obispo de Osma 	CLV
+HSMS-0122	HSMS-0122-0007	Hernando del Pulgar	Letra para un caballero criado del arzobispo de Toledo 	CLV
+HSMS-0122	HSMS-0122-0008	Hernando del Pulgar	Letra para el rey de Portugal	CLV
+HSMS-0122	HSMS-0122-0009	Hernando del Pulgar	Letra para el obispo de Tuy que estaba preso en Portugal	CLV
+HSMS-0122	HSMS-0122-0010	Hernando del Pulgar	Letra para el doctor de Talavera	CLV
+HSMS-0122	HSMS-0122-0011	Hernando del Pulgar	Letra para don Enrique, tío del rey, cuando le hirieron en Tajara	CLV
+HSMS-0122	HSMS-0122-0012	Hernando del Pulgar	Letra para la reina nuestra señora	CLV
+HSMS-0122	HSMS-0122-0013	Hernando del Pulgar	Letra para don Pedro de Toledo, canónigo de Sevilla	CLV
+HSMS-0122	HSMS-0122-0014	Hernando del Pulgar	Letra para el condestable	CLV
+HSMS-0122	HSMS-0122-0015	Hernando del Pulgar	Letra para un su amigo de Toledo	CLV
+HSMS-0122	HSMS-0122-0016	Hernando del Pulgar	Letra para el cardenal	CLV
+HSMS-0122	HSMS-0122-0017	Hernando del Pulgar	Letra del razonamiento hecho a la reina cuando hizo perdón general en Sevilla	CLV
+HSMS-0122	HSMS-0122-0018	Hernando del Pulgar	Letra para el señor don Enrique	CLV
+HSMS-0122	HSMS-0122-0019	Hernando del Pulgar	Letra para el prior del Paso	CLV
+HSMS-0122	HSMS-0122-0020	Hernando del Pulgar	Letra para el conde de Cifuentes que estaba preso en Granada	CLV
+HSMS-0122	HSMS-0122-0021	Hernando del Pulgar	Letra para don Iñigo de Mendoza, conde de Tendilla	CLV
+HSMS-0122	HSMS-0122-0022	Hernando del Pulgar	Letra para un su amigo encubierto	CLV
+HSMS-0122	HSMS-0122-0023	Hernando del Pulgar	Letra para don Gabriel de Mendoza	CLV
+HSMS-0122	HSMS-0122-0024	Hernando del Pulgar	Letra para una su hija monja	CLV
+HSMS-0122	HSMS-0122-0025	Hernando del Pulgar	Letra aconsejando a un señor en el casamiento de su sobrino	CLV
+HSMS-0122	HSMS-0122-0026	Hernando del Pulgar	Letra para el obispo de Coria, deán de Toledo	CLV
+HSMS-0122	HSMS-0122-0027	Hernando del Pulgar	Letra para Fernán Álvarez, tesorero de la reina	CLV
+HSMS-0122	HSMS-0122-0028	Hernando del Pulgar	Letra para el maestro de la capilla del rey de Portugal	CLV
+HSMS-0122	HSMS-0122-0029	Hernando del Pulgar	Letra para el prior del Paso	CLV
+HSMS-0122	HSMS-0122-0030	Hernando del Pulgar	Letra para mosén Alfonso de Olivares, que estaba en la compañía del duque de Plasencia	CLV
+HSMS-0122	HSMS-0122-0031	Hernando del Pulgar	Letra para Puertocarrero, el señor de Palma	CLV
+HSMS-0122	HSMS-0122-0032	Hernando del Pulgar	Letra para el cardenal de España	CLV
+HSMS-0122	HSMS-0122-0033	Hernando del Pulgar	Letra para el señor don Enrique	CLV
+HSMS-0123	HSMS-0122-0034	Hernando del Pulgar	Tabla de los Claros varones	CLV
+HSMS-0122	HSMS-0122-0035	Hernando del Pulgar	A la reina nuestra señora	CLV
+HSMS-0123	HSMS-0123-0001	Diego de San Pedro	Cárcel de amor	CAR
+HSMS-0124	HSMS-0124-0001	Sancho IV el Bravo, rey de Castilla y León	Castigos y documentos para bien vivir	CGS
+HSMS-0125	HSMS-0125-0001	Guido Lanfranco	Compendio de cirugía / Cirugía mayor	CMY
+HSMS-0126	HSMS-0126-0001	Alfonso Díaz de Montalvo, corregidor de Murcia	Ordenanzas reales	MTV
+HSMS-0127	HSMS-0127-0001	Rutilius Taurus Aemilianus Palladius	Obra de agricultura	PAL
+HSMS-0128	HSMS-0128-0001	Fernando de Córdoba	Suma de la flor de cirugía	FLO
+HSMS-0129	HSMS-0129-0001	desconocido	Tratado de patología general	TRM
+HSMS-0130	HSMS-0130-0001	Juan de Flores	Triunfo de amor	TR1
+HSMS-0131	HSMS-0131-0001	pseudo-Bonaventura	Libro llamado Infancia Salvatoris	AUG
+HSMS-0131	HSMS-0131-0002	desconocido	Milagros de Nuestra Señora la virgen Santa María: prólogo	AUG
+HSMS-0131	HSMS-0131-0003	desconocido	Milagros de Nuestra Señora la virgen Santa María: De un caballero que iba a un torneo	AUG
+HSMS-0131	HSMS-0131-0004	desconocido	Milagros de Nuestra Señora la virgen Santa María: De una viuda que no había más de un hijo	AUG
+HSMS-0131	HSMS-0131-0005	desconocido	Milagros de Nuestra Señora la virgen Santa María: De un ladrón devoto de Nuestra Señora	AUG
+HSMS-0131	HSMS-0131-0006	desconocido	Milagros de Nuestra Señora la virgen Santa María: De un clérigo que decía cada día las horas de santa María	AUG
+HSMS-0131	HSMS-0131-0007	desconocido	Milagros de Nuestra Señora la virgen Santa María: De un clérigo que era mayordomo de un obispo	AUG
+HSMS-0131	HSMS-0131-0008	desconocido	Milagros de Nuestra Señora la virgen Santa María: De cuando nuestra señora fue a visitar a san Ildefonso	AUG
+HSMS-0131	HSMS-0131-0009	desconocido	Milagros de Nuestra Señora la virgen Santa María: De cómo apareció Nuestra Señora la segunda vez a San Ildefonso	AUG
+HSMS-0131	HSMS-0131-0010	desconocido	Milagros de Nuestra Señora la virgen Santa María: De un caballero que robaba por los caminos	AUG
+HSMS-0131	HSMS-0131-0011	desconocido	Milagros de Nuestra Señora la virgen Santa María: De un hombre que fue traído a juicio delante de Nuestro Señor Dios	AUG
+HSMS-0131	HSMS-0131-0012	desconocido	Sermón, Visión de San Pablo	AUG
+HSMS-0132	HSMS-0132-0001	Guido de Cauliaco	Cirugía	CAU
+HSMS-0133	HSMS-0133-0001	Thomas à Kempis	Imitatio Christi / Imitación de Cristo	IMI
+HSMS-0133	HSMS-0133-0002	Jean Gerson	De meditatione cordis / Meditación del corazón	IMI
+HSMS-0134	HSMS-0134-0001	Johannes de Ketham	Compendio de la salud humana	CHS
+HSMS-0134	HSMS-0134-0002	Valesco de Tarenta	Tratado de la peste	TRP
+HSMS-0134	HSMS-0134-0003	Michaelus Scotus	Tratado de la fisionomía en breve suma contenida	TPH
+HSMS-0135	HSMS-0135-0001	Domingo Marcos Durán	Glosa sobre Lux bella	GLX
+HSMS-0136	HSMS-0136-0001	San Jerónimo	Biblia hebrea romanceada AT: Prólogo sobre el libro de Isaías	BRN
+HSMS-0136	HSMS-0136-0002	desconocido	Biblia hebrea romanceada AT: Isaías-Daniel	BRN
+HSMS-0137	HSMS-0137-0001	Mohammed ben Abdalla ben Omar el-Bazyar	Moamín - Libro de los animales de caza	MOA
+HSMS-0138	HSMS-0138-0001	Moses ben Maimon	Mostrador y enseñador de los turbados	PER
+HSMS-0139	HSMS-0139-0001	Johannes de Ketham	Compendio de la salud humana	CHS
+HSMS-0139	HSMS-0139-0002	Valesco de Tarenta	Tratado de la peste	TRP
+HSMS-0139	HSMS-0139-0003	Michaelus Scotus	Tratado de la fisionomía en breve suma contenida	TPH
+HSMS-0139	HSMS-0139-0004	desconocido	Tratado de la generación de la criatura	GEN
+HSMS-0140	HSMS-0140-0001	Pierre Berçuire	Morales de Ovidio	OVM
+HSMS-0141	HSMS-0141-0001	Sextus Iulius Frontinus	Strategematon - Arte de caballería	STR
+HSMS-0142	HSMS-0142-0001	Alfonso XI, rey de Castilla y León	Ordenamiento de Alcalá de Henares	OA2
+HSMS-0143	HSMS-0143-0001	Leonardus Pisanus	Aritmética práctica	ARP
+HSMS-0143	HSMS-0143-0002	Ibn al Wafid	Libro de agricultura	TDA
+HSMS-0144	HSMS-0144-0001	Alfonso de Toledo, bachiller	Invencionario	INV
+HSMS-0145	HSMS-0145-0001	Blanca de Portugal y de Castilla	Fuero de Briviesca	BRI
+HSMS-0146	HSMS-0146-0001	Godoy	Letra de Juan Fernández Callejón	EVG
+HSMS-0146	HSMS-0146-0002	Evangelista	Libro de cetrería	EVG
+HSMS-0146	HSMS-0146-0003	Evangelista	Profecía	EVG
+HSMS-0147	HSMS-0147-0001	Juan Fernández de Heredia	Crónica de los conqueridores 2	CQ2
+HSMS-0148	HSMS-0148-0001	Estéfano de Sevilla	Visita y consejo de médicos	VIS
+HSMS-0149	HSMS-0149-0001	Jehuda ha-Levi	Libro del Kuzari	CUZ
+HSMS-0150	HSMS-0150-0001	Lope de Barrientos, canciller mayor de Castilla	Tratado de caso y fortuna	DIV
+HSMS-0150	HSMS-0150-0002	Lope de Barrientos, canciller mayor de Castilla	Tratado del dormir y despertar y soñar	DIV
+HSMS-0150	HSMS-0150-0003	Lope de Barrientos, canciller mayor de Castilla	Tratado de la adivinanza	DIV
+HSMS-0151	HSMS-0151-0001	Domingo Marcos Durán	Lux bella	LUX
+HSMS-0152	HSMS-0152-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFJ
+HSMS-0153	HSMS-0153-0001	desconocido	Fuero general de Navarra, versión A	FNB
+HSMS-0153	HSMS-0153-0002	desconocido	Linaje de los reyes de España	FNB
+HSMS-0153	HSMS-0153-0003	desconocido	Linaje de Rodrigo Díaz, el Campeador	FNB
+HSMS-0153	HSMS-0153-0004	desconocido	Anales navarro-aragoneses II	FNB
+HSMS-0153	HSMS-0153-0005	desconocido	Fuero general de Navarra, versión A	FNB
+HSMS-0154	HSMS-0154-0001	Pedro I, rey de Castilla y León	Carta de promulgación del Ordenamiento de Alcalá de Henares	OA1
+HSMS-0154	HSMS-0154-0002	Alfonso XI, rey de Castilla y León	Ordenamiento de Alcalá de Henares	OA1
+HSMS-0155	HSMS-0155-0001	Giovanni Boccaccio	Teseida / Historia de las amazonas	AMZ
+HSMS-0156	HSMS-0156-0001	Lucius Annaeus Seneca	Juego de Claudio emperador	JCE
+HSMS-0157	HSMS-0157-0001	Moses ben Samuel de Roquemaure	Sevillana medicina	SEV
+HSMS-0158	HSMS-0158-0001	Juan de Lucena, protonotario	Diálogo de vita beata	VIB
+HSMS-0159	HSMS-0159-0001	desconocido	Tratado del Alboraique	TAL
+HSMS-0160	HSMS-0160-0001	Antonio de Nebrija	Reglas de ortografía en la lengua castellana	ORT
+HSMS-0161	HSMS-0161-0001	desconocido	Gran conquista de Ultramar	VLT
+HSMS-0162	HSMS-0162-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC6
+HSMS-0163	HSMS-0163-0001	Luis de Mercado	Instituciones para el aprovechamiento y examen de los algebristas	ALG
+HSMS-0164	HSMS-0164-0001	Pedro Arias de Benavides	Secretos de cirugía	SDC
+HSMS-0165	HSMS-0165-0001	Bernardino de Montaña de Monserrat	Libro de la anatomía del hombre	LAH
+HSMS-0165	HSMS-0165-0002	Bernardino de Montaña de Monserrat	Declaración de un sueño del ilustrísimo marqués de Mondéjar	LAH
+HSMS-0166	HSMS-0166-0001	Fernando de Valdés	Tratado de la utilidad de la sangría en las viruelas y otras enfermedades de los muchachos	SAN
+HSMS-0166	HSMS-0166-0002	Diego Girón	A Fernando de Valdés, excelente doctor médico	SAN
+HSMS-0167	HSMS-0167-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C11
+HSMS-0168	HSMS-0168-0001	desconocido	Historia del conde Fernán González	HFG
+HSMS-0168	HSMS-0168-0002	desconocido	La historia y muerte de los nobles caballeros y hermanos los siete infantes de Lara	HFG
+HSMS-0169	HSMS-0169-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C06
+HSMS-0170	HSMS-0170-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFI
+HSMS-0171	HSMS-0171-0001	Macer	Macer herbolario	M18
+HSMS-0171	HSMS-0171-0002	Arnau de Vilanova	Las virtudes del romero	M18
+HSMS-0172	HSMS-0172-0001	Cristóbal Méndez	Libro del ejercico corporal y de sus provechos	LEC
+HSMS-0173	HSMS-0173-0001	Damià Carbó i Malferit	Libro del arte de las comadres	CBN
+HSMS-0174	HSMS-0174-0001	Juan Cornejo	Discurso particular preservativo de la gota	DPP
+HSMS-0175	HSMS-0175-0001	Francisco Martínez de Castrillo	Tratado breve y compendioso sobre la maravillosa obra de la boca y dentadura	TBC
+HSMS-0176	HSMS-0176-0001	Bernardino Gómez Miedes	Enchiridion o Manual instrumento de salud contra el morbo articular que llaman gota	BGM
+HSMS-0177	HSMS-0177-0001	Juan Cornejo	Discurso y despertador preservativo de corrimientos y enfermedades de ellos	DJC
+HSMS-0177	HSMS-0177-0002	Juan Cornejo	El modo y traza de hacer el oro potable vegetable del lentisco, y sus diferentes cocimientos	DJC
+HSMS-0178	HSMS-0178-0001	Antonio Pérez	Breve tratado de la peste con sus causas, señales y curación	BTP
+HSMS-0179	HSMS-0179-0001	Marsilio Ficino	Tratado contra la peste	MFF
+HSMS-0180	HSMS-0180-0001	Pedro de Torres	Libro que trata de la enfermedad de las bubas	LEB
+HSMS-0180	HSMS-0180-0002	Pedro de Torres	Antidotario breve	LEB
+HSMS-0181	HSMS-0181-0001	Rodrigo Sánchez de Arévalo, obispo de Palencia	Espejo dela vida humana	SVH
+HSMS-0182	HSMS-0182-0001	Clemente Sánchez, arcediano de Valderas	Libro de los ejemplos por A.B.C.	ABC
+HSMS-0183	HSMS-0183-0001	Giovanni Boccaccio	De las mujeres ilustres en romance	LIM
+HSMS-0184	HSMS-0184-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFL
+HSMS-0185	HSMS-0185-0001	Fernán Pérez de Guzmán, señor de Batres	Generaciones y semblanzas	GYS
+HSMS-0186	HSMS-0186-0001	Antonio García de Villalpando, vicario general de Toledo	Razonamiento de las reales armas de los católicos reyes don Fernando y doña Isabel	RRA
+HSMS-0187	HSMS-0187-0001	desconocido	Biblia hebrea romanceada AT: Isaías	RAH
+HSMS-0188	HSMS-0188-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C10
+HSMS-0189	HSMS-0189-0001	Gonzalo de Berceo	Milagros de Nuestra Señora	BER
+HSMS-0189	HSMS-0189-0002	Gonzalo de Berceo	Vida de Santa Oria, virgen	BER
+HSMS-0189	HSMS-0189-0003	Gonzalo de Berceo	Vida de San Millán de la Cogolla	BER
+HSMS-0189	HSMS-0189-0004	Gonzalo de Berceo	Vida de Santo Domingo de Silos	BER
+HSMS-0190	HSMS-0190-0001	desconocido	Tabla de las obras contenidas en el cancionero	ENC
+HSMS-0190	HSMS-0190-0002	Juan del Encina	Proemio a los reyes Fernando e Isabel	ENC
+HSMS-0190	HSMS-0190-0003	Juan del Encina	Proemio al príncipe don Juan	ENC
+HSMS-0190	HSMS-0190-0004	Juan del Encina	El arte de trobar	ENC
+HSMS-0190	HSMS-0190-0005	Juan del Encina	Proemio a los duques de Alba	ENC
+HSMS-0190	HSMS-0190-0006	Juan del Encina	La Natividad de nuestro Salvador	ENC
+HSMS-0190	HSMS-0190-0007	Juan del Encina	La fiesta de los tres reyes magos	ENC
+HSMS-0190	HSMS-0190-0008	Juan del Encina	Nuestra Señora en contemplacion de la passion de Nuestro Redentor	ENC
+HSMS-0190	HSMS-0190-0009	Juan del Encina	Al crucifijo	ENC
+HSMS-0190	HSMS-0190-0010	Juan del Encina	A la resurrección de Cristo	ENC
+HSMS-0190	HSMS-0190-0011	Juan del Encina	A la Asunción de Nuestra Señora	ENC
+HSMS-0190	HSMS-0190-0012	Juan del Encina	En loor de Nuestra Señora	ENC
+HSMS-0190	HSMS-0190-0013	Juan del Encina	En loor de una iglesia de Nuestra Señora	ENC
+HSMS-0190	HSMS-0190-0014	Juan del Encina	En alabanza de otra iglesia de Nuestra Señora	ENC
+HSMS-0190	HSMS-0190-0015	Juan del Encina	Coplas del memento homo quia cinis es et in cinerem reverteris	ENC
+HSMS-0190	HSMS-0190-0016	Juan del Encina	Quicumque vult salvus	ENC
+HSMS-0190	HSMS-0190-0017	Juan del Encina	Miserere mei deus	ENC
+HSMS-0190	HSMS-0190-0018	Juan del Encina	Benedictus deus israel	ENC
+HSMS-0190	HSMS-0190-0019	Juan del Encina	Magnificat anima mea	ENC
+HSMS-0190	HSMS-0190-0020	Juan del Encina	Nunc dimittis	ENC
+HSMS-0190	HSMS-0190-0021	Juan del Encina	Ave maris stella	ENC
+HSMS-0190	HSMS-0190-0022	Juan del Encina	Quem terra pontus	ENC
+HSMS-0190	HSMS-0190-0023	Juan del Encina	O gloriosa domina	ENC
+HSMS-0190	HSMS-0190-0024	Juan del Encina	Memento salutis autor	ENC
+HSMS-0190	HSMS-0190-0025	Juan del Encina	Vexilla regis	ENC
+HSMS-0190	HSMS-0190-0026	Juan del Encina	Te Deum laudamus	ENC
+HSMS-0190	HSMS-0190-0027	Juan del Encina	Gloria in excelsis deo	ENC
+HSMS-0190	HSMS-0190-0028	Juan del Encina	Pater Noster	ENC
+HSMS-0190	HSMS-0190-0029	Juan del Encina	Ave Maria	ENC
+HSMS-0190	HSMS-0190-0030	Juan del Encina	Credo in Deum	ENC
+HSMS-0190	HSMS-0190-0031	Juan del Encina	Salve Regina	ENC
+HSMS-0190	HSMS-0190-0032	Juan del Encina	Regina celi letare	ENC
+HSMS-0190	HSMS-0190-0033	Juan del Encina	Primer prólogo a la traducción de las Églogas de Virgilio	ENC
+HSMS-0190	HSMS-0190-0034	Juan del Encina	Segundo prólogo a la traducción de las Églogas de Virgilio	ENC
+HSMS-0190	HSMS-0190-0035	Publius Vergilius Maro	Traducción de las Églogas de Virgilio	ENC
+HSMS-0190	HSMS-0190-0036	Juan del Encina	Triunfo de la fama	ENC
+HSMS-0190	HSMS-0190-0037	Juan del Encina	Obra al duque y la duquesa de Alba	ENC
+HSMS-0190	HSMS-0190-0038	Juan del Encina	Obra al duque y la duquesa de Alba cuando recibieron a Juan del Encina por suyo	ENC
+HSMS-0190	HSMS-0190-0039	Juan del Encina	Obra al manifico señor don Gutierre de toledo Maestre escuela de Salamanca	ENC
+HSMS-0190	HSMS-0190-0040	Juan del Encina	Glosa a un villancico	ENC
+HSMS-0190	HSMS-0190-0041	Juan del Encina	Consolación a un su amigo que se le murió su madre	ENC
+HSMS-0190	HSMS-0190-0042	Juan del Encina	Coplas a un amigo haciéndole saber de una capa que le hurtaron	ENC
+HSMS-0190	HSMS-0190-0043	Juan del Encina	Almoneda	ENC
+HSMS-0190	HSMS-0190-0044	Juan del Encina	Disparates	ENC
+HSMS-0190	HSMS-0190-0045	Juan del Encina	Juicio sobre la astrología	ENC
+HSMS-0190	HSMS-0190-0046	Juan del Encina	Coplas sobre qué cosa es la corte	ENC
+HSMS-0190	HSMS-0190-0047	Juan del Encina	Prólogo al triunfo de amor	ENC
+HSMS-0190	HSMS-0190-0048	Juan del Encina	Triunfo de amor	ENC
+HSMS-0190	HSMS-0190-0049	Juan del Encina	Coplas contra los que dicen mal de las mujeres	ENC
+HSMS-0190	HSMS-0190-0050	Juan del Encina	ABC de amores a una dama	ENC
+HSMS-0190	HSMS-0190-0051	Juan del Encina	Coplas a las damas	ENC
+HSMS-0190	HSMS-0190-0052	Juan del Encina	Coplas de amores	ENC
+HSMS-0190	HSMS-0190-0053	Juan del Encina	Coplas en alabanza de su amiga	ENC
+HSMS-0190	HSMS-0190-0054	Juan del Encina	Coplas en nombre de una señora a uno que mucho quería	ENC
+HSMS-0190	HSMS-0190-0055	Juan del Encina	Coplas en nombre de un galán a su amiga	ENC
+HSMS-0190	HSMS-0190-0056	Juan del Encina	Coplas en nombre de un galán a otro que alababa en coplas a su amiga	ENC
+HSMS-0190	HSMS-0190-0057	Juan del Encina	Coplas de Juan del Encina a su amiga	ENC
+HSMS-0190	HSMS-0190-0058	Juan del Encina	Coplas de Juan del Encina a su amiga porque se escondía	ENC
+HSMS-0190	HSMS-0190-0059	Juan del Encina	Testamento de amores	ENC
+HSMS-0190	HSMS-0190-0060	Juan del Encina	Coplas a su amiga porque se desposó	ENC
+HSMS-0190	HSMS-0190-0061	Juan del Encina	Coplas a una doncella estando muy malo de los ojos	ENC
+HSMS-0190	HSMS-0190-0062	Juan del Encina	Coplas a su amiga en tiempo de Cuaresma	ENC
+HSMS-0190	HSMS-0190-0063	Juan del Encina	Confesión de amores	ENC
+HSMS-0190	HSMS-0190-0064	Juan del Encina	Coplas despidiendo al amor	ENC
+HSMS-0190	HSMS-0190-0065	Juan del Encina	Respuesta del amor por los mismos consonantes	ENC
+HSMS-0190	HSMS-0190-0066	Juan del Encina	Coplas a una señora de quien se enamoró estando muy apartado de amores	ENC
+HSMS-0190	HSMS-0190-0067	Juan del Encina	Coplas a su amiga habiéndola dexado de seguir	ENC
+HSMS-0190	HSMS-0190-0068	Juan del Encina	Coplas en nombre de un galán a su amiga	ENC
+HSMS-0190	HSMS-0190-0069	Juan del Encina	Coplas a una señora que le preguntó qué haría para recordar que dormía mucho	ENC
+HSMS-0190	HSMS-0190-0070	Juan del Encina	Coplas en nombre de una dueña a su marido	ENC
+HSMS-0190	HSMS-0190-0071	Juan del Encina	Perqué de amores	ENC
+HSMS-0190	HSMS-0190-0072	Juan del Encina	Justa de amores	ENC
+HSMS-0190	HSMS-0190-0073	Juan del Encina	Coplas a una señora que le dio vn regojo de pan	ENC
+HSMS-0190	HSMS-0190-0074	Juan del Encina	Coplas a tres señoras que le demandaron colación	ENC
+HSMS-0190	HSMS-0190-0075	Juan del Encina	Coplas a una señora que le dio un manojo de alhelíes	ENC
+HSMS-0190	HSMS-0190-0076	Juan del Encina	Coplas a una señora que le demandó un gallo para correr en su nombre	ENC
+HSMS-0190	HSMS-0190-0077	Juan del Encina	Glosa de una canción que dize «Al dolor de mi cuidado»	ENC
+HSMS-0190	HSMS-0190-0078	Juan del Encina	Glosa de una canción que dize «De vos y de mi quejoso»	ENC
+HSMS-0190	HSMS-0190-0079	Juan del Encina	Glosa del mote «Quien no aventura no gana»	ENC
+HSMS-0190	HSMS-0190-0080	Juan del Encina	Glosa del mote «Olvidé para acordarme»	ENC
+HSMS-0190	HSMS-0190-0081	Juan del Encina	Glosa del mote «No sé si puedo ni quiero»	ENC
+HSMS-0190	HSMS-0190-0082	Juan del Encina	Glosa del mote «Esfuerzo sufrir»	ENC
+HSMS-0190	HSMS-0190-0083	Juan del Encina	Glosa del mote «Fue mi fe tras quien se fue»	ENC
+HSMS-0190	HSMS-0190-0084	Juan del Encina	Glosa del mote «Quién podrá decir su pena»	ENC
+HSMS-0190	HSMS-0190-0085	Juan del Encina	Glosa del mote «Es me forzado forzarme»	ENC
+HSMS-0190	HSMS-0190-0086	Juan del Encina	Glosa del mote «Ni muero ni tengo vida»	ENC
+HSMS-0190	HSMS-0190-0087	Juan del Encina	Glosa del mote «Esta fe cuanto viviere»	ENC
+HSMS-0190	HSMS-0190-0088	Juan del Encina	Canción a nuestro redentor	ENC
+HSMS-0190	HSMS-0190-0089	Juan del Encina	Canción «Todos deben bien obrar»	ENC
+HSMS-0190	HSMS-0190-0090	Juan del Encina	Canción a los reyes nuestros señores	ENC
+HSMS-0190	HSMS-0190-0091	Juan del Encina	Canción «Las cosas que deseamos»	ENC
+HSMS-0190	HSMS-0190-0092	Juan del Encina	Canción «Querría no desearos»	ENC
+HSMS-0190	HSMS-0190-0093	Juan del Encina	Canción «Ya no sé como encubriros»	ENC
+HSMS-0190	HSMS-0190-0094	Juan del Encina	Canción a una dama que sacó una ropa forrada en veros	ENC
+HSMS-0190	HSMS-0190-0095	Juan del Encina	Canción «Si la fe y el galardón»	ENC
+HSMS-0190	HSMS-0190-0096	Juan del Encina	Canción «Muchas veces he acordado»	ENC
+HSMS-0190	HSMS-0190-0097	Juan del Encina	Canción a una dama el día de los reyes	ENC
+HSMS-0190	HSMS-0190-0098	Juan del Encina	Canción «Con la muy crecida fe»	ENC
+HSMS-0190	HSMS-0190-0099	Juan del Encina	Canción «Del amor viene el cuidado»	ENC
+HSMS-0190	HSMS-0190-0100	Juan del Encina	Canción «No quiero querer querer»	ENC
+HSMS-0190	HSMS-0190-0101	Juan del Encina	Canción «Desque triste me partí»	ENC
+HSMS-0190	HSMS-0190-0102	Juan del Encina	Canción «Todos os deben servicios»	ENC
+HSMS-0190	HSMS-0190-0103	Juan del Encina	Canción «No quiero mostrar quereros»	ENC
+HSMS-0190	HSMS-0190-0104	Juan del Encina	Canción «Es de aquesta condición»	ENC
+HSMS-0190	HSMS-0190-0105	Juan del Encina	Canción «Si supiese contentaros»	ENC
+HSMS-0190	HSMS-0190-0106	Juan del Encina	Romance «Qué es de ti desconsolado»	ENC
+HSMS-0190	HSMS-0190-0107	Juan del Encina	Romance «Por unos puertos arriba»	ENC
+HSMS-0190	HSMS-0190-0108	Juan del Encina	Romance «Mi libertad en sosiego»	ENC
+HSMS-0190	HSMS-0190-0109	Juan del Encina	Villancico «Si amor pone las escalas»	ENC
+HSMS-0190	HSMS-0190-0110	Juan del Encina	Romance «Yo me estaba reposando»	ENC
+HSMS-0190	HSMS-0190-0111	Juan del Encina	Canción a nuestra señora	ENC
+HSMS-0190	HSMS-0190-0112	Juan del Encina	Villancico «Pues que tú reina del cielo»	ENC
+HSMS-0190	HSMS-0190-0113	Juan del Encina	Canción «Esposa y madre de dios»	ENC
+HSMS-0190	HSMS-0190-0114	Juan del Encina	Villancico «Quien tuviere por señora»	ENC
+HSMS-0190	HSMS-0190-0115	Juan del Encina	Canción «O madre del rey del cielo»	ENC
+HSMS-0190	HSMS-0190-0116	Juan del Encina	Villancico «A quién debo yo llamar»	ENC
+HSMS-0190	HSMS-0190-0117	Juan del Encina	Canción a los tres reyes magos	ENC
+HSMS-0190	HSMS-0190-0118	Juan del Encina	Villancico «O reyes magos benditos»	ENC
+HSMS-0190	HSMS-0190-0119	Juan del Encina	Canción en nombre del nuestro esclarecido príncipe don Juan	ENC
+HSMS-0190	HSMS-0190-0120	Juan del Encina	Villancico «El que rige y el regido»	ENC
+HSMS-0190	HSMS-0190-0121	Juan del Encina	Canción «Es tan triste mi ventura»	ENC
+HSMS-0190	HSMS-0190-0122	Juan del Encina	Villancico «Quien al triste corazón»	ENC
+HSMS-0190	HSMS-0190-0123	Juan del Encina	Canción «Soy contento vos servida»	ENC
+HSMS-0190	HSMS-0190-0124	Juan del Encina	Villancico «Mas vale trocar»	ENC
+HSMS-0190	HSMS-0190-0125	Juan del Encina	Canción «A vos me quejo de mí»	ENC
+HSMS-0190	HSMS-0190-0126	Juan del Encina	Villancico «Por muy dichoso se tenga»	ENC
+HSMS-0190	HSMS-0190-0127	Juan del Encina	Coplas al villancico «Razón que fuerza no quiere»	ENC
+HSMS-0190	HSMS-0190-0128	Juan del Encina	Coplas al villancico «Dos terribles pensamientos»	ENC
+HSMS-0190	HSMS-0190-0129	Juan del Encina	Coplas al villancico «O castillo de Montanges»	ENC
+HSMS-0190	HSMS-0190-0130	Juan del Encina	Villancico «Ya no quiero tener fe»	ENC
+HSMS-0190	HSMS-0190-0131	Juan del Encina	Villancico «Quién te trajo traidor»	ENC
+HSMS-0190	HSMS-0190-0132	Juan del Encina	Villancico «Hermitaño quiero ser»	ENC
+HSMS-0190	HSMS-0190-0133	Juan del Encina	Villancico «Remediad señora mía»	ENC
+HSMS-0190	HSMS-0190-0134	Juan del Encina	Villancico «No quiero que me consienta»	ENC
+HSMS-0190	HSMS-0190-0135	Juan del Encina	Villancico «Decidme pues suspiraste»	ENC
+HSMS-0190	HSMS-0190-0136	Juan del Encina	Villancico «Pues no te duele mi muerte»	ENC
+HSMS-0190	HSMS-0190-0137	Juan del Encina	Villancico «No quiero tener querer»	ENC
+HSMS-0190	HSMS-0190-0138	Juan del Encina	Villancico «Pues amas triste amador»	ENC
+HSMS-0190	HSMS-0190-0139	Juan del Encina	Villancico «Mas quiero morir por veros»	ENC
+HSMS-0190	HSMS-0190-0140	Juan del Encina	Villancico «Pues que mi triste penar»	ENC
+HSMS-0190	HSMS-0190-0141	Juan del Encina	Villancico «No se puede llamar fe»	ENC
+HSMS-0190	HSMS-0190-0142	Juan del Encina	Villancico «Ay amor a cuantos tienes»	ENC
+HSMS-0190	HSMS-0190-0143	Juan del Encina	Villancico «Ya cerradas son las puertas»	ENC
+HSMS-0190	HSMS-0190-0144	Juan del Encina	Villancico «Vivirá tanto mi vida»	ENC
+HSMS-0190	HSMS-0190-0145	Juan del Encina	Villancico «Pues el fin de mi esperanza»	ENC
+HSMS-0190	HSMS-0190-0146	Juan del Encina	Villancico «Paguen mis ojos pues vieron»	ENC
+HSMS-0190	HSMS-0190-0147	Juan del Encina	Villancico «Ventura quiere que quiera»	ENC
+HSMS-0190	HSMS-0190-0148	Juan del Encina	Villancico «Ningún cobro ni remedio»	ENC
+HSMS-0190	HSMS-0190-0149	Juan del Encina	Villancico «No te tardes que me muero»	ENC
+HSMS-0190	HSMS-0190-0150	Juan del Encina	Villancico «Floreció tanto mi mal»	ENC
+HSMS-0190	HSMS-0190-0151	Juan del Encina	Villancico «Vencedores son tus ojos»	ENC
+HSMS-0190	HSMS-0190-0152	Juan del Encina	Villancico «Ojos garzos ha la niña»	ENC
+HSMS-0190	HSMS-0190-0153	Juan del Encina	Villancico «Montesina era la garza»	ENC
+HSMS-0190	HSMS-0190-0154	Juan del Encina	Villancico «Madre lo que no queréis»	ENC
+HSMS-0190	HSMS-0190-0155	Juan del Encina	Villancico «Dime zagal que has avido»	ENC
+HSMS-0190	HSMS-0190-0156	Juan del Encina	Villancico «Anda acá pastor»	ENC
+HSMS-0190	HSMS-0190-0157	Juan del Encina	Villancico «Levanta Pascual, levanta»	ENC
+HSMS-0190	HSMS-0190-0158	Juan del Encina	Villancico «Nuevas te traigo carillo»	ENC
+HSMS-0190	HSMS-0190-0159	Juan del Encina	Villancico «Dacá bailemos carillo»	ENC
+HSMS-0190	HSMS-0190-0160	Juan del Encina	Villancico «Una amiga tengo, hermano»	ENC
+HSMS-0190	HSMS-0190-0161	Juan del Encina	Villancico «Pedro bien te quiero»	ENC
+HSMS-0190	HSMS-0190-0162	Juan del Encina	Villancico «Quién te trajo caballero»	ENC
+HSMS-0190	HSMS-0190-0163	Juan del Encina	Villancico «Ya soy desposado»	ENC
+HSMS-0190	HSMS-0190-0164	Juan del Encina	Villancico «Ay triste que vengo»	ENC
+HSMS-0190	HSMS-0190-0165	Juan del Encina	Villancico «Ya no quiero ser vaquero»	ENC
+HSMS-0190	HSMS-0190-0166	Juan del Encina	Villancico «Dime Juan por tu salud»	ENC
+HSMS-0190	HSMS-0190-0167	Juan del Encina	Argumento de la égloga representada en la noche de la natividad de Nuestro Salvador	ENC
+HSMS-0190	HSMS-0190-0168	Juan del Encina	Égloga representada en la noche de la natividad de Nuestro Salvador	ENC
+HSMS-0190	HSMS-0190-0169	Juan del Encina	Argumento de la égloga representada en la misma noche de Navidad	ENC
+HSMS-0190	HSMS-0190-0170	Juan del Encina	Égloga representada en la misma noche de Navidad	ENC
+HSMS-0190	HSMS-0190-0171	Juan del Encina	Villancico «Gran gasajo siento yo»	ENC
+HSMS-0190	HSMS-0190-0172	Juan del Encina	Argumento de la representación a la muy bendita pasión y muerte de nuestro precioso Redentor	ENC
+HSMS-0190	HSMS-0190-0173	Juan del Encina	Representación a la muy bendita pasión y muerte de nuestro precioso Redentor	ENC
+HSMS-0190	HSMS-0190-0174	Juan del Encina	Villancico «Es tristura y pesar»	ENC
+HSMS-0190	HSMS-0190-0175	Juan del Encina	Argumento de la representación a la santísima resurrección de Cristo	ENC
+HSMS-0190	HSMS-0190-0176	Juan del Encina	Representación a la santísima resurrección de Cristo	ENC
+HSMS-0190	HSMS-0190-0177	Juan del Encina	Argumento de la égloga representada en la noche postrera de Carnal	ENC
+HSMS-0190	HSMS-0190-0178	Juan del Encina	Égloga representada en la noche postrera de Carnal	ENC
+HSMS-0190	HSMS-0190-0179	Juan del Encina	Villancico «Roguemos a dios por paz»	ENC
+HSMS-0190	HSMS-0190-0180	Juan del Encina	Argumento de la égloga representada en la misma noche de Antruejo o carnestolendas	ENC
+HSMS-0190	HSMS-0190-0181	Juan del Encina	Égloga representada en la misma noche de Antruejo o carnestolendas	ENC
+HSMS-0190	HSMS-0190-0182	Juan del Encina	Villancico «Hoy comamos y bebamos»	ENC
+HSMS-0190	HSMS-0190-0183	Juan del Encina	Argumento de la égloga representada en recuesta de unos amores	ENC
+HSMS-0190	HSMS-0190-0184	Juan del Encina	Representación en recuesta de unos amores	ENC
+HSMS-0190	HSMS-0190-0185	Juan del Encina	Villancico «Repastemos el ganado»	ENC
+HSMS-0190	HSMS-0190-0186	Juan del Encina	Argumento de la égloga representada por las mismas personas: Mingo, Gil y Pascuala	ENC
+HSMS-0190	HSMS-0190-0187	Juan del Encina	Égloga representada por las mismas personas: Mingo, Gil y Pascuala	ENC
+HSMS-0190	HSMS-0190-0188	Juan del Encina	Villancico «Ninguno cierre las puertas»	ENC
+HSMS-0191	HSMS-0191-0001	Juan Ruiz, arcipreste de Hita	Libro de buen amor	BAG
+HSMS-0192	HSMS-0192-0001	Alfonso IX, rey de León	Fuero de Zamora	FZA
+HSMS-0193	HSMS-0193-0001	desconocido	Tratado de cetrería	CET
+HSMS-0194	HSMS-0194-0001	Shem Tov ben Ishaq ibn Ardutiel	Proverbios morales	SEM
+HSMS-0195	HSMS-0195-0001	Petrus Hispanus	Secretos de la medicina / Tesoro de los pobres, primera parte	GIL
+HSMS-0195	HSMS-0195-0002	Petrus Hispanus	Secretos de la medicina / Tesoro de los pobres, segunda parte	SDM
+HSMS-0196	HSMS-0196-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFK
+HSMS-0197	HSMS-0197-0001	John Gower	Tablas de la Confesión del amante	GOW
+HSMS-0198	HSMS-0198-0001	desconocido	Glosa al romance “Rey que no hace justicia''	RHJ
+HSMS-0198	HSMS-0198-0002	Fernando de Rojas	Comedia de Calisto y Melibea	C21
+HSMS-0199	HSMS-0199-0001	Esopo	Fábulas de Esopo	Y88
+HSMS-0200	HSMS-0200-0001	Juan de Flores	Grisel y Mirabella	TVZ
+HSMS-0200	HSMS-0200-0002	Iñigo López de Mendoza, marqués de Santillana	Doctrinal de privados	TVZ
+HSMS-0200	HSMS-0200-0003	Iñigo López de Mendoza, marqués de Santillana	Coplas hechas al ilustre rey don Alfonso de Portugal	TVZ
+HSMS-0200	HSMS-0200-0004	Diego de Burgos	Decir que hizo Diego de Burgos, secretario del marqués de Santillana, al Rey de Portugal	TVZ
+HSMS-0200	HSMS-0200-0005	Iñigo López de Mendoza, marqués de Santillana	Los gozos de Nuestra Señora	TVZ
+HSMS-0200	HSMS-0200-0006	Iñigo López de Mendoza, marqués de Santillana	A Nuestra Señora de Guadalupe yendo a ella en romería	TVZ
+HSMS-0200	HSMS-0200-0007	Gómez Manrique, corregidor de Toledo	Coplas dirigidas a Nuestra Señora las cuales van por el a.b.c.	TVZ
+HSMS-0200	HSMS-0200-0008	desconocido	Coronación del rey de romanos hecha en Viena	TVZ
+HSMS-0200	HSMS-0200-0009	Diego de Burgos	Decir que hizo Diego de Burgos, secretario del marqués de Santillana, al Rey de Portugal	TVZ
+HSMS-0200	HSMS-0200-0010	desconocido	Tango yo el mi pandero	TVZ
+HSMS-0200	HSMS-0200-0011	desconocido	Dime, señora di	TVZ
+HSMS-0200	HSMS-0200-0012	Francisco de Costana, comendador de Biedma	Coplas que hizo Costana	TVZ
+HSMS-0200	HSMS-0200-0013	Iñigo López de Mendoza, marqués de Santillana	Triunfete de amor, cc. 1-2; Infierno de los enamorados cc. 5-32, 34-50	TVZ
+HSMS-0200	HSMS-0200-0014	Diego de San Pedro	Tratado de amores de Arnalte y Lucenda	TVZ
+HSMS-0200	HSMS-0200-0015	Diego de San Pedro	Esta es la triste morada	TVZ
+HSMS-0200	HSMS-0200-0016	Diego de San Pedro	Vedes aquí la memoria	TVZ
+HSMS-0200	HSMS-0200-0017	Diego de San Pedro	La más alta maravilla	TVZ
+HSMS-0200	HSMS-0200-0018	Diego de San Pedro	Canción	TVZ
+HSMS-0200	HSMS-0200-0019	Diego de San Pedro	En lo poco que esperanza pesa	TVZ
+HSMS-0200	HSMS-0200-0020	Diego de San Pedro	Este triste más que hombre	TVZ
+HSMS-0200	HSMS-0200-0021	desconocido	Señales que serán en el mundo cuando el Anticristo vendrá a reinar	TVZ
+HSMS-0200	HSMS-0200-0022	desconocido	En loor de la nación de España	TVZ
+HSMS-0201	HSMS-0201-0001	desconocido	Facecia	AFF
+HSMS-0202	HSMS-0202-0001	desconocido	Crónica del Cid	CDC
+HSMS-0203	HSMS-0203-0001	Alvaro de Castro	Libro segundo del esforzado caballero don Clarián de Landanís	CL2
+HSMS-0204	HSMS-0204-0001	Juan de Mena	Coronación	COR
+HSMS-0205	HSMS-0205-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC9
+HSMS-0206	HSMS-0206-0001	Andrea de Barberino	Crónica del noble caballero Guarino Mezquino	GRO
+HSMS-0207	HSMS-0207-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFM
+HSMS-0208	HSMS-0208-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	SPO
+HSMS-0208	HSMS-0208-0002	Alonso Díaz de Montalvo	Concordancias y remisiones	SPO
+HSMS-0209	HSMS-0209-0001	desconocido	Fuero juzgo	FJZ
+HSMS-0209	HSMS-0209-0002	Alfonso X el Sabio, rey de Castilla y León	Sentencias	FJZ
+HSMS-0209	HSMS-0209-0003	Alfonso X el Sabio, rey de Castilla y León	Argumentos	FJZ
+HSMS-0210	HSMS-0210-0001	desconocido	Vida e historia del rey Apolonio 	APL
+HSMS-0211	HSMS-0211-0001	David Aubert	Oliveros de Castilla y Artús de Algarbe	OLV
+HSMS-0212	HSMS-0212-0001	Flavius Josephus	Siete libros de la guerra judaica	JOS
+HSMS-0213	HSMS-0213-0001	Antonio de Nebrija	Tabla de la diversidad de los días y horas	DDH
+HSMS-0214	HSMS-0214-0001	Saladino da Ascoli	Compendio de los boticarios	BOT
+HSMS-0215	HSMS-0215-0001	Giovanni Boccaccio	Caída de príncipes	CDP
+HSMS-0216	HSMS-0216-0001	desconocido	Crónica particular del Cid	CPC
+HSMS-0216	HSMS-0216-0002	desconocido	Breve tratado de la genealogía del Cid Ruy Díaz campeador	CPC
+HSMS-0216	HSMS-0216-0003	desconocido	Del fundamento de la casa de San Pedro de Cardeña	CPC
+HSMS-0216	HSMS-0216-0004	desconocido	Versos que están alrededor de la sepultura del Cid	CPC
+HSMS-0217	HSMS-0217-0001	Alonso de Espina, licenciado	Tratado contra toda pestilencia y aire corrupto	PES
+HSMS-0218	HSMS-0218-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C13
+HSMS-0219	HSMS-0219-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C18
+HSMS-0220	HSMS-0220-0001	Diego de Valera	Tratado de las armas - Tratado de los retos y desafíos	RD1
+HSMS-0220	HSMS-0220-0002	Diego de Valera	Ceremonial de príncipes	RD1
+HSMS-0221	HSMS-0221-0001	Diego de Valera	Tratado de las armas - Tratado de los retos y desafíos	RD2
+HSMS-0221	HSMS-0221-0002	Diego de Valera	Ceremonial de príncipes	RD2
+HSMS-0222	HSMS-0222-0001	Fernando de Rojas	Comedia de Calisto y Melibea	C01
+HSMS-0223	HSMS-0223-0001	Cristóbal Colón	Carta a Luis de Santángel	COL
+HSMS-0224	HSMS-0224-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC3
+HSMS-0225	HSMS-0225-0001	Alfonso VII, rey de Castilla y León	Fuero de Oviedo	FOV
+HSMS-0226	HSMS-0226-0001	desconocido	Baladro del sabio Merlín con sus profecías	BMP
+HSMS-0227	HSMS-0227-0001	desconocido	Arte de bien morir, versión CP	AM3
+HSMS-0227	HSMS-0227-0002	desconocido	Breve confesionario	AM3
+HSMS-0228	HSMS-0228-0001	desconocido	Leyes del estilo	BC4
+HSMS-0229	HSMS-0229-0001	al-Battani	Cánones de Albateni	ALB
+HSMS-0229	HSMS-0229-0002	al-Battani	Tablas de Albateni	ALB
+HSMS-0229	HSMS-0229-0003	Ibrahim ibn Yahya al-Zarqali	Tablas de Zarquiel	ZRQ
+HSMS-0229	HSMS-0229-0004	Isaac ibn Cid	Libro del cuadrante señero	RAB
+HSMS-0230	HSMS-0230-0001	Eutropius	Historia de Eutropio - Breviarium ab urbe condita	EUT
+HSMS-0231	HSMS-0231-0001	desconocido	Libro del noble y esforzado caballero Renaldos de Montalbán, Libro I de don Renaldos	REN
+HSMS-0231	HSMS-0231-0002	desconocido	Libro del noble y esforzado caballero Renaldos de Montalbán, Libro II de don Renaldos	REN
+HSMS-0232	HSMS-0232-0001	desconocido	La trapesonda, Libro III de don Renaldos	TPS
+HSMS-0233	HSMS-0233-0001	Ibn al-Jatib de Loja, visir de Granada	Carta del rey don Pedro que le envió un moro del Andalucía	PN2
+HSMS-0233	HSMS-0233-0002	Ibn al-Jatib de Loja, visir de Granada	Carta a Pedro I	PN2
+HSMS-0233	HSMS-0233-0003	Juan I, rey de Castilla y León	Arenga en las Cortes de Segovia de 1386 	PN2
+HSMS-0233	HSMS-0233-0004	Pedro López de Ayala, canciller mayor de Castilla y León	Rimado de palacio, cc. 794-806: Cántica sobre el fecho de la Iglesia	PN2
+HSMS-0233	HSMS-0233-0005	Timur Lang, rey de Persia	Carta que envió Tamerlán al rey don Enrique III	PN2
+HSMS-0233	HSMS-0233-0006	Enrique III, rey de Castilla y León	Carta que el rey Enrique III envió al dicho Tamerlán	PN2
+HSMS-0233	HSMS-0233-0007	Ruy González de Clavijo	Decir de este mensajero	PN2
+HSMS-0233	HSMS-0233-0008	Alfonso Álvarez de Villasandino	La noche tercera de la redención del año de mil y cuatrocientos y siete	PN2
+HSMS-0233	HSMS-0233-0009	Fernando I de Antequera	Carta a Vizcaya sobre la sucesión de Juan II	PN2
+HSMS-0233	HSMS-0233-0010	desconocido	Carta de cuando se ganó Antequera a los moros	PN2
+HSMS-0233	HSMS-0233-0011	Fernando I de Antequera	Carta de Fernando I de Antequera a la iglesia de Burgos sobre su elección como rey de Aragón	PN2
+HSMS-0233	HSMS-0233-0012	Adelantado mayor de Castilla	Carta de las nuevas de cuando fueron vencidos los valencianos	PN2
+HSMS-0233	HSMS-0233-0013	Pedro Vélez de Guevara	Decir: Señor, Tú me libra de toda fortuna pues que mis obras no fueron discretas	PN2
+HSMS-0233	HSMS-0233-0014	desconocido	Decir del arzobispo de Toledo	PN2
+HSMS-0233	HSMS-0233-0015	desconocido	Carta de nuevas de cuando mataron en París al duque de Orleans 	PN2
+HSMS-0233	HSMS-0233-0016	desconocido	Sobre la muerte e hijos de Fernando I, rey de Aragón	PN2
+HSMS-0233	HSMS-0233-0017	desconocido	Carta de nuevas de Perpiñán de cuando se vieron el Padre Santo, el emperador de Alemania y el muy noble rey don Fernando de Aragón	PN2
+HSMS-0234	HSMS-0234-0001	Fernán Pérez de Guzmán, señor de Batres	Las setecientas - Tratado de vicios y virtudes	PN5
+HSMS-0234	HSMS-0234-0002	Fernán Pérez de Guzmán, señor de Batres	Himno a los gozos de nuestra señora	PN5
+HSMS-0234	HSMS-0234-0003	Fernán Pérez de Guzmán, señor de Batres	A la singular virginidad de nuestra señora	PN5
+HSMS-0234	HSMS-0234-0004	Fernán Pérez de Guzmán, señor de Batres	A nuestra señora	PN5
+HSMS-0234	HSMS-0234-0005	Fernán Pérez de Guzmán, señor de Batres	Himno a nuestra señora, enviado al prior de Lupiana fray Esteban de León	PN5
+HSMS-0234	HSMS-0234-0006	Fernán Pérez de Guzmán, señor de Batres	Himno a santa Isabel de Hungría	PN5
+HSMS-0234	HSMS-0234-0007	Fernán Pérez de Guzmán, señor de Batres	Himno a santo Eugenio	PN5
+HSMS-0234	HSMS-0234-0008	Fernán Pérez de Guzmán, señor de Batres	Himno a san Gil	PN5
+HSMS-0234	HSMS-0234-0009	Fernán Pérez de Guzmán, señor de Batres	Himno a san Lucas	PN5
+HSMS-0234	HSMS-0234-0010	Fernán Pérez de Guzmán, señor de Batres	Himno a santa Leocadia	PN5
+HSMS-0234	HSMS-0234-0011	Fernán Pérez de Guzmán, señor de Batres	Himno al arcángel san Miguel	PN5
+HSMS-0234	HSMS-0234-0012	Fernán Pérez de Guzmán, señor de Batres	Fin de loores de santos	PN5
+HSMS-0234	HSMS-0234-0013	Fernán Pérez de Guzmán, señor de Batres	Te Deum laudamus	PN5
+HSMS-0234	HSMS-0234-0014	Fernán Pérez de Guzmán, señor de Batres	Pater Noster rimado	PN5
+HSMS-0234	HSMS-0234-0015	Fernán Pérez de Guzmán, señor de Batres	El Ave Maria trovada	PN5
+HSMS-0234	HSMS-0234-0016	Fernán Pérez de Guzmán, señor de Batres	Oración a nuestra señora	PN5
+HSMS-0234	HSMS-0234-0017	Fernán Pérez de Guzmán, señor de Batres	Utílogo	PN5
+HSMS-0234	HSMS-0234-0018	Fernán Pérez de Guzmán, señor de Batres	Las cuatro virtudes cardinales	PN5
+HSMS-0234	HSMS-0234-0019	Iñigo López de Mendoza, marqués de Santillana	Carta de Íñigo López de Mendoza al príncipe don Enrique	PN5
+HSMS-0234	HSMS-0234-0020	Iñigo López de Mendoza, marqués de Santillana	Proverbios	PN5
+HSMS-0234	HSMS-0234-0021	Juan de Mena	Laberinto de fortuna	PN5
+HSMS-0234	HSMS-0234-0022	Gómez Manrique, corregidor de Toledo	Carta de Gómez Manrique a Diego Arias de Avila	PN5
+HSMS-0234	HSMS-0234-0023	Gómez Manrique, corregidor de Toledo	Coplas a Diego Arias de Avila	PN5
+HSMS-0234	HSMS-0234-0024	Pedro González de Mendoza	Mendoza a su amiga	PN5
+HSMS-0234	HSMS-0234-0025	Juan de Dueñas	La nao de amor	PN5
+HSMS-0234	HSMS-0234-0026	Gómez Manrique, corregidor de Toledo	Exclamación y querella de la gobernación	PN5
+HSMS-0234	HSMS-0234-0027	Fernando de la Torre	Testamento del maestre de Santiago, Alvaro de Luna	PN5
+HSMS-0234	HSMS-0234-0028	Diego del Castillo	Visión sobre la muerte del rey don Alfonso	PN5
+HSMS-0234	HSMS-0234-0029	Diego del Castillo	Romance del muy magnífico rey don Fernando	PN5
+HSMS-0234	HSMS-0234-0030	Juan de Mena	Coplas contra los pecados mortales	PN5
+HSMS-0234	HSMS-0234-0031	Gómez Manrique, corregidor de Toledo	Coplas por la muerte de Mena	PN5
+HSMS-0234	HSMS-0234-0032	desconocido	Disputa de Fez	PN5
+HSMS-0235	HSMS-0235-0001	Lope de Estúñiga	Si según tu hermosura	PRS
+HSMS-0235	HSMS-0235-0002	Juan de Mena	Ya no sufre mi cuidado	PRS
+HSMS-0235	HSMS-0235-0003	Juan Rodríguez de la Cámara o del Padrón	Bien amar leal sufrir	PRS
+HSMS-0235	HSMS-0235-0004	Lope de Estúñiga	O triste partida mía	PRS
+HSMS-0235	HSMS-0235-0005	Suero de Ribera	O cuán placentero día	PRS
+HSMS-0235	HSMS-0235-0006	Lope de Estúñiga	Llorad mis llantos, llorad	PRS
+HSMS-0235	HSMS-0235-0007	Juan Rodríguez de la Cámara o del Padrón	Sólo por ver a Macías	PRS
+HSMS-0235	HSMS-0235-0008	Lope de Estúñiga	Si mis males mortales	PRS
+HSMS-0235	HSMS-0235-0009	Zapata	Doncella cuya beldad	PRS
+HSMS-0235	HSMS-0235-0010	Lope de Estúñiga	Si mis grandes pensamientos	PRS
+HSMS-0235	HSMS-0235-0011	Diego Enríquez	Dicen que hago follía	PRS
+HSMS-0235	HSMS-0235-0012	Juan Rodríguez de la Cámara o del Padrón	O desvelada sandía	PRS
+HSMS-0235	HSMS-0235-0013	Juan Rodríguez de la Cámara o del Padrón	Respuesta: Vive leda si podrás	PRS
+HSMS-0235	HSMS-0235-0014	Juan Rodríguez de la Cámara o del Padrón	Aunque me veas así	PRS
+HSMS-0235	HSMS-0235-0015	Zapata	Quién me querrá sepa que soy	PRS
+HSMS-0235	HSMS-0235-0016	Suero de Ribera	Adiós, adiós alegría	PRS
+HSMS-0235	HSMS-0235-0017	Villalobos	Cuántos aman atendiendo	PRS
+HSMS-0235	HSMS-0235-0018	Fernán Mújica	Sois vos decir amigo	PRS
+HSMS-0235	HSMS-0235-0019	Juan de Medina	Alegre del que os viese	PRS
+HSMS-0235	HSMS-0235-0020	Arias de Busto	El que tanto os desea	PRS
+HSMS-0235	HSMS-0235-0021	Iñigo López de Mendoza, marqués de Santillana	Infierno de los enamorados	PRS
+HSMS-0235	HSMS-0235-0022	Iñigo López de Mendoza, marqués de Santillana	Ya la gran noche pasaba	PRS
+HSMS-0235	HSMS-0235-0023	Juan Rodríguez de la Cámara o del Padrón	El planto que hizo Pantasilea	PRS
+HSMS-0235	HSMS-0235-0024	Juan de Dueñas	En altas ondas del mar	PRS
+HSMS-0235	HSMS-0235-0025	desconocido	Decir de un apasionado	PRS
+HSMS-0235	HSMS-0235-0026	Fernán Mújica	Dios os salve, rey humano	PRS
+HSMS-0235	HSMS-0235-0027	Suero de Ribera	Misa de amor	PRS
+HSMS-0235	HSMS-0235-0028	Lope de Estúñiga	O cabo de mis dolores	PRS
+HSMS-0235	HSMS-0235-0029	Lope de Estúñiga	El triste que más morir querría	PRS
+HSMS-0235	HSMS-0235-0030	Fernán Pérez de Guzmán, señor de Batres	Proverbios	PRS
+HSMS-0235	HSMS-0235-0031	Gutierre de Argüello	Pregunta	PRS
+HSMS-0235	HSMS-0235-0032	Juan de Villalpando	Todo el mundo he trastornado	PRS
+HSMS-0235	HSMS-0235-0033	Juan Rebellas, Mosén	En Castilla es proeza	PRS
+HSMS-0235	HSMS-0235-0034	Juan de Dueñas	La franqueza muy extraña	PRS
+HSMS-0235	HSMS-0235-0035	Juan de Torres	Pregunta de Juan de Torres	PRS
+HSMS-0235	HSMS-0235-0036	Juan de Padilla	Respuesta de Juan de Padilla	PRS
+HSMS-0235	HSMS-0235-0037	Juan de Padilla	Otra respuesta de Juan de Padilla	PRS
+HSMS-0235	HSMS-0235-0038	Suero de Ribera	Gentil señor de centellas	PRS
+HSMS-0235	HSMS-0235-0039	Lope de Estúñiga	Llorad mi triste dolor	PRS
+HSMS-0235	HSMS-0235-0040	Diego de Valera	Adiós mi libertad	PRS
+HSMS-0235	HSMS-0235-0041	Juan Rodríguez de la Cámara o del Padrón	Epístola de Troilo a Briseida	PRS
+HSMS-0235	HSMS-0235-0042	Juan Rodríguez de la Cámara o del Padrón	Epístola de Briseida a Troilo	PRS
+HSMS-0235	HSMS-0235-0043	Iñigo López de Mendoza, marqués de Santillana	Carta a doña Violante de Prades	PRS
+HSMS-0235	HSMS-0235-0044	Iñigo López de Mendoza, marqués de Santillana	Comedieta de Ponza	PRS
+HSMS-0235	HSMS-0235-0045	Iñigo López de Mendoza, marqués de Santillana	Soneto «Cuando yo veo la gentil criatura»	PRS
+HSMS-0235	HSMS-0235-0046	Iñigo López de Mendoza, marqués de Santillana	Soneto «Lloro hermana maguer que enemiga»	PRS
+HSMS-0235	HSMS-0235-0047	Iñigo López de Mendoza, marqués de Santillana	Soneto «Cual se mostraba la gentil Lavina»	PRS
+HSMS-0235	HSMS-0235-0048	Iñigo López de Mendoza, marqués de Santillana	Soneto «Sitio de amor con gran artillería»	PRS
+HSMS-0235	HSMS-0235-0049	Iñigo López de Mendoza, marqués de Santillana	Soneto «No solamente al templo divino»	PRS
+HSMS-0235	HSMS-0235-0050	Iñigo López de Mendoza, marqués de Santillana	Soneto «El agua blanda en la peña dura»	PRS
+HSMS-0235	HSMS-0235-0051	Iñigo López de Mendoza, marqués de Santillana	Soneto «Fedra dio regla y manda que amor»	PRS
+HSMS-0235	HSMS-0235-0052	Iñigo López de Mendoza, marqués de Santillana	Soneto «O dulce esguarde vida y honor mía»	PRS
+HSMS-0235	HSMS-0235-0053	Iñigo López de Mendoza, marqués de Santillana	Soneto «No es el rayo de Febo luciente»	PRS
+HSMS-0235	HSMS-0235-0054	Iñigo López de Mendoza, marqués de Santillana	Soneto «Fiera Castino con aguda lanza»	PRS
+HSMS-0235	HSMS-0235-0055	Iñigo López de Mendoza, marqués de Santillana	Soneto «Despertad con el flato doloroso»	PRS
+HSMS-0235	HSMS-0235-0056	Iñigo López de Mendoza, marqués de Santillana	Soneto «Timbre de amor con el cual combate»	PRS
+HSMS-0235	HSMS-0235-0057	Iñigo López de Mendoza, marqués de Santillana	Soneto «Calla la pluma y luce la espada»	PRS
+HSMS-0235	HSMS-0235-0058	Iñigo López de Mendoza, marqués de Santillana	Soneto «Cuando yo soy delante aquella dona»	PRS
+HSMS-0235	HSMS-0235-0059	Iñigo López de Mendoza, marqués de Santillana	Soneto «El tiempo es vuestro y si del usades»	PRS
+HSMS-0235	HSMS-0235-0060	Iñigo López de Mendoza, marqués de Santillana	Soneto «Amor deudo y voluntad buena»	PRS
+HSMS-0235	HSMS-0235-0061	Iñigo López de Mendoza, marqués de Santillana	Soneto «No en palabras los ánimos gentiles»	PRS
+HSMS-0235	HSMS-0235-0062	Iñigo López de Mendoza, marqués de Santillana	Antes el rodante cielo	PRS
+HSMS-0235	HSMS-0235-0063	Iñigo López de Mendoza, marqués de Santillana	Carta de Íñigo López de Mendoza al príncipe don Enrique	PRS
+HSMS-0235	HSMS-0235-0064	Iñigo López de Mendoza, marqués de Santillana	Proverbios	PRS
+HSMS-0235	HSMS-0235-0065	Pedro Iñiguez	Salve Regina	PRS
+HSMS-0235	HSMS-0235-0066	desconocido	Revelación de un hermitaño - Disputa del cuerpo y del ánima	PRS
+HSMS-0235	HSMS-0235-0067	Juan de Agraz	Decir a la muerte del conde de Niebla	PRS
+HSMS-0235	HSMS-0235-0068	Alfonso Enríquez, Almirante de Castilla	En el nombre del dios de amor	PRS
+HSMS-0235	HSMS-0235-0069	Juan Rodríguez de la Cámara o del Padrón	Siete gozos de amor	PRS
+HSMS-0235	HSMS-0235-0070	Zapata	Pues que fuiste la primera	PRS
+HSMS-0235	HSMS-0235-0071	Lope de Estúñiga	Señora gran sinrazón	PRS
+HSMS-0235	HSMS-0235-0072	Fernán Pérez de Guzmán, señor de Batres	Y el gentil niño Narciso	PRS
+HSMS-0235	HSMS-0235-0073	Villalobos	Pues me falleció ventura	PRS
+HSMS-0235	HSMS-0235-0074	Rodrigo de Torres	Cualquiera que me tuviere	PRS
+HSMS-0236	HSMS-0236-0001	Alfonso de la Torre	El triste que más morir querría	PN9
+HSMS-0236	HSMS-0236-0002	Fernán Pérez de Guzmán, señor de Batres	Las setecientas - Tratado de vicios y virtudes	PN9
+HSMS-0236	HSMS-0236-0003	Fernán Pérez de Guzmán, señor de Batres	Himno a los gozos de nuestra señora	PN9
+HSMS-0236	HSMS-0236-0004	Fernán Pérez de Guzmán, señor de Batres	Cien trinales en loor de nuestra señora	PN9
+HSMS-0236	HSMS-0236-0005	Fernán Pérez de Guzmán, señor de Batres	Himno a la virtud de nuestra señora	PN9
+HSMS-0236	HSMS-0236-0006	Fernán Pérez de Guzmán, señor de Batres	A la singular virginidad de nuestra señora	PN9
+HSMS-0236	HSMS-0236-0007	Fernán Pérez de Guzmán, señor de Batres	A nuestra señora	PN9
+HSMS-0236	HSMS-0236-0008	Fernán Pérez de Guzmán, señor de Batres	Himno a nuestra señora, enviado al prior de Lupiana fray Esteban de León	PN9
+HSMS-0236	HSMS-0236-0009	Fernán Pérez de Guzmán, señor de Batres	Himno a santa Isabel de Hungría	PN9
+HSMS-0236	HSMS-0236-0010	Fernán Pérez de Guzmán, señor de Batres	Himno a santo Eugenio	PN9
+HSMS-0236	HSMS-0236-0011	Fernán Pérez de Guzmán, señor de Batres	Himno a san Gil	PN9
+HSMS-0236	HSMS-0236-0012	Fernán Pérez de Guzmán, señor de Batres	Himno a san Lucas	PN9
+HSMS-0236	HSMS-0236-0013	Fernán Pérez de Guzmán, señor de Batres	Himno a santa Leocadia	PN9
+HSMS-0236	HSMS-0236-0014	Fernán Pérez de Guzmán, señor de Batres	Himno al arcángel san Miguel	PN9
+HSMS-0236	HSMS-0236-0015	Fernán Pérez de Guzmán, señor de Batres	Fin de loores de santos	PN9
+HSMS-0236	HSMS-0236-0016	Fernán Pérez de Guzmán, señor de Batres	Te Deum laudamus	PN9
+HSMS-0236	HSMS-0236-0017	Fernán Pérez de Guzmán, señor de Batres	Pater Noster rimado	PN9
+HSMS-0236	HSMS-0236-0018	Fernán Pérez de Guzmán, señor de Batres	El Ave Maria trovada	PN9
+HSMS-0236	HSMS-0236-0019	Fernán Pérez de Guzmán, señor de Batres	Oración a nuestra señora	PN9
+HSMS-0236	HSMS-0236-0020	Fernán Pérez de Guzmán, señor de Batres	Utílogo	PN9
+HSMS-0236	HSMS-0236-0021	Fernán Pérez de Guzmán, señor de Batres	Las cuatro virtudes cardinales	PN9
+HSMS-0236	HSMS-0236-0022	Pedro González de Mendoza	Dama de mi gran querer	PN9
+HSMS-0236	HSMS-0236-0023	Pedro González de Mendoza	Mi vida se desespera	PN9
+HSMS-0236	HSMS-0236-0024	Gómez Manrique, corregidor de Toledo	Exclamación y querella de la gobernación	PN9
+HSMS-0237	HSMS-0237-0001	Alfonso Rodríguez	El vergel: razonamiento	CCC
+HSMS-0237	HSMS-0237-0002	Alfonso Rodríguez	Canción «Tu mi señora de si»	CCC
+HSMS-0237	HSMS-0237-0003	Hugo de Urriés	Coplas	CCC
+HSMS-0237	HSMS-0237-0004	Zapata	Cuanto más pienso cuitado	CCC
+HSMS-0237	HSMS-0237-0005	desconocido	Canción «Graciosa dama sentida»	CCC
+HSMS-0237	HSMS-0237-0006	Juan de Mena	Güay de aquel hombre que mira	CCC
+HSMS-0237	HSMS-0237-0007	desconocido	Canción «De mi también servida»	CCC
+HSMS-0237	HSMS-0237-0008	desconocido	Canción «Adiós, adiós buen amor»	CCC
+HSMS-0237	HSMS-0237-0009	Lope de Estúñiga	Si según tu hermosura	CCC
+HSMS-0237	HSMS-0237-0010	Juan de Mena	Ya no sufre mi cuidado	CCC
+HSMS-0237	HSMS-0237-0011	Juan Rodríguez de la Cámara o del Padrón	Bien amar leal sufrir	CCC
+HSMS-0237	HSMS-0237-0012	Lope de Estúñiga	O triste partida mía	CCC
+HSMS-0237	HSMS-0237-0013	Suero de Ribera	O cuán placentero día	CCC
+HSMS-0237	HSMS-0237-0014	Juan de Cornago, compositor	Canción «Qué es mi vida, preguntáis»	CCC
+HSMS-0237	HSMS-0237-0015	desconocido	Canción «Tanto cuanto me desplace»	CCC
+HSMS-0237	HSMS-0237-0016	Lope de Estúñiga	LLorad mis llantos, llorad	CCC
+HSMS-0237	HSMS-0237-0017	Juan Rodríguez de la Cámara o del Padrón	Sólo por ver a Macías	CCC
+HSMS-0237	HSMS-0237-0018	Lope de Estúñiga	Si mis males mortales	CCC
+HSMS-0237	HSMS-0237-0019	Zapata	Doncella cuya beldad	CCC
+HSMS-0237	HSMS-0237-0020	Lope de Estúñiga	Si mis tristes pensamientos	CCC
+HSMS-0237	HSMS-0237-0021	Diego Enríquez	Dicen que hago follía	CCC
+HSMS-0237	HSMS-0237-0022	Juan Rodríguez de la Cámara o del Padrón	Aunque me veas así	CCC
+HSMS-0237	HSMS-0237-0023	Suero de Ribera	Adiós, adiós alegría	CCC
+HSMS-0237	HSMS-0237-0024	Villalobos	Cuántos aman atendiendo	CCC
+HSMS-0237	HSMS-0237-0025	Fernán Mújica	Sois vos decir amigo	CCC
+HSMS-0237	HSMS-0237-0026	Juan de Medina	Alegre del que os viese	CCC
+HSMS-0237	HSMS-0237-0027	Arias de Busto	El que tanto os desea	CCC
+HSMS-0237	HSMS-0237-0028	Iñigo López de Mendoza, marqués de Santillana	Infierno de los enamorados	CCC
+HSMS-0237	HSMS-0237-0029	desconocido	Sepas que tu venida	CCC
+HSMS-0237	HSMS-0237-0030	desconocido	O dama desconocida	CCC
+HSMS-0237	HSMS-0237-0031	desconocido	No sé do vaya tan lejos	CCC
+HSMS-0237	HSMS-0237-0032	Juan de Dueñas	En altas ondas del mar	CCC
+HSMS-0237	HSMS-0237-0033	desconocido	Decir de un apasionado	CCC
+HSMS-0237	HSMS-0237-0034	Suero de Ribera	Misa de amor	CCC
+HSMS-0237	HSMS-0237-0035	Lope de Estúñiga	O cabo de mis dolores	CCC
+HSMS-0237	HSMS-0237-0036	Lope de Estúñiga	El triste que más morir querría	CCC
+HSMS-0237	HSMS-0237-0037	Juan Rodríguez de la Cámara o del Padrón	El planto que hizo Pantasilea	CCC
+HSMS-0237	HSMS-0237-0038	Fernán Pérez de Guzmán, señor de Batres	Proverbios	CCC
+HSMS-0237	HSMS-0237-0039	Gutierre de Argüello	Pregunta	CCC
+HSMS-0237	HSMS-0237-0040	Juan de Villalpando	Todo el mundo he trastornado	CCC
+HSMS-0237	HSMS-0237-0041	Juan Rebellas, Mosén	En Castilla es proeza	CCC
+HSMS-0237	HSMS-0237-0042	Juan de Dueñas	La franqueza muy extraña	CCC
+HSMS-0237	HSMS-0237-0043	Pere Torrelles, Mosén	Coplas sobre las calidades de las donas	CCC
+HSMS-0237	HSMS-0237-0044	Sancho de Villegas	Carta a su amiga	CCC
+HSMS-0237	HSMS-0237-0045	Suero de Ribera	Gentil señor de centellas	CCC
+HSMS-0237	HSMS-0237-0046	Lope de Estúñiga	Llorad mi triste dolor	CCC
+HSMS-0237	HSMS-0237-0047	Diego de Valera	Adiós mi libertad	CCC
+HSMS-0237	HSMS-0237-0048	Iñigo López de Mendoza, marqués de Santillana	Antes el rodante cielo	CCC
+HSMS-0237	HSMS-0237-0049	Pedro Iñiguez	Salve Regina	CCC
+HSMS-0237	HSMS-0237-0050	Iñigo López de Mendoza, marqués de Santillana	Proverbios	CCC
+HSMS-0237	HSMS-0237-0051	Juan Rodríguez de la Cámara o del Padrón	Epístola de Troilo a Briseida	CCC
+HSMS-0237	HSMS-0237-0052	Juan Rodríguez de la Cámara o del Padrón	Epístola de Briseida a Troilo	CCC
+HSMS-0237	HSMS-0237-0053	Iñigo López de Mendoza, marqués de Santillana	Comedieta de Ponza	CCC
+HSMS-0237	HSMS-0237-0054	Iñigo López de Mendoza, marqués de Santillana	Soneto «Cuando yo veo la gentil criatura»	CCC
+HSMS-0237	HSMS-0237-0055	Iñigo López de Mendoza, marqués de Santillana	Soneto «Lloro hermana maguer que enemiga»	CCC
+HSMS-0237	HSMS-0237-0056	Iñigo López de Mendoza, marqués de Santillana	Soneto «Cual se mostraba la gentil Lavina»	CCC
+HSMS-0237	HSMS-0237-0057	Iñigo López de Mendoza, marqués de Santillana	Soneto «Sitio de amor con gran artillería»	CCC
+HSMS-0237	HSMS-0237-0058	Iñigo López de Mendoza, marqués de Santillana	Soneto «No solamente al templo divino»	CCC
+HSMS-0237	HSMS-0237-0059	Iñigo López de Mendoza, marqués de Santillana	Soneto «El agua blanda en la peña dura»	CCC
+HSMS-0237	HSMS-0237-0060	Iñigo López de Mendoza, marqués de Santillana	Soneto «Fedra dio regla y manda que amor»	CCC
+HSMS-0237	HSMS-0237-0061	Iñigo López de Mendoza, marqués de Santillana	Soneto «O dulce esguarde vida y honor mía»	CCC
+HSMS-0237	HSMS-0237-0062	Iñigo López de Mendoza, marqués de Santillana	Soneto «No es el rayo de Febo luciente»	CCC
+HSMS-0237	HSMS-0237-0063	Iñigo López de Mendoza, marqués de Santillana	Soneto «Fiera Castino con aguda lanza»	CCC
+HSMS-0237	HSMS-0237-0064	Iñigo López de Mendoza, marqués de Santillana	Soneto «Despertad con el flato doloroso»	CCC
+HSMS-0237	HSMS-0237-0065	Iñigo López de Mendoza, marqués de Santillana	Soneto «Timbre de amor con el cual combate»	CCC
+HSMS-0237	HSMS-0237-0066	Iñigo López de Mendoza, marqués de Santillana	Soneto «Calla la pluma y luce la espada»	CCC
+HSMS-0237	HSMS-0237-0067	Iñigo López de Mendoza, marqués de Santillana	Soneto «Cuando yo soy delante aquella dona»	CCC
+HSMS-0237	HSMS-0237-0068	Iñigo López de Mendoza, marqués de Santillana	Soneto «El tiempo es vuestro y si del usades»	CCC
+HSMS-0237	HSMS-0237-0069	Iñigo López de Mendoza, marqués de Santillana	Soneto «Amor deudo y voluntad buena»	CCC
+HSMS-0237	HSMS-0237-0070	Iñigo López de Mendoza, marqués de Santillana	Soneto «No en palabras los ánimos gentiles»	CCC
+HSMS-0237	HSMS-0237-0071	Hurtado	Coplas presentadas al rey don Fernando demandándole justicia de su capa	CCC
+HSMS-0238	HSMS-0238-0001	Iñigo López de Mendoza, marqués de Santillana	Carta consolatoria al conde de Alba	P13
+HSMS-0238	HSMS-0238-0002	Iñigo López de Mendoza, marqués de Santillana	Bías contra Fortuna	P13
+HSMS-0238	HSMS-0238-0003	Fernán Pérez de Guzmán, señor de Batres	Las setecientas - Tratado de vicios y virtudes	P13
+HSMS-0238	HSMS-0238-0004	Juan de Mena	Coplas contra los pecados mortales	P13
+HSMS-0238	HSMS-0238-0005	Gómez Manrique, corregidor de Toledo	Coplas por la muerte de Mena	P13
+HSMS-0238	HSMS-0238-0006	Juan Rodríguez de la Cámara o del Padrón	Siete gozos de amor	P13
+HSMS-0238	HSMS-0238-0007	Juan de Dueñas	La nao de amor	P13
+HSMS-0238	HSMS-0238-0008	Lope de Estúñiga	Coplas «Devos dios, señora mia»	P13
+HSMS-0238	HSMS-0238-0009	Gómez Manrique, corregidor de Toledo	Exclamación y querella de la gobernación	P13
+HSMS-0238	HSMS-0238-0010	Lope de Estúñiga	Coplas «A la señora suya que está mal»	P13
+HSMS-0238	HSMS-0238-0011	Lope de Estúñiga	Coplas «O si mis llagas mortales»	P13
+HSMS-0238	HSMS-0238-0012	Juan de Ulloa	Decir que hizo a don Sancho	P13
+HSMS-0238	HSMS-0238-0013	Don Sancho	Respuesta a Juan de Ulloa	P13
+HSMS-0238	HSMS-0238-0014	Diego de Ribera	Coplas «El día se va pasando»	P13
+HSMS-0238	HSMS-0238-0015	Diego de Ribera	Coplas «En peligro está mi vida»	P13
+HSMS-0238	HSMS-0238-0016	Lope de Estúñiga	Coplas «A cabo de mis dolores»	P13
+HSMS-0238	HSMS-0238-0017	Lope de Estúñiga	Canción «Non se do vaya tan lejos»	P13
+HSMS-0238	HSMS-0238-0018	Gómez Manrique, corregidor de Toledo	Canción «De tal guisa vuestro deseo me atormenta»	P13
+HSMS-0238	HSMS-0238-0019	Condestable	Canción «Quéjense de la fortuna»	P13
+HSMS-0238	HSMS-0238-0020	Antón de Montoro	Canción al marqués	P13
+HSMS-0238	HSMS-0238-0021	Francisco de Miranda	Canción «Cuán bravas son en herir las llamas»	P13
+HSMS-0238	HSMS-0238-0022	Fernán Pérez de Guzmán, señor de Batres	Proverbios	P13
+HSMS-0238	HSMS-0238-0023	Juan de Mena	Coronación	P13
+HSMS-0238	HSMS-0238-0024	Sancho de Villegas	Canción «Pues no conocéis a vos»	P13
+HSMS-0238	HSMS-0238-0025	Alfonso de Basurto	Glosa	P13
+HSMS-0238	HSMS-0238-0026	Iñigo López de Mendoza, marqués de Santillana	Querella de amor	P13
+HSMS-0238	HSMS-0238-0027	Diego de Valera	Coplas «Maldigo por dios el día»	P13
+HSMS-0238	HSMS-0238-0028	Diego de Valera	Coplas «Por las penas que pasé»	P13
+HSMS-0238	HSMS-0238-0029	Sancho de Villegas	Canción «En el tiempo que pensé»	P13
+HSMS-0238	HSMS-0238-0030	Sancho de Villegas	Canción «Sabe dios con cuanto enojo»	P13
+HSMS-0238	HSMS-0238-0031	Diego de Valera	Memorial a su amiga cuando partió de Castilla	P13
+HSMS-0238	HSMS-0238-0032	Diego de Valera	Canción «O triste vida penosa»	P13
+HSMS-0238	HSMS-0238-0033	Diego de Valera	Despedimiento	P13
+HSMS-0238	HSMS-0238-0034	Gómez de Rojas	Canción «Por muy gran desdicha mía»	P13
+HSMS-0238	HSMS-0238-0035	Gómez de Rojas	Canción a Braceida y a la reina	P13
+HSMS-0238	HSMS-0238-0036	Gómez de Rojas	Coplas que envió en estrenas a Braceida	P13
+HSMS-0238	HSMS-0238-0037	Gómez de Rojas	Coplas a un mote que ella traía	P13
+HSMS-0238	HSMS-0238-0038	Gómez de Rojas	Coplas poniendo al contrario el mote	P13
+HSMS-0238	HSMS-0238-0039	Gómez de Rojas	Coplas en que tornó a poner el mote de Braceida	P13
+HSMS-0238	HSMS-0238-0040	Gómez de Rojas	Glosa a la canción «Vos seréis toda mi vida»	P13
+HSMS-0238	HSMS-0238-0041	Gómez de Rojas	Glosa a la canción «No me place ni consiente»	P13
+HSMS-0238	HSMS-0238-0042	Gómez de Rojas	Cantar que hizo partiendo de la corte	P13
+HSMS-0238	HSMS-0238-0043	Gómez de Rojas	Glosa a una canción de Alvaro de Mendoza	P13
+HSMS-0238	HSMS-0238-0044	Gómez de Rojas	Glosa a la canción «Si al servicio vos desplace»	P13
+HSMS-0239	HSMS-0239-0001	desconocido	Mocedades de Rodrigo	MDR
+HSMS-0240	HSMS-0240-0001	desconocido	Libro del caballero Zifar	CZP
+HSMS-0241	HSMS-0241-0001	Plutarchus	Vidas semblantes I	PL1
+HSMS-0242	HSMS-0242-0001	Iñigo López de Mendoza, marqués de Santillana	Prólogo a la Comedieta de Ponza	P10
+HSMS-0242	HSMS-0242-0002	Iñigo López de Mendoza, marqués de Santillana	Comedieta de Ponza	P10
+HSMS-0242	HSMS-0242-0003	Iñigo López de Mendoza, marqués de Santillana	Carta consolatoria al conde de Alba	P10
+HSMS-0242	HSMS-0242-0004	Iñigo López de Mendoza, marqués de Santillana	Bías contra Fortuna: Descripción de Bías	P10
+HSMS-0242	HSMS-0242-0005	Iñigo López de Mendoza, marqués de Santillana	Bías contra Fortuna	P10
+HSMS-0242	HSMS-0242-0006	Juan de Andújar	Loores al rey don Alfonso	P10
+HSMS-0242	HSMS-0242-0007	Juan de Mena	Coronación	P10
+HSMS-0242	HSMS-0242-0008	Juan de Mena	Pregunta de Juan de Mena al marqués de Santillana	P10
+HSMS-0242	HSMS-0242-0009	Iñigo López de Mendoza, marqués de Santillana	Respuesta del marqués de Santillana a Juan de Mena	P10
+HSMS-0242	HSMS-0242-0010	Iñigo López de Mendoza, marqués de Santillana	Pregunta del marqués de Santillana a Juan de Mena	P10
+HSMS-0242	HSMS-0242-0011	Juan de Mena	Respuesta de Juan de Mena al marqués de Santillana	P10
+HSMS-0242	HSMS-0242-0012	Juan de Mena	Al rey don Juan	P10
+HSMS-0242	HSMS-0242-0013	Juan de Mena	Al maestre de Santiago y Condestable, don Alvaro de Luna	P10
+HSMS-0242	HSMS-0242-0014	Juan de Mena	A la paz	P10
+HSMS-0242	HSMS-0242-0015	Pedro del Castillo	A Hermosilla	P10
+HSMS-0242	HSMS-0242-0016	Iñigo López de Mendoza, marqués de Santillana	Pregunta del marqués de Santillana a don Enrique de Villena	P10
+HSMS-0242	HSMS-0242-0017	Iñigo López de Mendoza, marqués de Santillana	Doctrinal de privados	P10
+HSMS-0242	HSMS-0242-0018	Diego de Valera	Por qué «Por no tener que librar»	P10
+HSMS-0242	HSMS-0242-0019	Pedro del Castillo	A una mula suya	P10
+HSMS-0242	HSMS-0242-0020	Pedro del Castillo	Respuesta suya que hizo por ella	P10
+HSMS-0242	HSMS-0242-0021	Antón de Montoro	Sobre un caballo que le mataron los moros	P10
+HSMS-0242	HSMS-0242-0022	Antón de Montoro	A don Pedro de Aguilar	P10
+HSMS-0242	HSMS-0242-0023	Pedro Imperial	Pregunta a Alfonso Alvarez de Toledo	P10
+HSMS-0242	HSMS-0242-0024	Alfonso Alvarez de Toledo	Respuesta a Pedro Imperial	P10
+HSMS-0242	HSMS-0242-0025	Iñigo López de Mendoza, marqués de Santillana	Coplas a don Alfonso rey de Portugal	P10
+HSMS-0242	HSMS-0242-0026	Antón de Montoro	Al marqués de Santillana	P10
+HSMS-0242	HSMS-0242-0027	Antón de Montoro	Otras suyas al marqués de Santillana	P10
+HSMS-0242	HSMS-0242-0028	Antón de Montoro	Otra suya a una vecina que bebía muy bien	P10
+HSMS-0242	HSMS-0242-0029	Antón de Montoro	Otra suya a Juan Muñiz	P10
+HSMS-0242	HSMS-0242-0030	Antón de Montoro	Otra a Juan Agraz	P10
+HSMS-0242	HSMS-0242-0031	Antón de Montoro	Otra a don Pedro de Aguilar	P10
+HSMS-0242	HSMS-0242-0032	Antón de Montoro	Coplas al corregidor de Córdoba Gonzalo de Avila	P10
+HSMS-0242	HSMS-0242-0033	Antón de Montoro	Otra suya a un amigo	P10
+HSMS-0242	HSMS-0242-0034	Antón de Montoro	El quejo de la mula de Juan Muñiz	P10
+HSMS-0242	HSMS-0242-0035	Antón de Montoro	Copla a Diego Tañedor	P10
+HSMS-0242	HSMS-0242-0036	Alfonso Alvarez de Villasandino	Decir contra el mundo	P10
+HSMS-0242	HSMS-0242-0037	Pedro del Castillo	Coplas a Cristóbal Bermúdez de Córdoba	P10
+HSMS-0242	HSMS-0242-0038	Cristóbal Bermúdez	Respuesta de Cristóbal Bermúdez	P10
+HSMS-0242	HSMS-0242-0039	Pedro de Ribera	Coplas a la muerte del marqués de Santillana	P10
+HSMS-0242	HSMS-0242-0040	Juan de Valladolid	Coplas al maestre de Santiago y condestable don Alvaro de Luna	P10
+HSMS-0242	HSMS-0242-0041	Antón de Montoro	Coplas a Alfonso de Mesa	P10
+HSMS-0242	HSMS-0242-0042	Diego de León	Testamento	P10
+HSMS-0242	HSMS-0242-0043	Fernán Pérez de Guzmán, señor de Batres	Loores de los claros varones	P10
+HSMS-0242	HSMS-0242-0044	Diego de Valera	Tratado de las armas - Tratado de los retos y desafíos	P10
+HSMS-0243	HSMS-0243-0001	Juan Álvarez de Salamiellas	Libro de menescalía y de albeitería y física de las bestias	MEN
+HSMS-0244	HSMS-0244-0001	Basilius Caesariensis, arzobispo de Caesarea	De la reformación de la ánima	BRA
+HSMS-0244	HSMS-0244-0002	Platón	Axioco	AXI
+HSMS-0245	HSMS-0245-0001	Plutarchus	Vidas semblantes II	PL2
+HSMS-0246	HSMS-0246-0001	Plutarchus	Vidas semblantes III	PL3
+HSMS-0247	HSMS-0247-0001	Fernando de Rojas	Comedia de Calisto y Melibea	C03
+HSMS-0248	HSMS-0248-0001	Juan Alfonso de Baena	Dedicatoria	BAE
+HSMS-0248	HSMS-0248-0002	Juan Alfonso de Baena	Prologus Baenensis	BAE
+HSMS-0248	HSMS-0248-0003	Juan Alfonso de Baena	Tabla de los decidores que están en este libro	BAE
+HSMS-0248	HSMS-0248-0004	Alfonso Alvarez de Villasandino	Generosa muy hermosa	BAE
+HSMS-0248	HSMS-0248-0005	Alfonso Alvarez de Villasandino	Virgen digna de alabanza	BAE
+HSMS-0248	HSMS-0248-0006	Alfonso Alvarez de Villasandino	La novela esperanza	BAE
+HSMS-0248	HSMS-0248-0007	Alfonso Alvarez de Villasandino	Hablen poetas de aquí adelante	BAE
+HSMS-0248	HSMS-0248-0008	Alfonso Alvarez de Villasandino	Mayor gozo aventajado	BAE
+HSMS-0248	HSMS-0248-0009	Alfonso Alvarez de Villasandino	Amigos tal cuita mortal	BAE
+HSMS-0248	HSMS-0248-0010	Alfonso Alvarez de Villasandino	...de lo cual será pasante	BAE
+HSMS-0248	HSMS-0248-0011	Alfonso Alvarez de Villasandino	Desque vi vuestra color	BAE
+HSMS-0248	HSMS-0248-0012	Alfonso Alvarez de Villasandino	Señora flor de azucena	BAE
+HSMS-0248	HSMS-0248-0013	Alfonso Alvarez de Villasandino	Cuando yo vos vi doncella	BAE
+HSMS-0248	HSMS-0248-0014	Alfonso Alvarez de Villasandino	La que sienpre obedecí	BAE
+HSMS-0248	HSMS-0248-0015	Alfonso Alvarez de Villasandino	Entre Doiro y Miño estando	BAE
+HSMS-0248	HSMS-0248-0016	Alfonso Alvarez de Villasandino	Aprés de Guadalquivir	BAE
+HSMS-0248	HSMS-0248-0017	Alfonso Alvarez de Villasandino	Pois me non val servir nin al	BAE
+HSMS-0248	HSMS-0248-0018	Alfonso Alvarez de Villasandino	Desque de vos me partí	BAE
+HSMS-0248	HSMS-0248-0019	Alfonso Alvarez de Villasandino	Ben aya miña ventura	BAE
+HSMS-0248	HSMS-0248-0020	Alfonso Alvarez de Villasandino	Acabada fermosura	BAE
+HSMS-0248	HSMS-0248-0021	Alfonso Alvarez de Villasandino	As doncellas den le onor	BAE
+HSMS-0248	HSMS-0248-0022	Alfonso Alvarez de Villasandino	Crueldad y trocamento	BAE
+HSMS-0248	HSMS-0248-0023	Alfonso Alvarez de Villasandino	Tempo ha que muito afané	BAE
+HSMS-0248	HSMS-0248-0024	Alfonso Alvarez de Villasandino	Ben aya miña ventura	BAE
+HSMS-0248	HSMS-0248-0025	Alfonso Alvarez de Villasandino	Ahora me desespero	BAE
+HSMS-0248	HSMS-0248-0026	Alfonso Alvarez de Villasandino	Triste ando de convento	BAE
+HSMS-0248	HSMS-0248-0027	Alfonso Alvarez de Villasandino	Sin fallía	BAE
+HSMS-0248	HSMS-0248-0028	Alfonso Alvarez de Villasandino	Viva siempre ensalzado	BAE
+HSMS-0248	HSMS-0248-0029	Alfonso Alvarez de Villasandino	Ay qué mal aconsejado	BAE
+HSMS-0248	HSMS-0248-0030	Alfonso Alvarez de Villasandino	Triste soy por la partida	BAE
+HSMS-0248	HSMS-0248-0031	Alfonso Alvarez de Villasandino	Pois me non val	BAE
+HSMS-0248	HSMS-0248-0032	Alfonso Alvarez de Villasandino	Fuente de gran maravilla	BAE
+HSMS-0248	HSMS-0248-0033	Alfonso Alvarez de Villasandino	Hércules que edificó	BAE
+HSMS-0248	HSMS-0248-0034	Alfonso Alvarez de Villasandino	De gran tiempo hasta ahora	BAE
+HSMS-0248	HSMS-0248-0035	Alfonso Alvarez de Villasandino	Linda sin conparación	BAE
+HSMS-0248	HSMS-0248-0036	Alfonso Alvarez de Villasandino	Quien de linda se enamora	BAE
+HSMS-0248	HSMS-0248-0037	Alfonso Alvarez de Villasandino	Hasta aquí pasé fortuna	BAE
+HSMS-0248	HSMS-0248-0038	Alfonso Alvarez de Villasandino	Loado seas amor	BAE
+HSMS-0248	HSMS-0248-0039	Alfonso Alvarez de Villasandino	La noche tercera de la redención	BAE
+HSMS-0248	HSMS-0248-0040	Fray Diego de Valencia	Estando pensando en una visión	BAE
+HSMS-0248	HSMS-0248-0041	Pedro Vélez de Guevara	La razón muy justa me fuerza y requiere	BAE
+HSMS-0248	HSMS-0248-0042	Juan Alfonso de Baena	El sol inocente con mucho quebranto	BAE
+HSMS-0248	HSMS-0248-0043	Fray Miguel de la Orden de San Jerónimo	Al gran padre santo y a los cardenales	BAE
+HSMS-0248	HSMS-0248-0044	Alfonso Alvarez de Villasandino	Muy poca fianza y menos firmeza	BAE
+HSMS-0248	HSMS-0248-0045	desconocido	Después el mundo juntado	BAE
+HSMS-0248	HSMS-0248-0046	Garci Fernández de Gerena	Por una floresta extraña	BAE
+HSMS-0248	HSMS-0248-0047	Alfonso Alvarez de Villasandino	Por una floresta escura	BAE
+HSMS-0248	HSMS-0248-0048	Alfonso Alvarez de Villasandino	En muy esquivas montañas	BAE
+HSMS-0248	HSMS-0248-0049	Alfonso Alvarez de Villasandino	Amoroso riso angelical	BAE
+HSMS-0248	HSMS-0248-0050	Alfonso Alvarez de Villasandino	Viso enamoroso	BAE
+HSMS-0248	HSMS-0248-0051	Alfonso Alvarez de Villasandino	En muy esquivas montañas	BAE
+HSMS-0248	HSMS-0248-0052	Alfonso Alvarez de Villasandino	De gran cuita sufridor	BAE
+HSMS-0248	HSMS-0248-0053	Alfonso Alvarez de Villasandino	Por amores de una estrella	BAE
+HSMS-0248	HSMS-0248-0054	Alfonso Alvarez de Villasandino	Deseoso con deseo	BAE
+HSMS-0248	HSMS-0248-0055	Alfonso Alvarez de Villasandino	En amor fueron criadas	BAE
+HSMS-0248	HSMS-0248-0056	Alfonso Alvarez de Villasandino	Amor pues que me libraste	BAE
+HSMS-0248	HSMS-0248-0057	Alfonso Alvarez de Villasandino	Linda desque bien miré	BAE
+HSMS-0248	HSMS-0248-0058	Alfonso Alvarez de Villasandino	Vivo ledo con razón	BAE
+HSMS-0248	HSMS-0248-0059	Alfonso Alvarez de Villasandino	Mi nombre fue don enrrique	BAE
+HSMS-0248	HSMS-0248-0060	Alfonso Alvarez de Villasandino	Reina doña Juana, atal fue mi nombre	BAE
+HSMS-0248	HSMS-0248-0061	Alfonso Alvarez de Villasandino	Aquí yace un rey muy afortunado	BAE
+HSMS-0248	HSMS-0248-0062	Alfonso Alvarez de Villasandino	Señor no puedo hallar	BAE
+HSMS-0248	HSMS-0248-0063	Alfonso Alvarez de Villasandino	Aquí yace doña Leonor	BAE
+HSMS-0248	HSMS-0248-0064	Alfonso Alvarez de Villasandino	Noble vista angelical	BAE
+HSMS-0248	HSMS-0248-0065	Alfonso Alvarez de Villasandino	Grant espanto es la fortuna	BAE
+HSMS-0248	HSMS-0248-0066	Alfonso Alvarez de Villasandino	Noble rey, yo adorando	BAE
+HSMS-0248	HSMS-0248-0067	Alfonso Alvarez de Villasandino	Señor, pues me desamparan	BAE
+HSMS-0248	HSMS-0248-0068	Alfonso Alvarez de Villasandino	Ay del rey, ay de justicia	BAE
+HSMS-0248	HSMS-0248-0069	Alfonso Alvarez de Villasandino	El muy poderoso rey de Castilla	BAE
+HSMS-0248	HSMS-0248-0070	Alfonso Alvarez de Villasandino	Poderosa, ensalzada	BAE
+HSMS-0248	HSMS-0248-0071	Alfonso Alvarez de Villasandino	Poderoso, ensalzado	BAE
+HSMS-0248	HSMS-0248-0072	Alfonso Alvarez de Villasandino	Príncipe muy esforzado	BAE
+HSMS-0248	HSMS-0248-0073	Alfonso Alvarez de Villasandino	De los buenos el mejor	BAE
+HSMS-0248	HSMS-0248-0074	Fernán Manuel de Lando	Lindo poeta honorable	BAE
+HSMS-0248	HSMS-0248-0075	Alfonso Alvarez de Villasandino	Muy excelente persona	BAE
+HSMS-0248	HSMS-0248-0076	Alfonso Alvarez de Villasandino	Noble infante don Juan	BAE
+HSMS-0248	HSMS-0248-0077	Alfonso Alvarez de Villasandino	Noble infante de Aragón	BAE
+HSMS-0248	HSMS-0248-0078	Alfonso Alvarez de Villasandino	Ruy lopez quienquier lo oiga	BAE
+HSMS-0248	HSMS-0248-0079	Alfonso Alvarez de Villasandino	Pues no hay quien por mí hable	BAE
+HSMS-0248	HSMS-0248-0080	Alfonso Alvarez de Villasandino	Doled vos de mí, señor Condestable	BAE
+HSMS-0248	HSMS-0248-0081	Alfonso Alvarez de Villasandino	Alfonso, no curés, pues es reparable	BAE
+HSMS-0248	HSMS-0248-0082	Alfonso Alvarez de Villasandino	El gerifalte mudado	BAE
+HSMS-0248	HSMS-0248-0083	Alfonso Alvarez de Villasandino	Quién es este quien pregunta	BAE
+HSMS-0248	HSMS-0248-0084	Alfonso Alvarez de Villasandino	Señor, esta mula parda	BAE
+HSMS-0248	HSMS-0248-0085	Alfonso Alvarez de Villasandino	Notable señora, a vos me querello	BAE
+HSMS-0248	HSMS-0248-0086	Alfonso Alvarez de Villasandino	Señora noble loada	BAE
+HSMS-0248	HSMS-0248-0087	Alfonso Alvarez de Villasandino	A mi bien me place, por que se estienda	BAE
+HSMS-0248	HSMS-0248-0088	Juan Alfonso de Baena	Según que fyngís so vuestra encomienda	BAE
+HSMS-0248	HSMS-0248-0089	Fray Pedro de Colunga	Señor Alfonso Alvarez, gran sabio perfecto	BAE
+HSMS-0248	HSMS-0248-0090	Alfonso Alvarez de Villasandino	Fray Pedro, señor, a aqueste respeto	BAE
+HSMS-0248	HSMS-0248-0091	Bachiller y maestro en artes de Salamanca	No tengo que siente la naturaleza	BAE
+HSMS-0248	HSMS-0248-0092	Alfonso Alvarez de Villasandino	Cuando bien contenplo la mi flaqueza	BAE
+HSMS-0248	HSMS-0248-0093	Bachiller y maestro en artes de Salamanca	Maestro, yo hallo por cierta pesquisa	BAE
+HSMS-0248	HSMS-0248-0094	Alfonso Alvarez de Villasandino	Todos los discretos perder deben risa	BAE
+HSMS-0248	HSMS-0248-0095	Bachiller y maestro en artes de Salamanca	Señor no tomedes ennojo ni saña	BAE
+HSMS-0248	HSMS-0248-0096	Alfonso Alvarez de Villasandino	No siento tal lego, amigo, en España	BAE
+HSMS-0248	HSMS-0248-0097	Bachiller y maestro en artes de Salamanca	O criaturas tan organizadas	BAE
+HSMS-0248	HSMS-0248-0098	Alfonso Alvarez de Villasandino	Amigo Maestro, ya otras vegadas	BAE
+HSMS-0248	HSMS-0248-0099	Bachiller y maestro en artes de Salamanca	Gracias y mercedes sean otorgadas	BAE
+HSMS-0248	HSMS-0248-0100	Alfonso Alvarez de Villasandino	Las gracias complidas a vos sean dadas	BAE
+HSMS-0248	HSMS-0248-0101	Bachiller y maestro en artes de Salamanca	Señor Alfonso Alvarez, que deus vos manteña	BAE
+HSMS-0248	HSMS-0248-0102	Alfonso Alvarez de Villasandino	Amigo, señor, franqueza desdeña	BAE
+HSMS-0248	HSMS-0248-0103	Alfonso Alvarez de Villasandino	Pues de cada día nacen	BAE
+HSMS-0248	HSMS-0248-0104	Alfonso Alvarez de Villasandino	Amigos, ya veo acercarse la fin	BAE
+HSMS-0248	HSMS-0248-0105	Alfonso Alvarez de Villasandino	Señores amigos, sabed que Aquiles	BAE
+HSMS-0248	HSMS-0248-0106	Alfonso Alvarez de Villasandino	De Milán, con gran afán	BAE
+HSMS-0248	HSMS-0248-0107	Alfonso Alvarez de Villasandino	Catalina, no es fina	BAE
+HSMS-0248	HSMS-0248-0108	Pedro Morrera	Capellina de resina	BAE
+HSMS-0248	HSMS-0248-0109	Alfonso Alvarez de Villasandino	Señor Pero López, vengo muy ardid	BAE
+HSMS-0248	HSMS-0248-0110	Alfonso Alvarez de Villasandino	Señor Juan Furtado, yo soy quebrantado	BAE
+HSMS-0248	HSMS-0248-0111	Alfonso Alvarez de Villasandino	Señora, pues que no puedo	BAE
+HSMS-0248	HSMS-0248-0112	Francisco de Baena	Señor, más flojo que bledo	BAE
+HSMS-0248	HSMS-0248-0113	Alfonso Alvarez de Villasandino	No será de los de Buedo	BAE
+HSMS-0248	HSMS-0248-0114	Alfonso Alvarez de Villasandino	García, amigo, ninguno te espante	BAE
+HSMS-0248	HSMS-0248-0115	Alfonso Alvarez de Villasandino	No muy bien encabellado	BAE
+HSMS-0248	HSMS-0248-0116	Pedro Carrillo	Puesto que fuese quemado	BAE
+HSMS-0248	HSMS-0248-0117	Alfonso Alvarez de Villasandino	Tanto tiempo he esperado	BAE
+HSMS-0248	HSMS-0248-0118	Alvaro de Cañizares	Visto el caso apurado	BAE
+HSMS-0248	HSMS-0248-0119	Alfonso Alvarez de Villasandino	Mi señor adelantado	BAE
+HSMS-0248	HSMS-0248-0120	Fernán Pérez de Guzmán, señor de Batres	Mi amigo despossado	BAE
+HSMS-0248	HSMS-0248-0121	Alfonso Alvarez de Villasandino	Mi señor adelantado	BAE
+HSMS-0248	HSMS-0248-0122	Alfonso Alvarez de Villasandino	El sol y la luna esclarezcan su luz	BAE
+HSMS-0248	HSMS-0248-0123	Alfonso Alvarez de Villasandino	Lo blanco es tornado color de axenuz	BAE
+HSMS-0248	HSMS-0248-0124	Fray Lope del Monte	El sol de justicia por su providencia	BAE
+HSMS-0248	HSMS-0248-0125	Fray Diego de Valencia	Vuelta es la rueda que andaba de suso	BAE
+HSMS-0248	HSMS-0248-0126	Fernán Pérez de Guzmán, señor de Batres	No me contento de vuelta de anoria	BAE
+HSMS-0248	HSMS-0248-0127	Alfonso Alvarez de Villasandino	No receledes la tal dilatoria	BAE
+HSMS-0248	HSMS-0248-0128	Alfonso Alvarez de Villasandino	Amigo, señor,  no os encubrades	BAE
+HSMS-0248	HSMS-0248-0129	Alfonso Alvarez de Villasandino	A esta pregunta que me preguntades	BAE
+HSMS-0248	HSMS-0248-0130	Alfonso Sánchez de Jaén	Pena le pone la setena Partida	BAE
+HSMS-0248	HSMS-0248-0131	Alfonso Alvarez de Villasandino	Perlado que afana por ser omicida	BAE
+HSMS-0248	HSMS-0248-0132	Alfonso Sánchez de Jaén	Pues que tenedes el alma perdida	BAE
+HSMS-0248	HSMS-0248-0133	Alfonso Alvarez de Villasandino	Loco vacío, persona corrida	BAE
+HSMS-0248	HSMS-0248-0134	Alfonso Sánchez de Jaén	La mi ignorancia no fue movida	BAE
+HSMS-0248	HSMS-0248-0135	Alfonso Alvarez de Villasandino	Amigo, a las veces cuando hombre non cuda	BAE
+HSMS-0248	HSMS-0248-0136	Alfonso Sánchez de Jaén	A esto, amigo, os hago pescuda	BAE
+HSMS-0248	HSMS-0248-0137	Alfonso Alvarez de Villasandino	Cualquiera persona que sea sesuda	BAE
+HSMS-0248	HSMS-0248-0138	Alfonso Sánchez de Jaén	Señor, no entiendo vuestra obra menuda	BAE
+HSMS-0248	HSMS-0248-0139	Alfonso Alvarez de Villasandino	Hermanas somos llamadas	BAE
+HSMS-0248	HSMS-0248-0140	Alfonso Alvarez de Villasandino	En el monte fui criada	BAE
+HSMS-0248	HSMS-0248-0141	Alfonso Alvarez de Villasandino	Nunca ceso noche y día	BAE
+HSMS-0248	HSMS-0248-0142	Alfonso Alvarez de Villasandino	Andando cuidando en meu ben cuidé	BAE
+HSMS-0248	HSMS-0248-0143	Fray Pedro de Colunga	Poeta excelente, profundo, poético	BAE
+HSMS-0248	HSMS-0248-0144	Alfonso Alvarez de Villasandino	Filósofo firme y gran metafísico	BAE
+HSMS-0248	HSMS-0248-0145	Fray Pedro de Colunga	Replicación	BAE
+HSMS-0248	HSMS-0248-0146	Alfonso Alvarez de Villasandino	Qué decía este guerrero	BAE
+HSMS-0248	HSMS-0248-0147	Alfonso Alvarez de Villasandino	Pues soy del amor privado	BAE
+HSMS-0248	HSMS-0248-0148	Alfonso Alvarez de Villasandino	Pues no tengo qué hacer	BAE
+HSMS-0248	HSMS-0248-0149	Alfonso Alvarez de Villasandino	Alfonso, capón corrido	BAE
+HSMS-0248	HSMS-0248-0150	Alfonso Alvarez de Villasandino	Amigos, cuantos ovistes	BAE
+HSMS-0248	HSMS-0248-0151	Alfonso Alvarez de Villasandino	Conselladme ora, amigo	BAE
+HSMS-0248	HSMS-0248-0152	Alfonso Alvarez de Villasandino	Cuitado, maguer porfío	BAE
+HSMS-0248	HSMS-0248-0153	Alfonso Alvarez de Villasandino	Oídme, varones, qué cuita y qué mal	BAE
+HSMS-0248	HSMS-0248-0154	Alfonso Alvarez de Villasandino	Amor, para siempre te quiero loar	BAE
+HSMS-0248	HSMS-0248-0155	Alfonso Alvarez de Villasandino	Amor, pois que veo os boos fugir	BAE
+HSMS-0248	HSMS-0248-0156	Alfonso Alvarez de Villasandino	Señor Juan Furtado	BAE
+HSMS-0248	HSMS-0248-0157	Alfonso Alvarez de Villasandino	Ocho letras muy preciadas	BAE
+HSMS-0248	HSMS-0248-0158	Alfonso Alvarez de Villasandino	Señor Tello de Guzmán	BAE
+HSMS-0248	HSMS-0248-0159	Alfonso Alvarez de Villasandino	García Alvarez de Viana	BAE
+HSMS-0248	HSMS-0248-0160	Alfonso Alvarez de Villasandino	Muy noble señor honrado	BAE
+HSMS-0248	HSMS-0248-0161	Alfonso Alvarez de Villasandino	Primado de las Españas	BAE
+HSMS-0248	HSMS-0248-0162	Pedro de Luna, arzobispo	Bestias son de las montañas	BAE
+HSMS-0248	HSMS-0248-0163	Alfonso Alvarez de Villasandino	A vos, poderoso señor, sin infinta	BAE
+HSMS-0248	HSMS-0248-0164	Alfonso Alvarez de Villasandino	De los perlados perlado	BAE
+HSMS-0248	HSMS-0248-0165	Alfonso Alvarez de Villasandino	Muy discreto, muy loado	BAE
+HSMS-0248	HSMS-0248-0166	Alfonso Alvarez de Villasandino	Entendí vuestro deitado	BAE
+HSMS-0248	HSMS-0248-0167	Alfonso Alvarez de Villasandino	Arca de mucha ciencia	BAE
+HSMS-0248	HSMS-0248-0168	Alfonso Alvarez de Villasandino	Muy excelente perlado	BAE
+HSMS-0248	HSMS-0248-0169	Juan Alfonso de Baena	Poeta muy esmerado	BAE
+HSMS-0248	HSMS-0248-0170	Alfonso Alvarez de Villasandino	A quen ajuda o rey ensalçado	BAE
+HSMS-0248	HSMS-0248-0171	Alfonso Alvarez de Villasandino	Mi señor arcediano	BAE
+HSMS-0248	HSMS-0248-0172	Gutierre de Toledo, arcediano	Quien me paga lo que afano	BAE
+HSMS-0248	HSMS-0248-0173	Alfonso Alvarez de Villasandino	Mucho más que arcediano	BAE
+HSMS-0248	HSMS-0248-0174	Alfonso Alvarez de Villasandino	Linda muy ennoblecida	BAE
+HSMS-0248	HSMS-0248-0175	Alfonso Alvarez de Villasandino	Señor de Valdecorneja	BAE
+HSMS-0248	HSMS-0248-0176	Alfonso Alvarez de Villasandino	Señor y señora, personas leales	BAE
+HSMS-0248	HSMS-0248-0177	Alfonso Alvarez de Villasandino	Señor y señora, las brevas melares	BAE
+HSMS-0248	HSMS-0248-0178	Alfonso Alvarez de Villasandino	Señor y señora, pues van madurando	BAE
+HSMS-0248	HSMS-0248-0179	Alfonso Alvarez de Villasandino	Florezcan estas higueras	BAE
+HSMS-0248	HSMS-0248-0180	Alfonso Alvarez de Villasandino	Ya dejemos la materia	BAE
+HSMS-0248	HSMS-0248-0181	Alfonso Alvarez de Villasandino	Madurando van los higos	BAE
+HSMS-0248	HSMS-0248-0182	Alfonso Alvarez de Villasandino	Señora, vuestra salud	BAE
+HSMS-0248	HSMS-0248-0183	Alfonso Alvarez de Villasandino	Pues ya no hallo qué diga	BAE
+HSMS-0248	HSMS-0248-0184	Alfonso Alvarez de Villasandino	Señora doña Constanza	BAE
+HSMS-0248	HSMS-0248-0185	Alfonso Alvarez de Villasandino	Alvaro señor, yo envío	BAE
+HSMS-0248	HSMS-0248-0186	Alfonso Alvarez de Villasandino	Alvaro señor, sabed	BAE
+HSMS-0248	HSMS-0248-0187	Alfonso Alvarez de Villasandino	Alvaro, señor lozano	BAE
+HSMS-0248	HSMS-0248-0188	Juan Alfonso de Baena	Gran poeta, viejo cano	BAE
+HSMS-0248	HSMS-0248-0189	Alfonso Alvarez de Villasandino	Señor, no os enojedes	BAE
+HSMS-0248	HSMS-0248-0190	Alfonso Alvarez de Villasandino	Alvaro señor, señor	BAE
+HSMS-0248	HSMS-0248-0191	Alfonso Alvarez de Villasandino	Alvaro, señor bendito	BAE
+HSMS-0248	HSMS-0248-0192	Alfonso Alvarez de Villasandino	Davihuelo, que me quito	BAE
+HSMS-0248	HSMS-0248-0193	Alfonso Alvarez de Villasandino	Honrador y muy honrado	BAE
+HSMS-0248	HSMS-0248-0194	Alfonso Alvarez de Villasandino	Alvaro señor, yo escribo	BAE
+HSMS-0248	HSMS-0248-0195	Alfonso Alvarez de Villasandino	No guardando maestría	BAE
+HSMS-0248	HSMS-0248-0196	Alfonso Alvarez de Villasandino	Alvaro señor, yo arguyo	BAE
+HSMS-0248	HSMS-0248-0197	Alfonso Alvarez de Villasandino	Alvaro señor, no hallo	BAE
+HSMS-0248	HSMS-0248-0198	Alfonso Alvarez de Villasandino	Alvaro, señor leal	BAE
+HSMS-0248	HSMS-0248-0199	Alfonso Alvarez de Villasandino	Alvaro señor, caudillo	BAE
+HSMS-0248	HSMS-0248-0200	Alfonso Alvarez de Villasandino	Alvaro señor, la glosa	BAE
+HSMS-0248	HSMS-0248-0201	Alfonso Alvarez de Villasandino	Alvaro señor, mención	BAE
+HSMS-0248	HSMS-0248-0202	Alfonso Alvarez de Villasandino	Alvaro señor, no vistes	BAE
+HSMS-0248	HSMS-0248-0203	Alfonso Alvarez de Villasandino	Señor Alvaro, perdón	BAE
+HSMS-0248	HSMS-0248-0204	Alfonso Alvarez de Villasandino	Gentil de gran corazón	BAE
+HSMS-0248	HSMS-0248-0205	Alfonso Alvarez de Villasandino	Alvaro señor, tomad	BAE
+HSMS-0248	HSMS-0248-0206	Alfonso Alvarez de Villasandino	Alvaro, señor famoso	BAE
+HSMS-0248	HSMS-0248-0207	Alfonso Alvarez de Villasandino	Salga el león que estaba encogido	BAE
+HSMS-0248	HSMS-0248-0208	Alfonso Alvarez de Villasandino	Alto rey, al mariscal	BAE
+HSMS-0248	HSMS-0248-0209	Alfonso Alvarez de Villasandino	De este mundo el mayor	BAE
+HSMS-0248	HSMS-0248-0210	Alfonso Alvarez de Villasandino	Habiendo gran queja de vuestros porteros	BAE
+HSMS-0248	HSMS-0248-0211	Alfonso Alvarez de Villasandino	Algunos profazarán	BAE
+HSMS-0248	HSMS-0248-0212	Alfonso Alvarez de Villasandino	Vengo de luengo camino	BAE
+HSMS-0248	HSMS-0248-0213	Alfonso Alvarez de Villasandino	Todos debemos temer	BAE
+HSMS-0248	HSMS-0248-0214	Alfonso Alvarez de Villasandino	A quien deben responder	BAE
+HSMS-0248	HSMS-0248-0215	Alfonso Alvarez de Villasandino	O rey alto y poderoso	BAE
+HSMS-0248	HSMS-0248-0216	Alfonso Alvarez de Villasandino	Muy alto rey, hasta cuándo	BAE
+HSMS-0248	HSMS-0248-0217	Alfonso Alvarez de Villasandino	Muy poderoso varón	BAE
+HSMS-0248	HSMS-0248-0218	Alfonso Alvarez de Villasandino	Príncipe muy acabado	BAE
+HSMS-0248	HSMS-0248-0219	Alfonso Alvarez de Villasandino	Lindo rey, aquí se acaban	BAE
+HSMS-0248	HSMS-0248-0220	Alfonso Alvarez de Villasandino	Pues me distes por tutor	BAE
+HSMS-0248	HSMS-0248-0221	Alfonso Alvarez de Villasandino	Señor, vengo a repetir	BAE
+HSMS-0248	HSMS-0248-0222	Alfonso Alvarez de Villasandino	Hoy somos, no somos cras	BAE
+HSMS-0248	HSMS-0248-0223	Alfonso Alvarez de Villasandino	Dadme, señor, aguinaldo	BAE
+HSMS-0248	HSMS-0248-0224	Alfonso Alvarez de Villasandino	Mal oigo y bien no veo	BAE
+HSMS-0248	HSMS-0248-0225	Alfonso Alvarez de Villasandino	No te esquives, hombre humano	BAE
+HSMS-0248	HSMS-0248-0226	Alfonso Alvarez de Villasandino	Guárdense, guarden los trabucadores	BAE
+HSMS-0248	HSMS-0248-0227	Alfonso Alvarez de Villasandino	Señores, para el camino	BAE
+HSMS-0248	HSMS-0248-0228	Alfonso Alvarez de Villasandino	Alto rey esclarecido	BAE
+HSMS-0248	HSMS-0248-0229	Alfonso Alvarez de Villasandino	Lindo rey, mi aguinaldo	BAE
+HSMS-0248	HSMS-0248-0230	Alfonso Alvarez de Villasandino	En todo el mundo nombrado	BAE
+HSMS-0248	HSMS-0248-0231	Alfonso Alvarez de Villasandino	Noble rey, tres peticiones	BAE
+HSMS-0248	HSMS-0248-0232	Alfonso Alvarez de Villasandino	Rey de gran magnificencia	BAE
+HSMS-0248	HSMS-0248-0233	Alfonso Alvarez de Villasandino	A quién me querellaré	BAE
+HSMS-0248	HSMS-0248-0234	Francisco Imperial	En dos setecientos y más dos y tres	BAE
+HSMS-0248	HSMS-0248-0235	Fray Diego de Valencia	En son de figura decir lo que es	BAE
+HSMS-0248	HSMS-0248-0236	Fray Bartolomé García de Córdoba	Por muy gran virtud fue establecido	BAE
+HSMS-0248	HSMS-0248-0237	desconocido	Primogénito es nacido	BAE
+HSMS-0248	HSMS-0248-0238	Mosé, cirujano de Enrique III	Una estrella es nacida	BAE
+HSMS-0248	HSMS-0248-0239	Alfonso Alvarez de Villasandino	Salga el león que estaba encogido	BAE
+HSMS-0248	HSMS-0248-0240	Francisco Imperial	No fue por cierto mi carrera vana	BAE
+HSMS-0248	HSMS-0248-0241	Fernán Pérez de Guzmán, señor de Batres	A las veces pierde y cuida que gana	BAE
+HSMS-0248	HSMS-0248-0242	Francisco Imperial	Voluntad sin orden fue y no sana	BAE
+HSMS-0248	HSMS-0248-0243	Diego Martínez de Medina	Muy imperial y de gran ufana	BAE
+HSMS-0248	HSMS-0248-0244	Francisco Imperial	Ante la muy alta corte	BAE
+HSMS-0248	HSMS-0248-0245	Diego Martínez de Medina	Pues la gloria mundana	BAE
+HSMS-0248	HSMS-0248-0246	Alfonso Vidal	En un pleito que es pendiente	BAE
+HSMS-0248	HSMS-0248-0247	Francisco Imperial	Cautiva, muy triste y desventurada	BAE
+HSMS-0248	HSMS-0248-0248	Francisco Imperial	El dios de amor, el su alto imperio	BAE
+HSMS-0248	HSMS-0248-0249	Francisco Imperial	Enviaste mandar que os ver quisiese	BAE
+HSMS-0248	HSMS-0248-0250	Francisco Imperial	Gran sosiego y mansedumbre	BAE
+HSMS-0248	HSMS-0248-0251	Francisco Imperial	Abela ciudad de gran hermosura	BAE
+HSMS-0248	HSMS-0248-0252	Francisco Imperial	En un hermoso vergel	BAE
+HSMS-0248	HSMS-0248-0253	Francisco Imperial	Yo me soy uno que vivo	BAE
+HSMS-0248	HSMS-0248-0254	Alfonso Alvarez de Villasandino	Yo no leo bien ni escribo	BAE
+HSMS-0248	HSMS-0248-0255	Francisco Imperial	O fortuna, cedo prive	BAE
+HSMS-0248	HSMS-0248-0256	Fray Alfonso de la Monja	En ditado apuesto, muy imperial	BAE
+HSMS-0248	HSMS-0248-0257	Francisco Imperial	Señor, maestro honrado	BAE
+HSMS-0248	HSMS-0248-0258	Francisco Imperial	Por Guadalquivir arribando	BAE
+HSMS-0248	HSMS-0248-0259	Francisco Imperial	En muchos poetas leí	BAE
+HSMS-0248	HSMS-0248-0260	Francisco Imperial	Decir a las siete virtudes: El tiempo perder pesa a quien más sabe	BAE
+HSMS-0248	HSMS-0248-0261	Pedro González de Mendoza	Ay, señora muy complida	BAE
+HSMS-0248	HSMS-0248-0262	Pedro González de Mendoza	Por deus señora, no me matedes	BAE
+HSMS-0248	HSMS-0248-0263	Pedro González de Mendoza	Pero te sirvo sin arte	BAE
+HSMS-0248	HSMS-0248-0264	Pedro González de Mendoza	Menga, dame el tu acorro	BAE
+HSMS-0248	HSMS-0248-0265	Fernán Manuel de Lando	Señor, si la vuestra vida	BAE
+HSMS-0248	HSMS-0248-0266	Alfonso Alvarez de Villasandino	Vuestra razón infingida	BAE
+HSMS-0248	HSMS-0248-0267	Alfonso Alvarez de Villasandino	Ferrant Manuel, amigo y señor	BAE
+HSMS-0248	HSMS-0248-0268	Alfonso Alvarez de Villasandino	Señor Alvaro de Luna	BAE
+HSMS-0248	HSMS-0248-0269	Fernán Manuel de Lando	Alfonso Alvarez, amigo	BAE
+HSMS-0248	HSMS-0248-0270	Alfonso Alvarez de Villasandino	Ferrant Manuel, castigo	BAE
+HSMS-0248	HSMS-0248-0271	Alfonso Alvarez de Villasandino	Ferrant Manuel, sin ira y sin saña	BAE
+HSMS-0248	HSMS-0248-0272	Fernán Manuel de Lando	En coplas llenas de azogue	BAE
+HSMS-0248	HSMS-0248-0273	Juan Alfonso de Baena	Señor, pocas noches yogue	BAE
+HSMS-0248	HSMS-0248-0274	Fernán Manuel de Lando	Señor Johan Alfonso, muy mucho me pesa	BAE
+HSMS-0248	HSMS-0248-0275	Fernán Manuel de Lando	Johan Alfonso, alzad la cara	BAE
+HSMS-0248	HSMS-0248-0276	Fernán Manuel de Lando	Amigo señor, que Dios vuestra vida	BAE
+HSMS-0248	HSMS-0248-0277	Juan Alfonso de Baena	Lindo hidalgo, leí la seguida	BAE
+HSMS-0248	HSMS-0248-0278	Juan Alfonso de Baena	Gentil, deleitoso, hidalgo cortés	BAE
+HSMS-0248	HSMS-0248-0279	Fernán Manuel de Lando	Por muchos loores, señor, que me des	BAE
+HSMS-0248	HSMS-0248-0280	Fernán Manuel de Lando	A todos los sabios poetas seglares	BAE
+HSMS-0248	HSMS-0248-0281	Fernán Manuel de Lando	En rica muda de cera	BAE
+HSMS-0248	HSMS-0248-0282	Alfonso de Moraña	En la muy alta cadera	BAE
+HSMS-0248	HSMS-0248-0283	Fernán Manuel de Lando	Señor, mucho andades fuera	BAE
+HSMS-0248	HSMS-0248-0284	Fernán Manuel de Lando	Tomando de vos como de maestro	BAE
+HSMS-0248	HSMS-0248-0285	Fray Lope del Monte	Loando al Señor, redemidor vuestro	BAE
+HSMS-0248	HSMS-0248-0286	Fernán Manuel de Lando	Mucho sé menos de cuanto demuestro	BAE
+HSMS-0248	HSMS-0248-0287	Fernán Manuel de Lando	Discreto hidalgo enviso	BAE
+HSMS-0248	HSMS-0248-0288	Alvaro de Cañizares	Respóndovos emproviso	BAE
+HSMS-0248	HSMS-0248-0289	Fernán Manuel de Lando	Pues que fortuna su rrayos inflama	BAE
+HSMS-0248	HSMS-0248-0290	Fernán Manuel de Lando	Cesa Fortuna, cesa tu rueda	BAE
+HSMS-0248	HSMS-0248-0291	Fernán Manuel de Lando	Excelente y sabio digno	BAE
+HSMS-0248	HSMS-0248-0292	Fernán Manuel de Lando	Mucho se enfinge, mas no me contenta	BAE
+HSMS-0248	HSMS-0248-0293	Fernán Manuel de Lando	Maestro excelente, sutil graduado	BAE
+HSMS-0248	HSMS-0248-0294	Fray Alfonso de la Monja	Señor y amigo, caballero honrado	BAE
+HSMS-0248	HSMS-0248-0295	Fernán Manuel de Lando	Maestro señor, por vuestra bondad	BAE
+HSMS-0248	HSMS-0248-0296	Fernán Manuel de Lando	Dijiste amigo, que os preguntase	BAE
+HSMS-0248	HSMS-0248-0297	Fernán Manuel de Lando	Filósofo palanciano	BAE
+HSMS-0248	HSMS-0248-0298	Fernán Manuel de Lando	En el torneo campal	BAE
+HSMS-0248	HSMS-0248-0299	Fernán Manuel de Lando	Señores miremos el noble doctor	BAE
+HSMS-0248	HSMS-0248-0300	Ruy Páez de Ribera	En un deleitoso vergel espaciado	BAE
+HSMS-0248	HSMS-0248-0301	Ruy Páez de Ribera	Andando la era del Nuestro Señor	BAE
+HSMS-0248	HSMS-0248-0302	Ruy Páez de Ribera	Dicen los sabios Fortuna es mudable	BAE
+HSMS-0248	HSMS-0248-0303	Ruy Páez de Ribera	En un espantable, cruel, temeroso	BAE
+HSMS-0248	HSMS-0248-0304	Ruy Páez de Ribera	Gusté el jarope del gran cicotrí	BAE
+HSMS-0248	HSMS-0248-0305	Ruy Páez de Ribera	Serán socavadas las zanjas dolientes	BAE
+HSMS-0248	HSMS-0248-0306	Ruy Páez de Ribera	Según que por ley habemos	BAE
+HSMS-0248	HSMS-0248-0307	Ruy Páez de Ribera	Muy perfecto en honestad	BAE
+HSMS-0248	HSMS-0248-0308	Ruy Páez de Ribera	Una noche yo yaciendo	BAE
+HSMS-0248	HSMS-0248-0309	Ruy Páez de Ribera	Todo rey debe a guisado	BAE
+HSMS-0248	HSMS-0248-0310	Ruy Páez de Ribera	Noble flor sin igualeza	BAE
+HSMS-0248	HSMS-0248-0311	Ruy Páez de Ribera	Señor, dime por qué así	BAE
+HSMS-0248	HSMS-0248-0312	Ruy Páez de Ribera	Señor rey, vuestra noticia	BAE
+HSMS-0248	HSMS-0248-0313	Ruy Páez de Ribera	Responded ahora: por qué vos queredes	BAE
+HSMS-0248	HSMS-0248-0314	Pedro Ferruz	Jamás no habré cuidado	BAE
+HSMS-0248	HSMS-0248-0315	Pedro Ferruz	Comidiendo no holgué	BAE
+HSMS-0248	HSMS-0248-0316	Pedro Ferruz	Con tristeza y con enojos	BAE
+HSMS-0248	HSMS-0248-0317	desconocido	Los rabíes nos juntamos	BAE
+HSMS-0248	HSMS-0248-0318	Pedro Ferruz	Don Enrique fue mi nombre	BAE
+HSMS-0248	HSMS-0248-0319	Pedro Ferruz	Los que tanto profazades	BAE
+HSMS-0248	HSMS-0248-0320	Macías	Cativo de miña tristura	BAE
+HSMS-0248	HSMS-0248-0321	Macías	Ay señora en que fianza	BAE
+HSMS-0248	HSMS-0248-0322	Macías	Amor cruel y brioso	BAE
+HSMS-0248	HSMS-0248-0323	Macías	Con tan alto poderío	BAE
+HSMS-0248	HSMS-0248-0324	Macías	Probé de buscar mesura	BAE
+HSMS-0248	HSMS-0248-0325	Gonzalo Rodríguez, arcediano de Toro	Por Deus, mesura	BAE
+HSMS-0248	HSMS-0248-0326	Gonzalo Rodríguez, arcediano de Toro	El muy forte pensamiento	BAE
+HSMS-0248	HSMS-0248-0327	Gonzalo Rodríguez, arcediano de Toro	De quién cuido y cuidé	BAE
+HSMS-0248	HSMS-0248-0328	Gonzalo Rodríguez, arcediano de Toro	Adeus, amor. Adeus, el rey	BAE
+HSMS-0248	HSMS-0248-0329	Gonzalo Rodríguez, arcediano de Toro	Ora me convén este mundo lexar	BAE
+HSMS-0248	HSMS-0248-0330	Gonzalo Rodríguez, arcediano de Toro	Pois que me vejo a morte chegado	BAE
+HSMS-0248	HSMS-0248-0331	Pedro Vélez de Guevara	Madre de Dios verdadero	BAE
+HSMS-0248	HSMS-0248-0332	Pedro Vélez de Guevara	Señora, gran alegría	BAE
+HSMS-0248	HSMS-0248-0333	Pedro Vélez de Guevara	Conviene que diga de la buena vista	BAE
+HSMS-0248	HSMS-0248-0334	Pedro Vélez de Guevara	La dueña garrida está demudada	BAE
+HSMS-0248	HSMS-0248-0335	Pedro Vélez de Guevara	Señor, sé y creo que Tú me formaste	BAE
+HSMS-0248	HSMS-0248-0336	Pedro Vélez de Guevara	Sancha Carrillo, si voso talante	BAE
+HSMS-0248	HSMS-0248-0337	Diego Martínez de Medina	Señor, porque ayer	BAE
+HSMS-0248	HSMS-0248-0338	Fray Lope del Monte	Por la dulce, gloriosa	BAE
+HSMS-0248	HSMS-0248-0339	Diego Martínez de Medina	Don Fray Lope, esta vegada	BAE
+HSMS-0248	HSMS-0248-0340	Fray Lope del Monte	A Fray Lope, pues derecho	BAE
+HSMS-0248	HSMS-0248-0341	Diego Martínez de Medina	Discreto varón loado	BAE
+HSMS-0248	HSMS-0248-0342	Fray Lope del Monte	Tiempo ha que he leído	BAE
+HSMS-0248	HSMS-0248-0343	Diego Martínez de Medina	No convale diligencia	BAE
+HSMS-0248	HSMS-0248-0344	desconocido	Todo loor absoluto	BAE
+HSMS-0248	HSMS-0248-0345	Juan Rodríguez de la Cámara o del Padrón	Decir contra el amor del mundo	BAE
+HSMS-0248	HSMS-0248-0346	Gonzalo Martínez de Medina	La tierra preñada habrá de parir	BAE
+HSMS-0248	HSMS-0248-0347	Gonzalo Martínez de Medina	Por nuestros pecados Saturno se inflama	BAE
+HSMS-0248	HSMS-0248-0348	Alfonso Alvarez de Villasandino	Amigo señor, yaciendo en mi cama	BAE
+HSMS-0248	HSMS-0248-0349	Gonzalo Martínez de Medina	Alégrate ahora, la muy noble España	BAE
+HSMS-0248	HSMS-0248-0350	Gonzalo Martínez de Medina	O incomparable la tu deidad	BAE
+HSMS-0248	HSMS-0248-0351	Gonzalo Martínez de Medina	La deidad es un ser infinito	BAE
+HSMS-0248	HSMS-0248-0352	Gonzalo Martínez de Medina	Oíd la mi voz, todos los potentes	BAE
+HSMS-0248	HSMS-0248-0353	Gonzalo Martínez de Medina	Tú, que te ves en alta columna	BAE
+HSMS-0248	HSMS-0248-0354	Gonzalo Martínez de Medina	Cómo por Dios la alta justicia	BAE
+HSMS-0248	HSMS-0248-0355	desconocido	Los cuales usades del arte gayosa	BAE
+HSMS-0248	HSMS-0248-0356	desconocido	Alteza de dudas de forma fragosa	BAE
+HSMS-0248	HSMS-0248-0357	Pedro González de Uceda	Amigo Juan Sánchez de los de Vivanco	BAE
+HSMS-0248	HSMS-0248-0358	Pedro González de Uceda	Vi estar hermosa vista	BAE
+HSMS-0248	HSMS-0248-0359	Fray Lope del Monte	Rosa de gran hermosura	BAE
+HSMS-0248	HSMS-0248-0360	Fray Lope del Monte	El sol eclipse, la luna llena	BAE
+HSMS-0248	HSMS-0248-0361	Alfonso Alvarez de Villasandino	El sol descendido en casa novena	BAE
+HSMS-0248	HSMS-0248-0362	Fray Lope del Monte	Señor y amigo, mucho agradezco	BAE
+HSMS-0248	HSMS-0248-0363	Fray Lope del Monte	El centro celeste con su redondeza	BAE
+HSMS-0248	HSMS-0248-0364	Fray Lope del Monte	Estando la Ursa Mayor trastornada	BAE
+HSMS-0248	HSMS-0248-0365	Fray Lope del Monte	Digan sutiles de cómo quedaron	BAE
+HSMS-0248	HSMS-0248-0366	Gómez Pérez Patiño	El fuego que es encubierto	BAE
+HSMS-0248	HSMS-0248-0367	Gómez Pérez Patiño	Sobre negro no hay tintura	BAE
+HSMS-0248	HSMS-0248-0368	Gómez Pérez Patiño	No se sosiega el mi corazón	BAE
+HSMS-0248	HSMS-0248-0369	Gómez Pérez Patiño	Del todo no es curada	BAE
+HSMS-0248	HSMS-0248-0370	Gómez Pérez Patiño	Trastorno el mundo todo en derredor	BAE
+HSMS-0248	HSMS-0248-0371	Gómez Pérez Patiño	El mi bien poco me dura	BAE
+HSMS-0248	HSMS-0248-0372	Juan Alfonso de Baena	Señor alto, Rey de España	BAE
+HSMS-0248	HSMS-0248-0373	Juan Alfonso de Baena	Señores discretos a gran maravilla	BAE
+HSMS-0248	HSMS-0248-0374	Juan Alfonso de Baena	Fernán Manuel, por que se publique	BAE
+HSMS-0248	HSMS-0248-0375	Fernán Manuel de Lando	Señor Juan Alfonso, pues anda el repique	BAE
+HSMS-0248	HSMS-0248-0376	Juan Alfonso de Baena	Fernán Manuel, a los de Zadique	BAE
+HSMS-0248	HSMS-0248-0377	Fernán Manuel de Lando	Señor Juan Alfonso, por más que suplique	BAE
+HSMS-0248	HSMS-0248-0378	Juan Alfonso de Baena	Fernán Manuel, voz mala os guique	BAE
+HSMS-0248	HSMS-0248-0379	Juan Alfonso de Baena	Señor, pues ahora llegó de camino	BAE
+HSMS-0248	HSMS-0248-0380	Alfonso Alvarez de Villasandino	Señor, este vil borrico frontino	BAE
+HSMS-0248	HSMS-0248-0381	Juan Alfonso de Baena	Señor, pues el necio flemón de tocino	BAE
+HSMS-0248	HSMS-0248-0382	Alfonso Alvarez de Villasandino	Señor, este torpe ribaldo cetrino	BAE
+HSMS-0248	HSMS-0248-0383	Juan Alfonso de Baena	Señor, pues el viejo está tan canino	BAE
+HSMS-0248	HSMS-0248-0384	Juan Alfonso de Baena	Al muy ilustrado, sutil, dominante	BAE
+HSMS-0248	HSMS-0248-0385	Fernán Manuel de Lando	Al noble esmerado, ardid y constante	BAE
+HSMS-0248	HSMS-0248-0386	Juan Alfonso de Baena	Lindo hidalgo, en la luna menguante	BAE
+HSMS-0248	HSMS-0248-0387	Fernán Manuel de Lando	De todas ciencias seyendo distante	BAE
+HSMS-0248	HSMS-0248-0388	Juan Alfonso de Baena	Puesto que encima no soy tan gigante	BAE
+HSMS-0248	HSMS-0248-0389	Fernán Manuel de Lando	En sino esforzado y muy abundante	BAE
+HSMS-0248	HSMS-0248-0390	Juan Alfonso de Baena	Pues que el Superno en vos resplandece	BAE
+HSMS-0248	HSMS-0248-0391	Fernán Manuel de Lando	Corona de trobadores	BAE
+HSMS-0248	HSMS-0248-0392	Fray Diego de Valencia	Vos, reverentes por suma excelencia	BAE
+HSMS-0248	HSMS-0248-0393	Juan Alfonso de Baena	Fernán Manuel, a los cabezones	BAE
+HSMS-0248	HSMS-0248-0394	Juan Alfonso de Baena	Maestro excelente, profundo letrado	BAE
+HSMS-0248	HSMS-0248-0395	Juan Alfonso de Baena	Señor dominante y muy soberano	BAE
+HSMS-0248	HSMS-0248-0396	Juan Alfonso de Baena	Gran señor, a quien Dios guarde	BAE
+HSMS-0248	HSMS-0248-0397	Juan García de Vinuesa	Juan Alfonso de Baena	BAE
+HSMS-0248	HSMS-0248-0398	Juan Alfonso de Baena	Pues mi lengua es barrena	BAE
+HSMS-0248	HSMS-0248-0399	Juan García de Vinuesa	El rey, señor de Fugena	BAE
+HSMS-0248	HSMS-0248-0400	Juan Alfonso de Baena	Señor, mal se desordena	BAE
+HSMS-0248	HSMS-0248-0401	Juan García de Vinuesa	El gran príncipe de Atenas	BAE
+HSMS-0248	HSMS-0248-0402	Juan Alfonso de Baena	De vil gente sarracena	BAE
+HSMS-0248	HSMS-0248-0403	Juan Alfonso de Baena	Juan García, buen amigo	BAE
+HSMS-0248	HSMS-0248-0404	Juan Alfonso de Baena	Pues no vino Juan García	BAE
+HSMS-0248	HSMS-0248-0405	Juan Alfonso de Baena	Juan García, muy aína	BAE
+HSMS-0248	HSMS-0248-0406	Juan García de Vinuesa	Príncipe muy excelente	BAE
+HSMS-0248	HSMS-0248-0407	Juan García de Vinuesa	Juan Alfonso, por talvina	BAE
+HSMS-0248	HSMS-0248-0408	Juan Alfonso de Baena	Juan García, muy ladina	BAE
+HSMS-0248	HSMS-0248-0409	Juan Alfonso de Baena	Muy alto Rey digno	BAE
+HSMS-0248	HSMS-0248-0410	Alvar Ruiz de Toro	Señor, el estornino	BAE
+HSMS-0248	HSMS-0248-0411	Juan Alfonso de Baena	Muy alto, benigno	BAE
+HSMS-0248	HSMS-0248-0412	Alvar Ruiz de Toro	Manjar muy sabroso de fino alcuzcuz	BAE
+HSMS-0248	HSMS-0248-0413	Juan Alfonso de Baena	Pues garzones manguejones	BAE
+HSMS-0248	HSMS-0248-0414	Alvar Ruiz de Toro	Pues razones a montones	BAE
+HSMS-0248	HSMS-0248-0415	Juan Alfonso de Baena	Señor, Valentino dice que el papagayo	BAE
+HSMS-0248	HSMS-0248-0416	Juan de Guzmán	Invención dilecta a guisa de gayo	BAE
+HSMS-0248	HSMS-0248-0417	Juan Alfonso de Baena	Señor reverente, sabed que me ensayo	BAE
+HSMS-0248	HSMS-0248-0418	Juan de Guzmán	Poeta muy sabio, sabed que bien cayo	BAE
+HSMS-0248	HSMS-0248-0419	Juan Alfonso de Baena	Señor muy gracioso, acerca el Dagayo	BAE
+HSMS-0248	HSMS-0248-0420	Juan de Guzmán	Amigo discreto, por vuestro dislayo	BAE
+HSMS-0248	HSMS-0248-0421	Juan Alfonso de Baena	Señor excelente, conmigo me trayo	BAE
+HSMS-0248	HSMS-0248-0422	Juan de Guzmán	Señor, yo os juro por el San Macayo	BAE
+HSMS-0248	HSMS-0248-0423	Juan Alfonso de Baena	Señor venerable, yo no soy zobayo	BAE
+HSMS-0248	HSMS-0248-0424	Juan de Guzmán	Poeta muy noble más que Sagitario	BAE
+HSMS-0248	HSMS-0248-0425	Juan Alfonso de Baena	Señor, yo me tengo por necio picayo	BAE
+HSMS-0248	HSMS-0248-0426	Juan de Guzmán	Maestre ilustrante, a vos plega cito	BAE
+HSMS-0248	HSMS-0248-0427	Juan Alfonso de Baena	Señor emperante, turbáis mi espirito	BAE
+HSMS-0248	HSMS-0248-0428	Juan Alfonso de Baena	Pregunta sutil y muy redutable	BAE
+HSMS-0248	HSMS-0248-0429	Alvaro de Cañizares	Ilustrado perfecto, maestro notable	BAE
+HSMS-0248	HSMS-0248-0430	Juan Alfonso de Baena	Señor Cañizares, yo mucho querría	BAE
+HSMS-0248	HSMS-0248-0431	Juan Alfonso de Baena	Pues os tenéis por gran papagayo	BAE
+HSMS-0248	HSMS-0248-0432	Alvaro de Cañizares	Amigo señor, yo no visto sayo	BAE
+HSMS-0248	HSMS-0248-0433	Juan Alfonso de Baena	Pues que la flor de toda Castilla	BAE
+HSMS-0248	HSMS-0248-0434	desconocido	Por ende, señores, en esto porfío	BAE
+HSMS-0248	HSMS-0248-0435	Iñigo Ortiz de Zúñiga, mariscal de Navarra	Señor, buen frontero, lengua de Sansón	BAE
+HSMS-0248	HSMS-0248-0436	Juan Alfonso de Baena	Alvaro de Luna, yo soy muy pensante	BAE
+HSMS-0248	HSMS-0248-0437	Juan Alfonso de Baena	Señor alto, generoso	BAE
+HSMS-0248	HSMS-0248-0438	Pedro López de Ayala, canciller mayor de Castilla y León	Pues al muy alto Rey de Castilla	BAE
+HSMS-0248	HSMS-0248-0439	Juan Alfonso de Baena	Señores discretos, dejando la saña	BAE
+HSMS-0248	HSMS-0248-0440	Pedro García de Herrera, mariscal	Señor, hanme dicho que allá en Alemania	BAE
+HSMS-0248	HSMS-0248-0441	Diego de Zúñiga	Si vos hallastes la vena	BAE
+HSMS-0248	HSMS-0248-0442	Juan Alfonso de Baena	Señor, cerca de Marchena	BAE
+HSMS-0248	HSMS-0248-0443	Juan Alfonso de Baena	A vos, noblecido, discreto, prudente	BAE
+HSMS-0248	HSMS-0248-0444	Rodrigo de Arana	Por cuanto podría de tal accidente	BAE
+HSMS-0248	HSMS-0248-0445	Despensero del obispo de Córdoba	En muy gran peligro veo vuestra frente	BAE
+HSMS-0248	HSMS-0248-0446	Juan Alfonso de Baena	A todos aquellos que son muy agudos	BAE
+HSMS-0248	HSMS-0248-0447	Rodrigo de Arana	Ni todos no visten tapetes velludos	BAE
+HSMS-0248	HSMS-0248-0448	Juan Alfonso de Baena	Mucho son flacos los vuestros escudos	BAE
+HSMS-0248	HSMS-0248-0449	Rodrigo de Arana	Muy bien resistieron los mis varascudos	BAE
+HSMS-0248	HSMS-0248-0450	Juan Alfonso de Baena	A todos los asnos que fueren patudos	BAE
+HSMS-0248	HSMS-0248-0451	Rodrigo de Arana	Todos aquellos que son tartamudos	BAE
+HSMS-0248	HSMS-0248-0452	Juan Alfonso de Baena	Anoche en la cama di dos estornudos	BAE
+HSMS-0248	HSMS-0248-0453	Rodrigo de Arana	Los tus argumentos, añejos, talludos	BAE
+HSMS-0248	HSMS-0248-0454	Juan Alfonso de Baena	Con hombres remotos que son orejudos	BAE
+HSMS-0248	HSMS-0248-0455	Rodrigo de Arana	Ya los tus ojos están bermejudos	BAE
+HSMS-0248	HSMS-0248-0456	Juan Alfonso de Baena	Por dichos sutiles y muy altitudos	BAE
+HSMS-0248	HSMS-0248-0457	Juan Alfonso de Baena	A vos, proveído de bien y ventura	BAE
+HSMS-0248	HSMS-0248-0458	Rodrigo de Arana	Señor, el consejo de la criatura	BAE
+HSMS-0248	HSMS-0248-0459	Juan Alfonso de Baena	La vuestra respuesta, notable, muy pura	BAE
+HSMS-0248	HSMS-0248-0460	Rodrigo de Arana	Señor Juan Alfonso, decid si vos place	BAE
+HSMS-0248	HSMS-0248-0461	Juan Alfonso de Baena	Señor de Arana, mucho me desplace	BAE
+HSMS-0248	HSMS-0248-0462	Rodrigo de Arana	Señor Juan Alfonso, aun me reface	BAE
+HSMS-0248	HSMS-0248-0463	Juan Alfonso de Baena	Señor de Arana, por que me solace	BAE
+HSMS-0248	HSMS-0248-0464	Juan Alfonso de Baena	Gonzalo señor, andando en Levante	BAE
+HSMS-0248	HSMS-0248-0465	Gonzalo de Cuadros	Señor Juan Alfonso, el alto, constante	BAE
+HSMS-0248	HSMS-0248-0466	Juan Alfonso de Baena	Gonzalo señor, estando en Sicilia	BAE
+HSMS-0248	HSMS-0248-0467	Gonzalo de Cuadros	Señor Juan Alfonso, pesar y mancilla	BAE
+HSMS-0248	HSMS-0248-0468	Juan Alfonso de Baena	Lindo hidalgo, respuesta sencilla	BAE
+HSMS-0248	HSMS-0248-0469	Juan Alfonso de Baena	Muy alto señor, no visto aduay	BAE
+HSMS-0248	HSMS-0248-0470	Juan Alfonso de Baena	Señor generoso y gran Condestable	BAE
+HSMS-0248	HSMS-0248-0471	Juan Alfonso de Baena	Fernán López de Saldaña	BAE
+HSMS-0248	HSMS-0248-0472	Juan Alfonso de Baena	Señor de Oropesa, sabed que me pesa	BAE
+HSMS-0248	HSMS-0248-0473	Juan Alfonso de Baena	Mi señor Martín González	BAE
+HSMS-0248	HSMS-0248-0474	Juan Alfonso de Baena	Muy discreto, bien criado	BAE
+HSMS-0248	HSMS-0248-0475	Juan Alfonso de Baena	Esta noche sobre cena	BAE
+HSMS-0248	HSMS-0248-0476	Juan Alfonso de Baena	Si me sodes buen padrino	BAE
+HSMS-0248	HSMS-0248-0477	Juan Alfonso de Baena	Pues que guardas la gran torre	BAE
+HSMS-0248	HSMS-0248-0478	Juan Alfonso de Baena	Señor don Daví, pues carga tomaste	BAE
+HSMS-0248	HSMS-0248-0479	Juan Alfonso de Baena	Infante muy noble y muy redutable	BAE
+HSMS-0248	HSMS-0248-0480	Juan Alfonso de Baena	Caballero esmerado	BAE
+HSMS-0248	HSMS-0248-0481	Juan Alfonso de Baena	Generosa, muy honrosa	BAE
+HSMS-0248	HSMS-0248-0482	Juan Alfonso de Baena	Muy gracioso caballero	BAE
+HSMS-0248	HSMS-0248-0483	Juan Alfonso de Baena	Señor Juan Carrillo, ventura y audacia	BAE
+HSMS-0248	HSMS-0248-0484	Juan Alfonso de Baena	Por cuanto es notorio en toda Castilla	BAE
+HSMS-0248	HSMS-0248-0485	Juan Alfonso de Baena	Señor Juan Carrillo el rey de Castilla	BAE
+HSMS-0248	HSMS-0248-0486	Gómez Pérez Patiño	El fuego que es encubierto	BAE
+HSMS-0248	HSMS-0248-0487	Gómez Pérez Patiño	Sobre negro no hay tintura	BAE
+HSMS-0248	HSMS-0248-0488	Gómez Pérez Patiño	No se sosiega el mi corazón	BAE
+HSMS-0248	HSMS-0248-0489	Gómez Pérez Patiño	Del todo no es curada	BAE
+HSMS-0248	HSMS-0248-0490	Gómez Pérez Patiño	Trastorno el mundo todo en derredor	BAE
+HSMS-0248	HSMS-0248-0491	Gómez Pérez Patiño	El mi bien poco me dura	BAE
+HSMS-0248	HSMS-0248-0492	desconocido	De la sabieza de Dios	BAE
+HSMS-0248	HSMS-0248-0493	Juan Rodríguez de la Cámara o del Padrón	Vive leda si podrás	BAE
+HSMS-0248	HSMS-0248-0494	Zapata	Pues que fuiste la primera	BAE
+HSMS-0248	HSMS-0248-0495	Juan de Mena	Rey virtud, Rey vencedor	BAE
+HSMS-0248	HSMS-0248-0496	Juan de Mena	Pues la paz se certifica	BAE
+HSMS-0248	HSMS-0248-0497	Fray Diego de Valencia	Señor muy enviso y sabio cortés	BAE
+HSMS-0248	HSMS-0248-0498	Alfonso Alvarez de Villasandino	Maestro señor, yo tengo el revés	BAE
+HSMS-0248	HSMS-0248-0499	Fray Diego de Valencia	Señor Alfonso Alvarez, García de Valdés	BAE
+HSMS-0248	HSMS-0248-0500	Alfonso Alvarez de Villasandino	Doctor muy perfecto, no fue mi arnés	BAE
+HSMS-0248	HSMS-0248-0501	Fray Diego de Valencia	Leal intención, Nicolás amigo	BAE
+HSMS-0248	HSMS-0248-0502	Nicolás de Valencia de Don Juan	Maestro señor, pues vuestra nobleza	BAE
+HSMS-0248	HSMS-0248-0503	Fray Diego de Valencia	Vista la respuesta, amigo Nicolás	BAE
+HSMS-0248	HSMS-0248-0504	Juan Alvarez Osorio	Maestro señor, por vuestra mesura	BAE
+HSMS-0248	HSMS-0248-0505	Fray Diego de Valencia	Nicolás amigo, pregunta honesta	BAE
+HSMS-0248	HSMS-0248-0506	Fray Diego de Valencia	Querría saber, Nicolás amigo	BAE
+HSMS-0248	HSMS-0248-0507	Fray Diego de Valencia	Respondet ahora, señor don abad	BAE
+HSMS-0248	HSMS-0248-0508	Fray Diego de Valencia	Señor don abad, que Dios os ayude	BAE
+HSMS-0248	HSMS-0248-0509	Nicolás de Valencia de Don Juan	Maestro señor, pues sois perfecto	BAE
+HSMS-0248	HSMS-0248-0510	Fray Diego de Valencia	Nicolás amigo, por otro respeto	BAE
+HSMS-0248	HSMS-0248-0511	Fray Diego de Valencia	Por cuatro testigos se prueba sin duda	BAE
+HSMS-0248	HSMS-0248-0512	Nicolás de Valencia de Don Juan	Señor maestro Diego, yo vine aquí	BAE
+HSMS-0248	HSMS-0248-0513	Fray Diego de Valencia	Nicolás amigo, yo bien veo en ti	BAE
+HSMS-0248	HSMS-0248-0514	Nicolás de Valencia de Don Juan	Señor maestro Diego, doctor muy loado	BAE
+HSMS-0248	HSMS-0248-0515	Fray Diego de Valencia	Nicolás amigo, muy bien doctrinado	BAE
+HSMS-0248	HSMS-0248-0516	Fray Diego de Valencia	Por estos agravios, que tan sin razón	BAE
+HSMS-0248	HSMS-0248-0517	Fray Diego de Valencia	Queriendo saber la cosa dudosa	BAE
+HSMS-0248	HSMS-0248-0518	Vasco López de Camões	Questión me fue puesta asaz provechosa	BAE
+HSMS-0248	HSMS-0248-0519	Fray Diego de Valencia	De vuestra pregunta, según mi creencia	BAE
+HSMS-0248	HSMS-0248-0520	desconocido	Buen maestro, pues que vedes	BAE
+HSMS-0248	HSMS-0248-0521	Fray Diego de Valencia	Doctor noble, pues queredes	BAE
+HSMS-0248	HSMS-0248-0522	Fray Diego de Valencia	Doctor muy honrado, de gran perfección	BAE
+HSMS-0248	HSMS-0248-0523	Fray Diego de Valencia	Teresa, pues tienes fama	BAE
+HSMS-0248	HSMS-0248-0524	Fray Diego de Valencia	Cata, Martín Ciego, en toda manera	BAE
+HSMS-0248	HSMS-0248-0525	Fray Diego de Valencia	Juan de España, muy gran saña	BAE
+HSMS-0248	HSMS-0248-0526	Fray Diego de Valencia	Todos tus donceles	BAE
+HSMS-0248	HSMS-0248-0527	Fray Diego de Valencia	Virgen Santa, muy pura	BAE
+HSMS-0248	HSMS-0248-0528	Fray Diego de Valencia	Graciosa, muy hermosa	BAE
+HSMS-0248	HSMS-0248-0529	Fray Diego de Valencia	En un vergel deleitoso	BAE
+HSMS-0248	HSMS-0248-0530	Fray Diego de Valencia	En el viso a mí priso	BAE
+HSMS-0248	HSMS-0248-0531	Fray Diego de Valencia	Por vos vivo en toda parte	BAE
+HSMS-0248	HSMS-0248-0532	Fray Diego de Valencia	Gonzalo Guayanes, por amor de mí	BAE
+HSMS-0248	HSMS-0248-0533	Fray Diego de Valencia	Vasco López amigo, Dios os consuele	BAE
+HSMS-0248	HSMS-0248-0534	Fray Diego de Valencia	Dime Muerte, por qué fuerte	BAE
+HSMS-0248	HSMS-0248-0535	Fray Diego de Valencia	Loaros querría en arte de trobas	BAE
+HSMS-0248	HSMS-0248-0536	Fray Diego de Valencia	Juan Alvarez, señor, el mi menester grande	BAE
+HSMS-0248	HSMS-0248-0537	Fray Diego de Valencia	Sufrir gran mal esquivo atal	BAE
+HSMS-0248	HSMS-0248-0538	Fray Diego de Valencia	Siete plantes muy reales	BAE
+HSMS-0248	HSMS-0248-0539	Fray Diego de Valencia	Porque veo que se mueve	BAE
+HSMS-0248	HSMS-0248-0540	Fray Diego de Valencia	Movida la rueda del alto Saturno	BAE
+HSMS-0248	HSMS-0248-0541	Fernán Sánchez Calavera	Maestre señor, si lo que cobrastes	BAE
+HSMS-0248	HSMS-0248-0542	Fernán Sánchez Calavera	Señor Pero López, la gran sequedad	BAE
+HSMS-0248	HSMS-0248-0543	Pedro López de Ayala, canciller mayor de Castilla y León	Amigo señor, muy gran piedad	BAE
+HSMS-0248	HSMS-0248-0544	Pedro López de Ayala, canciller mayor de Castilla y León	Decirte he una cosa de que tengo grande espanto	BAE
+HSMS-0248	HSMS-0248-0545	Fray Diego de Valencia	Cuestión muy profunda, sutil de verdad	BAE
+HSMS-0248	HSMS-0248-0546	Alfonso de Medina	Dios Nuestro Señor, por su piedad	BAE
+HSMS-0248	HSMS-0248-0547	Francisco Imperial	Vuestra llaga, amigo, es incurable	BAE
+HSMS-0248	HSMS-0248-0548	Mohamed el Xartose de Guadalajara	Preguntador de cara pregunta	BAE
+HSMS-0248	HSMS-0248-0549	García Alvarez de Alarcón	Granada cuestión y muy bien fundada	BAE
+HSMS-0248	HSMS-0248-0550	Fernán Manuel de Lando	Firme creyendo en la Majestad	BAE
+HSMS-0248	HSMS-0248-0551	Fernán Sánchez Calavera	Dejada la lógica y sutilidad	BAE
+HSMS-0248	HSMS-0248-0552	Fernán Sánchez Calavera	Maestro señor, quiérovos preguntar	BAE
+HSMS-0248	HSMS-0248-0553	Fray Diego de Valencia	Por vos responder quiero trabajar	BAE
+HSMS-0248	HSMS-0248-0554	Fray Diego de Valencia	Maguer mi consejo no tenga provecho	BAE
+HSMS-0248	HSMS-0248-0555	Fernán Sánchez Calavera	De Madrid partiendo con el Rey en febrero	BAE
+HSMS-0248	HSMS-0248-0556	Fernán Sánchez Calavera	Por Dios, señores, quitemos el velo	BAE
+HSMS-0248	HSMS-0248-0557	Fernán Sánchez Calavera	Tan poca es como si fuese ninguna	BAE
+HSMS-0248	HSMS-0248-0558	Fernán Sánchez Calavera	No puedo hallar carrera ni vado	BAE
+HSMS-0248	HSMS-0248-0559	Juan Rodríguez de la Cámara o del Padrón	Decir contra el amor del mundo	BAE
+HSMS-0248	HSMS-0248-0560	Fernán Sánchez Calavera	En diversas opiniones	BAE
+HSMS-0248	HSMS-0248-0561	Fernán Sánchez Calavera	Tiempo es de renunciar	BAE
+HSMS-0248	HSMS-0248-0562	Fernán Sánchez Calavera	Onde honra ni provecho	BAE
+HSMS-0248	HSMS-0248-0563	Fernán Sánchez Calavera	Fui a ver este otro día	BAE
+HSMS-0248	HSMS-0248-0564	Fernán Sánchez Calavera	Señora muy linda, sabed que os amo	BAE
+HSMS-0248	HSMS-0248-0565	Juan Sánchez de Huete	Señor Fernán Sánchez, por vuestra doctrina	BAE
+HSMS-0248	HSMS-0248-0566	Fernán Sánchez Calavera	Juan Sánchez, amigo, no es razón digna	BAE
+HSMS-0248	HSMS-0248-0567	Juan Sánchez de Huete	Señor Fernán Sánchez, Dios sólo es perfecto	BAE
+HSMS-0248	HSMS-0248-0568	Fernán Sánchez Calavera	Pues el mi consejo, en que hay defecto	BAE
+HSMS-0248	HSMS-0248-0569	Juan Sánchez de Huete	No puede ni debe el hombre al amigo	BAE
+HSMS-0248	HSMS-0248-0570	Fernán Sánchez Calavera	Tengo que la gracia de Dios fue conmigo	BAE
+HSMS-0248	HSMS-0248-0571	Fernán Pérez de Guzmán, señor de Batres	Que el trobar sea un saber divino	BAE
+HSMS-0248	HSMS-0248-0572	Alfonso Alvarez de Villasandino	Señor Fernán Pérez, en Villasandino	BAE
+HSMS-0248	HSMS-0248-0573	Fernán Pérez de Guzmán, señor de Batres	Tiren el clavo y ande la rueda	BAE
+HSMS-0248	HSMS-0248-0574	Francisco Imperial	No hay brazo tan luengo que pueda	BAE
+HSMS-0248	HSMS-0248-0575	Fernán Pérez de Guzmán, señor de Batres	Muy noble señor, pues que os pagades	BAE
+HSMS-0248	HSMS-0248-0576	Fernán Pérez de Guzmán, señor de Batres	Porque de las vidas la que es ociosa	BAE
+HSMS-0248	HSMS-0248-0577	Fernán Pérez de Guzmán, señor de Batres	El gentil niño Narciso	BAE
+HSMS-0248	HSMS-0248-0578	Alfonso Alvarez de Villasandino	Entendí luego emproviso	BAE
+HSMS-0248	HSMS-0248-0579	Fernán Pérez de Guzmán, señor de Batres	Abril ya pasado aquende	BAE
+HSMS-0248	HSMS-0248-0580	Alfonso Alvarez de Villasandino	Esto entiendo más allende	BAE
+HSMS-0248	HSMS-0248-0581	Garci Fernández de Gerena	Por leal servir, cuitado	BAE
+HSMS-0248	HSMS-0248-0582	Garci Fernández de Gerena	Por una floresta extraña	BAE
+HSMS-0248	HSMS-0248-0583	Garci Fernández de Gerena	De la montaña, montaña	BAE
+HSMS-0248	HSMS-0248-0584	Garci Fernández de Gerena	Ruiseñor, véote quejoso	BAE
+HSMS-0248	HSMS-0248-0585	Garci Fernández de Gerena	A Vos, gran perdonador	BAE
+HSMS-0248	HSMS-0248-0586	Garci Fernández de Gerena	Virgen, flor de espina	BAE
+HSMS-0248	HSMS-0248-0587	Garci Fernández de Gerena	Quien por Dios se empobrece	BAE
+HSMS-0248	HSMS-0248-0588	Garci Fernández de Gerena	Vos, mi Dios y mi Señor	BAE
+HSMS-0248	HSMS-0248-0589	Garci Fernández de Gerena	O valiente abastado	BAE
+HSMS-0248	HSMS-0248-0590	Garci Fernández de Gerena	Quien hace mover los vientos	BAE
+HSMS-0248	HSMS-0248-0591	Garci Fernández de Gerena	Convenme viver	BAE
+HSMS-0248	HSMS-0248-0592	Garci Fernández de Gerena	Muito teño que gradecer	BAE
+HSMS-0248	HSMS-0248-0593	Fernán Manuel de Lando	Preciosa margarita	BAE
+HSMS-0248	HSMS-0248-0594	Fernán Manuel de Lando	Toda limpia, sin mancilla	BAE
+HSMS-0248	HSMS-0248-0595	Fernán Pérez de Guzmán, señor de Batres	La que es flor y prez de España	BAE
+HSMS-0248	HSMS-0248-0596	Fernán Pérez de Guzmán, señor de Batres	Flor de azucena, sin vuestra licencia	BAE
+HSMS-0248	HSMS-0248-0597	Fernán Pérez de Guzmán, señor de Batres	Hombre que vienes aquí de presente	BAE
+HSMS-0248	HSMS-0248-0598	Fernán Pérez de Guzmán, señor de Batres	Tú, hombre que estás leyendo	BAE
+HSMS-0248	HSMS-0248-0599	Fernán Pérez de Guzmán, señor de Batres	Sepa el Rey y sepan cuantos	BAE
+HSMS-0248	HSMS-0248-0600	Pedro García de Herrera, mariscal	A todos ponéis espantos	BAE
+HSMS-0248	HSMS-0248-0601	Suero de Ribera	El que da loores tantos	BAE
+HSMS-0248	HSMS-0248-0602	Iñigo Ortiz de Zúñiga, mariscal de Navarra	Vos debedes hacer llantos	BAE
+HSMS-0249	HSMS-0249-0001	Alfonso X el Sabio, rey de Castilla y León	Fuero real	BUR
+HSMS-0250	HSMS-0250-0001	Alfonso X el Sabio, rey de Castilla y León	General estoria 4	GE4
+HSMS-0251	HSMS-0251-0001	Abu al-Qasim Maslama ibn Ahmad al-Majriti pseudo	Picatrix	PIC
+HSMS-0252	HSMS-0252-0001	desconocido	Cuento de Tristán de Leonís	TRS
+HSMS-0253	HSMS-0253-0001	Diego de Valera	Tratado de las armas - Tratado de los retos y desafíos	TA1
+HSMS-0254	HSMS-0254-0001	desconocido	Fuero de Salamanca	FSA
+HSMS-0255	HSMS-0255-0001	desconocido	Fuero de Navarra, versión C	FNC
+HSMS-0256	HSMS-0256-0001	desconocido	Libro del conocimiento de todos los reinos	LC2
+HSMS-0257	HSMS-0257-0001	Almerich Malafaida, arcediano de Antioquia	Fazienda de Ultramar	FAZ
+HSMS-0258	HSMS-0258-0001	Antonio de Nebrija	Muestra de las antigüedades de España	MAE
+HSMS-0259	HSMS-0259-0001	Juan Ruiz, arcipreste de Hita	Libro de buen amor	BAS
+HSMS-0260	HSMS-0260-0001	desconocido	De las medicinas	MLS
+HSMS-0261	HSMS-0261-0001	Abu 'Abd Allah Muhammad Ibn Abi Bakr al-Zuhri	Geografía	LDA
+HSMS-0262	HSMS-0262-0001	Gómez de Salamanca	Compendio de medicina para Álvaro de Luna	GOM
+HSMS-0262	HSMS-0262-0002	Gómez de Salamanca	Propiedades del romero	ROM
+HSMS-0262	HSMS-0262-0003	Gómez de Salamanca	De los pesos de las medicinas	NPM
+HSMS-0262	HSMS-0262-0004	Gómez de Salamanca	Libro de los olios	LOL
+HSMS-0262	HSMS-0262-0006	desconocido	Recetas	RES
+HSMS-0262	HSMS-0262-0007	desconocido	Receta para lombrices	RES
+HSMS-0262	HSMS-0262-0008	desconocido	Declaración de algunos vocablos de las especias de la medicina	RES
+HSMS-0262	HSMS-0262-0009	Gómez de Salamanca	Tratado del conocimiento de las orinas y de los pulsos	RES
+HSMS-0262	HSMS-0262-0010	pseudo-Demócrito	Prognósticos de Demócrito	RES
+HSMS-0262	HSMS-0262-0011	desconocido	Prognósticos	RES
+HSMS-0262	HSMS-0262-0012	pseudo-Hipócrates	Indicia valetudinum	RES
+HSMS-0262	HSMS-0262-0013	desconocido	Reinan los cuatro humores	RES
+HSMS-0262	HSMS-0262-0014	desconocido	Receta para hacer a las mujeres apretadas como si fueran vírgenes	RES
+HSMS-0262	HSMS-0262-0015	desconocido	La postrimera parte de la medicina	RES
+HSMS-0262	HSMS-0262-0016	desconocido	Prólogo sobre los cuatro elementos	RES
+HSMS-0262	HSMS-0262-0017	Isidorus Hispalensis	Semejanza del mundo	RES
+HSMS-0262	HSMS-0262-0018	desconocido	Sobre los cuatro elementos, las cuatro complexiones y las sangrías	RES
+HSMS-0262	HSMS-0262-0019	pseudo-Hipócrates	Tratado de Hipócrates	RES
+HSMS-0262	HSMS-0262-0020	Galeno	Tratado de Galeno en que demuestra en cómo puede el hombre conocer en el enfermo si vivirá o morirá	RES
+HSMS-0262	HSMS-0262-0021	Galeno	Los movimientos del corazón y de las venas	RES
+HSMS-0262	HSMS-0262-0022	pseudo-Hipócrates	Libro de verdad que hizo Hipócrates	RES
+HSMS-0262	HSMS-0262-0023	desconocido	Somniale Danielis	RES
+HSMS-0262	HSMS-0262-0024	desconocido	De somnis	RES
+HSMS-0262	HSMS-0262-0025	desconocido	Sobre la veracidad de los sueños	RES
+HSMS-0262	HSMS-0262-0026	desconocido	De los sueños	RES
+HSMS-0263	HSMS-0263-0001	Alfonso Fernández de Madrigal, el Tostado, obispo de Ávila	Breviloquio de amor y amicicia	LAA
+HSMS-0263	HSMS-0263-0002	Alfonso Fernández de Madrigal, el Tostado, obispo de Ávila	Libro de las paradojas	LPA
+HSMS-0264	HSMS-0264-0001	desconocido	Fuero general de Navarra, versión C	FNE
+HSMS-0264	HSMS-0264-0002	Felipe III, rey de Navarra	Mejoramiento del fuero general de Navarra, 1330	FNE
+HSMS-0264	HSMS-0264-0003	Felipe III, rey de Navarra	Mejoramiento del fuero general de Navarra, 1342	FNE
+HSMS-0264	HSMS-0264-0006	desconocido	Fueros de la Novenera	NOV
+HSMS-0265	HSMS-0265-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFQ
+HSMS-0266	HSMS-0266-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFO
+HSMS-0267	HSMS-0267-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFN
+HSMS-0268	HSMS-0268-0001	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión primitiva	EE1
+HSMS-0269	HSMS-0269-0001	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión primitiva	EE2
+HSMS-0269	HSMS-0269-0002	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión amplificada de 1289	EE2
+HSMS-0269	HSMS-0269-0003	desconocido	Leyenda de la condesa traidora	EE2
+HSMS-0269	HSMS-0269-0004	desconocido	Historia caradignense del Cid	EE2
+HSMS-0269	HSMS-0269-0005	desconocido	Crónica particular de San Fernando	EE2
+HSMS-0270	HSMS-0270-0001	desconocido	Leyes del estilo	AC1
+HSMS-0271	HSMS-0271-0001	desconocido	Leyes del estilo	AC3
+HSMS-0272	HSMS-0272-0001	Alfonso X el Sabio, rey de Castilla y León	General estoria 5: Biblia romance	GE5
+HSMS-0273	HSMS-0273-0001	Alfonso X el Sabio, rey de Castilla y León -  Marcus Annaeus Lucanus	General estoria 5: Farsalia	G5R
+HSMS-0274	HSMS-0274-0001	Abu-l-'Ayis	Lapidario	LAP
+HSMS-0275	HSMS-0275-0001	Alfonso X el Sabio, rey de Castilla y León	Fuero real	FRL
+HSMS-0276	HSMS-0276-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFE
+HSMS-0277	HSMS-0277-0001	Abu-l-'Ayis	Libro de las formas y de las imágenes	YMG
+HSMS-0278	HSMS-0278-0001	Alfonso X el Sabio, rey de Castilla y León	Libros de ajedrez, dados y tablas	ACE
+HSMS-0279	HSMS-0279-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFA
+HSMS-0280	HSMS-0280-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFB
+HSMS-0281	HSMS-0281-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFC
+HSMS-0282	HSMS-0282-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFD
+HSMS-0283	HSMS-0283-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFF
+HSMS-0284	HSMS-0284-0001	desconocido	Biblia latina romanceada prealfonsí AT: Levítico 6:8-Job	IJ8
+HSMS-0284	HSMS-0284-0002	David, rey de Israel	Traslación del salterio, 1-70:18	IJ8
+HSMS-0285	HSMS-0285-0001	Alfonso XI, rey de Castilla y León	Libro de la montería	MON
+HSMS-0286	HSMS-0286-0002	Isidorus Hispalensis	Semejanza del mundo	MPM
+HSMS-0287	HSMS-0287-0001	desconocido	Castigos y doctrinas que un sabio daba a sus hijas	CDS
+HSMS-0288	HSMS-0288-0001	desconocido	Crónica de veinte reyes	REY
+HSMS-0289	HSMS-0289-0001	desconocido	Vida de Santa María Magdalena	SMM
+HSMS-0289	HSMS-0289-0002	desconocido	Vida de Santa Marta	BSM
+HSMS-0289	HSMS-0289-0003	desconocido	Historia de Santa María Egipciaca	VSM
+HSMS-0289	HSMS-0289-0004	desconocido	Vida de Santa Catalina	VSC
+HSMS-0289	HSMS-0289-0005	desconocido	Historia del caballero Plácidas	HCP
+HSMS-0289	HSMS-0289-0006	desconocido	Historia del rey Guillermo	ERG
+HSMS-0289	HSMS-0289-0007	desconocido	Otas de Roma	EOR
+HSMS-0289	HSMS-0289-0008	desconocido	Cuento de una santa emperatriz que hubo en Roma	EMZ
+HSMS-0289	HSMS-0289-0009	desconocido	Cuento del emperador Carlos Magno de Roma y de la buena emperatriz Sevilla	CCM
+HSMS-0290	HSMS-0290-0001	desconocido	Tratado de las enfermedades de las aves	GRF
+HSMS-0290	HSMS-0290-0002	desconocido	Libro de cetrería	REX
+HSMS-0290	HSMS-0290-0003	Guillermus Falconarius	Libro de los halcones	GLF
+HSMS-0290	HSMS-0290-0004	desconocido	Libro de los azores	ACR
+HSMS-0291	HSMS-0291-0001	Shem Tov ben Ishaq ibn Ardutiel	Proverbios morales	TOB
+HSMS-0291	HSMS-0291-0003	desconocido	Danza general de la muerte	DAN
+HSMS-0291	HSMS-0291-0004	desconocido	Revelación de un hermitaño - Disputa del cuerpo y del ánima	REH
+HSMS-0292	HSMS-0292-0001	Flavius Renatus Vegetius	Libro de Vegecio de la caballería y del arte de las batallas	LVC
+HSMS-0293	HSMS-0293-0001	desconocido	Libro de Apolonio	APO
+HSMS-0293	HSMS-0293-0002	desconocido	Vida de Santa María Egipciaca	SME
+HSMS-0293	HSMS-0293-0003	desconocido	Libro de los tres reyes de oriente - Libro de la infancia y muerte de Jesús	TRO
+HSMS-0294	HSMS-0294-0001	pseudo-Aristóteles	Poridat de las poridades	POR
+HSMS-0295	HSMS-0295-0001	Teodorico Borgognoni	Libro de los caballos	LCB
+HSMS-0296	HSMS-0296-0001	desconocido	Libro de vicios que son pecados y de las virtudes contrarias a ellos	TVV
+HSMS-0296	HSMS-0296-0002	desconocido	Tratado que habla de la exposición del Pater Noster	TVV
+HSMS-0296	HSMS-0296-0003	desconocido	Tratado de los siete dones del Espíritu Santo	TVV
+HSMS-0297	HSMS-0297-0001	Enrique de Aragón, marqués de Villena	Arte cisoria	CIS
+HSMS-0298	HSMS-0298-0001	desconocido	Tratado de la música	MUS
+HSMS-0299	HSMS-0299-0001	Teresa de Cartagena	Arboleda de los enfermos	TDC
+HSMS-0299	HSMS-0299-0002	Teresa de Cartagena	Admiraçión operum Dey	TDC
+HSMS-0299	HSMS-0299-0003	Alfonso Núñez de Toledo	Vençimiento del mundo	TDC
+HSMS-0299	HSMS-0299-0004	desconocido	Dichos e castigos de profetas y filósofos	TDC
+HSMS-0300	HSMS-0300-0001	Esopo	Fábulas de Esopo	Y89
+HSMS-0301	HSMS-0301-0001	Jean de Bourgogne	Viajes de Juan de Mandevilla	MAN
+HSMS-0302	HSMS-0302-0001	Lucius Annaeus Seneca	Proverbios de Séneca llamados vicios y virtudes	PSL
+HSMS-0302	HSMS-0302-0002	desconocido	Flores de filosofía, versión breve, caps. I-XXXI	PSL
+HSMS-0303	HSMS-0303-0001	Pablo de Santa María, obispo de Burgos	Suma de las corónicas de España	SLC
+HSMS-0304	HSMS-0304-0001	Lope de Barrientos, canciller mayor de Castilla	Tratado de la adivinanza	DV2
+HSMS-0305	HSMS-0305-0001	Marcus Tullius Cicero	De la rethorica	RHE
+HSMS-0306	HSMS-0306-0001	García de Eugui, obispo de Bayona	Crónica general de España	EUG
+HSMS-0306	HSMS-0306-0002	Abu Sa'id, califa de Baghdad	Carta al rey de Benimerín	EUG
+HSMS-0306	HSMS-0306-0003	García de Eugui, obispo de Bayona	Genealogía de los reyes de Navarra	EUG
+HSMS-0307	HSMS-0307-0001	Francesc Eiximenis	Libro de las donas	DON
+HSMS-0308	HSMS-0308-0001	Haitón de Korykos	Flor de las historias de Oriente	FYO
+HSMS-0308	HSMS-0308-0002	Marco Polo	Libro de Marco Polo	MRP
+HSMS-0308	HSMS-0308-0003	Juan Fernández de Heredia	Libro de actoridades / Ram de flors	RAM
+HSMS-0308	HSMS-0308-0004	pseudo-Aristóteles	De secreto secretorum	SEC
+HSMS-0309	HSMS-0309-0001	pseudo-Dionisio Catón	Traslación del muy excelente doctor Catón	DC1
+HSMS-0310	HSMS-0310-0001	Sancho IV el Bravo, rey de Castilla y León	Castigos y documentos para bien vivir	CD1
+HSMS-0310	HSMS-0310-0002	Pedro Gómez Barroso, obispo de Cartagena	Libro del consejo y de los consejeros	CC1
+HSMS-0311	HSMS-0311-0001	Vasco Ramírez de Guzmán, arcediano de Toledo	Prólogo a la traducción de Salustio	SL3
+HSMS-0311	HSMS-0311-0002	Caius Salustius Crispus	Conjuración de Catilina	SLM
+HSMS-0311	HSMS-0311-0003	Caius Salustius Crispus	Guerra de Yugurtha	SL3
+HSMS-0312	HSMS-0312-0001	Ischaq Israeli, rabí	Tratado de las fiebres	FIE
+HSMS-0313	HSMS-0313-0001	Alfonso Martínez de Toledo, arcipreste de Talavera de la Reina	Corbacho	CBO
+HSMS-0314	HSMS-0314-0001	Hernando de Talavera, arzobispo de Granada	Avisación a la virtuosa y muy noble señora doña María Pacheco, condesa de Benavente, de cómo se debe cada día ordenar y ocupar para que expienda bien su tiempo	VES
+HSMS-0314	HSMS-0314-0002	Hernando de Talavera, arzobispo de Granada	Tratado provechoso que demuestra cómo en el vestir y calzar comúnmente se cometen muchos pecados y aun también en el comer y en el beber	VES
+HSMS-0315	HSMS-0315-0001	Teodorico Borgognoni	Cirugía	TED
+HSMS-0316	HSMS-0316-0001	Honoré Bouvet	Árbol de batallas	ARB
+HSMS-0317	HSMS-0317-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFG
+HSMS-0317	HSMS-0317-0002	desconocido	Leyes del estilo	AC2
+HSMS-0318	HSMS-0318-0001	Diego Fernández de Mendoza	Linajes de España - Libro de los blasones de reyes y grandes señores	BLA
+HSMS-0319	HSMS-0319-0001	desconocido	Arte de bien morir, versión QS	AM1
+HSMS-0319	HSMS-0319-0002	desconocido	Breve confesionario	AM1
+HSMS-0320	HSMS-0320-0001	desconocido	Poema de Fernán González	PFG
+HSMS-0321	HSMS-0321-0001	Alfonso Chirino	Menor daño de la medicina	CHI
+HSMS-0321	HSMS-0321-0002	desconocido	Receta para la ijada	RCT
+HSMS-0321	HSMS-0321-0003	Francisco Núñez	Receta para quien tiene amortiguamiento en el corazón	RCT
+HSMS-0321	HSMS-0321-0004	desconocido	Simiente de hinojo y de anís y simiento de apio muy limpio	RCT
+HSMS-0321	HSMS-0321-0005	desconocido	Oración para las lombrices	RCT
+HSMS-0321	HSMS-0321-0006	desconocido	Receta para hacer cámaras	RCT
+HSMS-0321	HSMS-0321-0007	desconocido	Ungüento para las plantas de los pies	RCT
+HSMS-0321	HSMS-0321-0008	Doctor de las Moralejas	Receta del Doctor de las Moralejas para las lombrices	RCT
+HSMS-0321	HSMS-0321-0009	desconocido	Recetas para los dientes, las encías y la boca	RCT
+HSMS-0321	HSMS-0321-0010	desconocido	Receta para aclarar la voz	RCT
+HSMS-0321	HSMS-0321-0011	Doctor de las Moralejas	Receta del Doctor de las Moralejas para la alfombra	RCT
+HSMS-0321	HSMS-0321-0012	desconocido	Receta probada para la tos	RCT
+HSMS-0321	HSMS-0321-0013	desconocido	Receta para mordedura de can rabioso u otra bestia que rabie	RCT
+HSMS-0321	HSMS-0321-0014	desconocido	Receta para los dientes, las encías y la boca	RCT
+HSMS-0321	HSMS-0321-0015	desconocido	Receta para aclarar la voz	RCT
+HSMS-0321	HSMS-0321-0016	desconocido	Receta de cómo se hacen los ungüentos del hígado y del bazo	RCT
+HSMS-0322	HSMS-0322-0001	desconocido	Leyes del estilo	BC1
+HSMS-0323	HSMS-0323-0001	Fernando de Rojas	Tragicomedia de Calisto y Melibea	C17
+HSMS-0324	HSMS-0324-0001	Juan de Flores	Triunfo de amor	TR2
+HSMS-0325	HSMS-0325-0001	Macer	Macer herbolario	MAC
+HSMS-0325	HSMS-0325-0002	Anaro, rey de Arabia	Carta del rey de Arabia enviada al emperador	MAC
+HSMS-0326	HSMS-0326-0001	desconocido	Tesoro de los remedios	TES
+HSMS-0327	HSMS-0327-0001	Martín Pérez	Libro de las confesiones III	CF3
+HSMS-0328	HSMS-0328-0001	Martín Pérez	Diccionario eclesiástico	DTM
+HSMS-0329	HSMS-0329-0001	desconocido	Sermones contra los judíos y moros	SER
+HSMS-0330	HSMS-0330-0001	Lucas de Tuy, obispo de Tuy	Crónica del tudense - Chronicon Mundi	TUY
+HSMS-0330	HSMS-0330-0002	Isidorus Hispalensis	Crónica de San Isidoro - Libro de san Isidoro menor	ICR
+HSMS-0330	HSMS-0330-0003	Isidorus Hispalensis	Historia de los godos	IHG
+HSMS-0331	HSMS-0331-0001	Alfonso X el Sabio, rey de Castilla y León	Setenario	SET
+HSMS-0331	HSMS-0331-0004	Alfonso X el Sabio, rey de Castilla y León	General estoria 6	GE6
+HSMS-0332	HSMS-0332-0001	Fores, licenciado en medicina	Tratado útil y muy provechoso contra toda pestilencia y aire corrupto	FOR
+HSMS-0333	HSMS-0333-0001	Fernando Álvarez	Regimiento contra la peste	ALV
+HSMS-0334	HSMS-0334-0001	Diego Álvarez Chanca	Tratado nuevo no menos útil que necesario en que se declara de que manera se ha de curar el mal de costado pestilencial	CHA
+HSMS-0335	HSMS-0335-0001	Paulus Orosius	Historia contra los paganos	ORS
+HSMS-0336	HSMS-0336-0001	Nicolás Bautista Monardes, doctor	Primera y Segunda y Tercera Partes de la Historia Medicinal: de las cosas que se traen de nuestras Indias Occidentales, que sirven en Medicina	MRD
+HSMS-0336	HSMS-0336-0002	Pedro de Osma y de Xara y Zejo	Carta al doctor Monardes	MRD
+HSMS-0337	HSMS-0337-0001	Juana, reina de Castilla y León	Leyes de Toro	LTO
+HSMS-0338	HSMS-0338-0001	Alfonso X el Sabio, rey de Castilla y León	Ordenamiento de las tafurerías	TFP
+HSMS-0339	HSMS-0339-0001	desconocido	Abreviación del Halconero	HLC
+HSMS-0339	HSMS-0339-0002	Juan II, rey de Castilla y León	Carta a Enrique IV sobre don Álvaro de Luna	EIV
+HSMS-0339	HSMS-0339-0003	Juan II, rey de Castilla y León	Carta a don Álvaro de Luna	LUN
+HSMS-0339	HSMS-0339-0004	Juan II, rey de Castilla y León	Carta a la condesa doña Juana Pimentel y el conde don Juan, mujer e hijo de don Álvaro de Luna	JPM
+HSMS-0340	HSMS-0340-0001	desconocido	Enrique fi de Oliva	OLI
+HSMS-0341	HSMS-0341-0001	pseudo-Dionisio Catón	Castigos y ejemplos de Catón	DC4
+HSMS-0342	HSMS-0342-0001	desconocido	Auto de los Reyes Magos	ARM
+HSMS-0343	HSMS-0343-0001	Antón López de Meta	Contienda del cuerpo y del alma	CCA
+HSMS-0344	HSMS-0344-0077	desconocido	Revelación de un hermitaño - Disputa del cuerpo y del ánima	DCA
+HSMS-0345	HSMS-0345-0001	desconocido	Revelación de un hermitaño - Disputa del cuerpo y del ánima	DAC
+HSMS-0346	HSMS-0346-0001	desconocido	Lazarillo de Tormes	LZ1
+HSMS-0347	HSMS-0347-0001	desconocido	Lazarillo de Tormes	LZ2
+HSMS-0348	HSMS-0348-0001	desconocido	Lazarillo de Tormes	LZ3
+HSMS-0349	HSMS-0349-0001	desconocido	Coplas hechas sobre el casamiento de la hija del Rey de España	CHR
+HSMS-0350	HSMS-0350-0001	Jorge Manrique	Coplas por la muerte de su padre	CMP
+HSMS-0351	HSMS-0351-0001	Juan Manuel, infante	Ordenamientos de Peñafiel de 1345	MOP
+HSMS-0351	HSMS-0351-0002	desconocido	Nota de presentación del Ordenamiento ante la Chancillería de Valladolid	MOP
+HSMS-0352	HSMS-0352-0001	Antoni Canals, inquisidor de Valencia	Carta a Don Jaime de Aragón, arzobispo de Valencia	VMZ
+HSMS-0352	HSMS-0352-0002	Gaius Valerius Maximus	Libro de Valerio Máximo	VMZ
+HSMS-0353	HSMS-0353-0001	Julián Gutiérrez de Toledo	Cura de la piedra y dolor de la ijada y cólica renal	CUR
+HSMS-0354	HSMS-0354-0001	Lucius Annaeus Seneca	Epístolas de Séneca a Lucilo	EPS
+HSMS-0354	HSMS-0354-0002	Leonardo Bruni d'Arezzo	Suma siquier introducción de filosofía moral	EPS
+HSMS-0355	HSMS-0355-0001	desconocido	Lazarillo de Tormes	LZ4
+HSMS-0356	HSMS-0356-0001	Bartholomaeus Anglicus	El libro de proprietatibus rerum	PDC
+HSMS-0357	HSMS-0357-0001	Alonso de Cervantes	Glosa famosísima sobre las coplas de don Jorge Manrique	GMA
+HSMS-0357	HSMS-0357-0002	Jorge Manrique	Coplas por la muerte de su padre	GMA
+HSMS-0358	HSMS-0358-0001	Rodrigo de Valdepeñas	Glosa religiosa y muy cristiana	GMB
+HSMS-0358	HSMS-0358-0002	Jorge Manrique	Coplas por la muerte de su padre	GMB
+HSMS-0359	HSMS-0359-0001	Diego de Barahona	Glosa a la obra de don Jorge Manrique	GMC
+HSMS-0359	HSMS-0359-0002	Jorge Manrique	Coplas por la muerte de su padre	GMC
+HSMS-0360	HSMS-0360-0001	Francisco de Guzmán	Glosa sobre la obra que hizo don George Manrrique	GMD
+HSMS-0360	HSMS-0360-0002	Jorge Manrique	Coplas por la muerte de su padre	GMD
+HSMS-0361	HSMS-0361-0001	Gonzalo de Figueroa	Dieciseis coplas glosadas	GME
+HSMS-0361	HSMS-0361-0002	Jorge Manrique	Coplas por la muerte de su padre	GME
+HSMS-0361	HSMS-0361-0003	desconocido	Salgan las palabras mias	GME
+HSMS-0361	HSMS-0361-0004	Gonzalo de Figueroa	Glosa a  la copla Salgan las palabras mias	GME
+HSMS-0361	HSMS-0361-0005	desconocido	Arded corazón arded	GME
+HSMS-0361	HSMS-0361-0006	Gonzalo de Figueroa	Glosa al villancico Arded corazón arded	GME
+HSMS-0361	HSMS-0361-0007	Lorenzo Ulloa Porcallo	Si te castiga el señor	GME
+HSMS-0361	HSMS-0361-0008	Gonzalo de Figueroa	Glosa a la copla Si te castiga el señor	GME
+HSMS-0361	HSMS-0361-0009	Gonzalo de Figueroa	O virgen preciosa no se como alabe	GME
+HSMS-0361	HSMS-0361-0010	Gonzalo de Figueroa	Pesebre dichoso que das aposento	GME
+HSMS-0361	HSMS-0361-0011	Gonzalo de Figueroa	Pesebre pesebre	GME
+HSMS-0361	HSMS-0361-0012	Gonzalo de Figueroa	O portal portal portal	GME
+HSMS-0361	HSMS-0361-0013	Gonzalo de Figueroa	Peregrinando la virgen	GME
+HSMS-0361	HSMS-0361-0014	Gonzalo de Figueroa	Al que oy nació en Belén	GME
+HSMS-0361	HSMS-0361-0015	Gonzalo de Figueroa	A Cristo recién nacido	GME
+HSMS-0361	HSMS-0361-0016	Gonzalo de Figueroa	Hoy es víspera del día	GME
+HSMS-0361	HSMS-0361-0017	Gonzalo de Figueroa	Post partum virgen preciosa	GME
+HSMS-0361	HSMS-0361-0018	Gonzalo de Figueroa	En un pesebrillo ajeno	GME
+HSMS-0361	HSMS-0361-0019	Gonzalo de Figueroa	Al niño que en ti nació	GME
+HSMS-0361	HSMS-0361-0020	Gonzalo de Figueroa	A la virgen singular	GME
+HSMS-0361	HSMS-0361-0021	Gonzalo de Figueroa	No basta mi sufrimiento	GME
+HSMS-0361	HSMS-0361-0022	Gonzalo de Figueroa	Pan del cielo pan del cielo	GME
+HSMS-0361	HSMS-0361-0023	Gonzalo de Figueroa	Mesa preciosa	GME
+HSMS-0361	HSMS-0361-0024	Gonzalo de Figueroa	Ay dios que dulce manjar	GME
+HSMS-0361	HSMS-0361-0025	Gonzalo de Figueroa	Gustemos del lectuario	GME
+HSMS-0361	HSMS-0361-0026	Gonzalo de Figueroa	Gustate & videte	GME
+HSMS-0361	HSMS-0361-0027	Gonzalo de Figueroa	Viva la gala	GME
+HSMS-0361	HSMS-0361-0028	Gonzalo de Figueroa	O que pan o que pan	GME
+HSMS-0361	HSMS-0361-0029	Gonzalo de Figueroa	Honrad aquesta invención	GME
+HSMS-0361	HSMS-0361-0030	Gonzalo de Figueroa	Bien haya quien hizo	GME
+HSMS-0361	HSMS-0361-0031	Gonzalo de Figueroa	El pan que descendió vivo del cielo	GME
+HSMS-0361	HSMS-0361-0032	Gonzalo de Figueroa	O que bocado	GME
+HSMS-0361	HSMS-0361-0033	Gonzalo de Figueroa	Quien quiere ser combidado	GME
+HSMS-0361	HSMS-0361-0034	Gonzalo de Figueroa	Todo el reino deste mundo	GME
+HSMS-0361	HSMS-0361-0035	Gonzalo de Figueroa	Pan del cielo cuerpo vivo	GME
+HSMS-0361	HSMS-0361-0036	Gonzalo de Figueroa	Domine labia mea	GME
+HSMS-0361	HSMS-0361-0037	Gonzalo de Figueroa	Almas vuestro santo esposo	GME
+HSMS-0361	HSMS-0361-0038	Gonzalo de Figueroa	Rico estás pobre portal	GME
+HSMS-0361	HSMS-0361-0039	Gonzalo de Figueroa	Hijo natural de dios	GME
+HSMS-0361	HSMS-0361-0040	Gonzalo de Figueroa	Quien le presta un paramento	GME
+HSMS-0361	HSMS-0361-0041	Gonzalo de Figueroa	Hoy nace dios en Belén	GME
+HSMS-0361	HSMS-0361-0042	Gonzalo de Figueroa	Para bien rey divinal	GME
+HSMS-0361	HSMS-0361-0043	Gonzalo de Figueroa	Donde lo mereciste	GME
+HSMS-0361	HSMS-0361-0044	Gonzalo de Figueroa	Dime cuando mereció	GME
+HSMS-0361	HSMS-0361-0045	Gonzalo de Figueroa	Horas de la cruz traducidas del latín	GME
+HSMS-0361	HSMS-0361-0046	Gonzalo de Figueroa	Rumor maximae letitiae	GME
+HSMS-0361	HSMS-0361-0047	Gonzalo de Figueroa	O vere mundo salvator	GME
+HSMS-0361	HSMS-0361-0048	Gonzalo de Figueroa	Pues nuestra carne de tierra	GME
+HSMS-0361	HSMS-0361-0049	Gonzalo de Figueroa	Mira mira pecador	GME
+HSMS-0361	HSMS-0361-0050	Gonzalo de Figueroa	Per grauissimum dolorem	GME
+HSMS-0362	HSMS-0362-0001	Garci Ruiz de Castro	Glosa a las coplas de Jorge Manrique	GMF
+HSMS-0362	HSMS-0362-0002	Jorge Manrique	Coplas por la muerte de su padre	GMF
+HSMS-0362	HSMS-0362-0003	Garci Ruiz de Castro	Coplas añadidas a las de don Jorge Manrique	GMF
+HSMS-0363	HSMS-0363-0001	Luis de Aranda	Glosa de moral sentido	GMG
+HSMS-0363	HSMS-0363-0002	Jorge Manrique	Coplas por la muerte de su padre	GMG
+HSMS-0364	HSMS-0364-0001	Jorge de Montemayor	Glosa sobre las coplas de don Jorge Manrique	GMH
+HSMS-0364	HSMS-0364-0002	Jorge Manrique	Coplas por la muerte de su padre	GMH
+HSMS-0365	HSMS-0365-0001	Jorge de Montemayor	Glosa de diez coplas de don Jorge Manrique	GMI
+HSMS-0365	HSMS-0365-0002	Jorge Manrique	Coplas por la muerte de su padre	GMI
+HSMS-0366	HSMS-0366-0001	Luis Pérez Sarabia	Glosa famosa sobre las coplas de don Jorge Manrique	GMJ
+HSMS-0366	HSMS-0366-0002	Jorge Manrique	Coplas por la muerte de su padre	GMJ
+HSMS-0366	HSMS-0366-0003	Luis Pérez Sarabia	Loores de nuestra señora	GMJ
+HSMS-0367	HSMS-0367-0001	Jorge Manrique	Coplas por la muerte de su padre	GMK
+HSMS-0367	HSMS-0367-0002	Jorge de Montemayor	Glosa sobre las coplas de don Jorge Manrique	GMK
+HSMS-0368	HSMS-0368-0001	Gregorio Silvestre	Glosa a las coplas de Jorge Manrique	GML
+HSMS-0368	HSMS-0368-0002	Jorge Manrique	Coplas por la muerte de su padre	GML
+HSMS-0369	HSMS-0369-0001	Gonzalo de Figueroa	Glosa sobre las coplas de Jorge Manrique	GMM
+HSMS-0369	HSMS-0369-0002	Jorge Manrique	Coplas por la muerte de su padre	GMM
+HSMS-0370	HSMS-0370-0001	Jorge Manrique	Coplas por la muerte de su padre	GMN
+HSMS-0370	HSMS-0370-0002	desconocido	Glosa a las coplas de Jorge Manrique	GMN
+HSMS-0371	HSMS-0371-0001	Agustín Farfán	Tratado breve de medicina y de todas las enfermedades	TBM
+HSMS-0372	HSMS-0372-0001	Gregorio López	Tesoro de medicinas para diversas enfermedades	TMD
+HSMS-0373	HSMS-0373-0004	desconocido	El libro binario	BIN
+HSMS-0374	HSMS-0374-0001	desconocido	Fuero general de Navarra, versión B	FND
+HSMS-0375	HSMS-0375-0001	desconocido	Fuero general de Navarra, versión C	FNF
+HSMS-0376	HSMS-0376-0001	desconocido	Fuero general de Navarra, versión B	FNG
+HSMS-0376	HSMS-0376-0002	desconocido	Liber regum	FNG
+HSMS-0376	HSMS-0376-0003	desconocido	Linaje de Rodrigo Díaz, el Campeador	FNG
+HSMS-0376	HSMS-0376-0004	desconocido	Anales navarro-aragoneses	FNG
+HSMS-0377	HSMS-0377-0001	desconocido	Fuero general de Navarra, versión B	FNH
+HSMS-0377	HSMS-0377-0002	desconocido	Juramento de los judíos	FNH
+HSMS-0377	HSMS-0377-0003	desconocido	Juramento del rey de Navarra a su pueblo	FNH
+HSMS-0378	HSMS-0378-0001	desconocido	Fuero general de Navarra, versión B	FNI
+HSMS-0379	HSMS-0379-0001	desconocido	Fuero general de Navarra, versión A	FNJ
+HSMS-0379	HSMS-0379-0002	Thibault II, rey de Navarra	Ley sobre las muertes accidentales	FNJ
+HSMS-0380	HSMS-0380-0001	desconocido	Fuero general de Navarra, versión B	FNK
+HSMS-0380	HSMS-0380-0002	desconocido	Deberes del abad de Montearagón hacia el rey de Navarra	FNK
+HSMS-0380	HSMS-0380-0003	desconocido	Deberes del obispo de Pamplona hacia el rey de Navarra	FNK
+HSMS-0380	HSMS-0380-0004	Thibault II, rey de Navarra	Ley sobre las muertes accidentales	FNK
+HSMS-0380	HSMS-0380-0005	Felipe III, rey de Navarra	Mejoramiento del fuero general de Navarra, 1342	FNK
+HSMS-0380	HSMS-0380-0006	desconocido	Manera cuando han a levantar rey en Navarra	FNK
+HSMS-0380	HSMS-0380-0007	desconocido	Del tratamiento otorgado a los hijos de los reyes de Navarra mientras están en niñez o mancebía	FNK
+HSMS-0380	HSMS-0380-0008	desconocido	De las comandas del rey de Navarra	FNK
+HSMS-0380	HSMS-0380-0009	desconocido	Fuero general de Navarra, versión B	FNK
+HSMS-0380	HSMS-0380-0010	desconocido	Ley sobre la destrucción de las viñas en Navarra	FNK
+HSMS-0380	HSMS-0380-0011	Felipe III, rey de Navarra	Ordenanza real sobre los homicidas, 1331	FNK
+HSMS-0381	HSMS-0381-0001	desconocido	Fuero general de Navarra, versión C	FNL
+HSMS-0382	HSMS-0382-0001	desconocido	Fuero general de Navarra, versión C	FNM
+HSMS-0383	HSMS-0383-0001	desconocido	Fuero general de Navarra, versión C	FNN
+HSMS-0384	HSMS-0384-0001	desconocido	Fuero general de Navarra, versión B	FNO
+HSMS-0385	HSMS-0385-0001	desconocido	Fuero general de Navarra, versión C	FNP
+HSMS-0386	HSMS-0386-0001	desconocido	Fuero general de Navarra, versión A	FNQ
+HSMS-0386	HSMS-0386-0002	Thibault II, rey de Navarra	Ley sobre las muertes accidentales	FNQ
+HSMS-0387	HSMS-0387-0001	desconocido	Fuero general de Navarra, versión C	FNR
+HSMS-0387	HSMS-0387-0002	desconocido	Linaje de los reyes de España	FNR
+HSMS-0388	HSMS-0388-0001	desconocido	Fuero general de Navarra	FNS
+HSMS-0389	HSMS-0389-0001	desconocido	Libro del Anticristo	AXP
+HSMS-0389	HSMS-0389-0002	desconocido	Libro del juicio final	AXP
+HSMS-0389	HSMS-0389-0003	pseudo-San Vicente Ferrer	Sermón Ecce positus est hic in ruinam	AXP
+HSMS-0390	HSMS-0390-0001	desconocido	Horas devotísimas y contemplativas de la pasión de Jesucristo	HDC
+HSMS-0390	HSMS-0390-0002	desconocido	Misa de las cinco llagas	HDC
+HSMS-0391	HSMS-0391-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H02
+HSMS-0392	HSMS-0392-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H03
+HSMS-0393	HSMS-0393-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H04
+HSMS-0394	HSMS-0394-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H05
+HSMS-0395	HSMS-0395-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H06
+HSMS-0396	HSMS-0396-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H07
+HSMS-0397	HSMS-0397-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H08
+HSMS-0398	HSMS-0398-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H09
+HSMS-0399	HSMS-0399-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H10
+HSMS-0400	HSMS-0400-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H11
+HSMS-0401	HSMS-0401-0001	desconocido	Historia del muy valiente y esforzado Clámades, hijo del rey de Castilla, y de la linda Claramonda, hija del rey de Tuscana	H12
+HSMS-0402	HSMS-0402-0004	Odo de Chériton	Libro de los gatos	GAT
+HSMS-0403	HSMS-0403-0001	Ruberto de Nola	Libro de cocina	RN25
+HSMS-0404	HSMS-0404-0001	Ruberto de Nola	Libro de cocina	RN29
+HSMS-0405	HSMS-0405-0002	desconocido	Libro de los engaños	SDA
+HSMS-0405	HSMS-0405-0006	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUD
+HSMS-0406	HSMS-0406-0002	desconocido	Libro de los engaños	SDB
+HSMS-0407	HSMS-0407-0001	Giovanni Boccaccio	Fiammetta	FIA
+HSMS-0408	HSMS-0408-0001	Francisco Quirós	Epigrama	AXE
+HSMS-0408	HSMS-0408-0002	Luis de Lucena	Repetición de amores	AXE
+HSMS-0408	HSMS-0408-0003	Villoslada, bachiller	Peroración, prosa	AXE
+HSMS-0408	HSMS-0408-0004	Villoslada, bachiller	Peroración, verso	AXE
+HSMS-0408	HSMS-0408-0005	Luis de Lucena	Arte de ajedrez	AXE
+HSMS-0409	HSMS-0409-0001	Lucas Fernández	Comedia de Bras-Gil	FEG
+HSMS-0409	HSMS-0409-0002	Lucas Fernández	Diálogo para cantar	FEG
+HSMS-0409	HSMS-0409-0003	Lucas Fernández	Farsa o cuasi comedia 1	FEG
+HSMS-0409	HSMS-0409-0004	Lucas Fernández	Farsa o cuasi comedia 2	FEG
+HSMS-0409	HSMS-0409-0005	Lucas Fernández	Egloga o farsa del nacimiento de nuestro señor Jesucristo	FEG
+HSMS-0409	HSMS-0409-0006	Lucas Fernández	Auto o farsa del nacimiento de nuestro señor Jesucristo	FEG
+HSMS-0409	HSMS-0409-0007	Lucas Fernández	Auto de la pasión	FEG
+HSMS-0410	HSMS-0410-0001	Pedro Núñez de Avendaño	Aviso de cazadores y de caza	NA4
+HSMS-0411	HSMS-0411-0001	Pedro Núñez de Avendaño	Aviso de cazadores y de caza	NA9
+HSMS-0412	HSMS-0412-0001	desconocido	El libro de la oración de Sor María de Santo Domingo	MSD
+HSMS-0413	HSMS-0413-0001	Hernán López de Yanguas	Problemas	YP18
+HSMS-0413	HSMS-0413-0002	Hernán López de Yanguas	Preguntas	YP18
+HSMS-0414	HSMS-0414-0001	Hernán López de Yanguas	Dichos de los siete sabios de Grecia	YD2
+HSMS-0415	HSMS-0415-0001	Hernán López de Yanguas	Dichos de los siete sabios de Grecia	YD3
+HSMS-0416	HSMS-0416-0001	Hernán López de Yanguas	Dichos de los siete sabios de Grecia	YD9
+HSMS-0417	HSMS-0417-0001	Hernán López de Yanguas	Farsa del mundo y moral	YM4
+HSMS-0418	HSMS-0418-0001	Hernán López de Yanguas	Farsa del mundo y moral	YM8
+HSMS-0419	HSMS-0419-0001	Hernán López de Yanguas	Farsa turquesana	YFT
+HSMS-0420	HSMS-0420-0001	Hernán López de Yanguas	Farsa de la Natividad	YFN
+HSMS-0420	HSMS-0420-0002	Diego Mesía de Aranda	Coplas	YFN
+HSMS-0421	HSMS-0421-0001	Hernán López de Yanguas	Égloga de la Natividad	YEN
+HSMS-0422	HSMS-0422-0001	Juan del Encina	Argumento de la Égloga de Plácida y Victoriano	YND
+HSMS-0422	HSMS-0422-0002	Juan del Encina	Égloga de Plácida y Victoriano	YND
+HSMS-0422	HSMS-0422-0003	Pedro de Cartagena	Qué cosa es amor	YND
+HSMS-0422	HSMS-0422-0004	Hernán López de Yanguas	Nunc dimittis trovado	YND
+HSMS-0423	HSMS-0423-0001	Hernán López de Yanguas	Diálogo del mosquito	YDM
+HSMS-0424	HSMS-0424-0001	Hernán López de Yanguas	Triunfos de locura	YTL
+HSMS-0425	HSMS-0425-0001	Hernán López de Yanguas	Farsa de la concordia	YFC
+HSMS-0425	HSMS-0425-0002	Hernán López de Yanguas	Dedicación a don Francisco de la Cueva	YFC
+HSMS-0426	HSMS-0426-0001	Hernán López de Yanguas	Problemas	YP2
+HSMS-0426	HSMS-0426-0002	Hernán López de Yanguas	El bachiller Hernán López al lector	YP2
+HSMS-0426	HSMS-0426-0003	Hernán López de Yanguas	Farsa del mundo y moral	YP2
+HSMS-0426	HSMS-0426-0004	Hernán López de Yanguas	Demanda que hizo un galán acerca de la división de la cosmografía	YP2
+HSMS-0427	HSMS-0427-0001	Hernán López de Yanguas	Problemas	YP3A
+HSMS-0428	HSMS-0428-0001	Hernán López de Yanguas	Problemas	YP3B
+HSMS-0429	HSMS-0429-0001	Hernán López de Yanguas	Problemas	YP5
+HSMS-0430	HSMS-0430-0001	Hernán López de Yanguas	Problemas	YP68
+HSMS-0431	HSMS-0431-0001	Alonso Rodríguez de Tudela	Carta al señor don Hernando Enríquez	SIH
+HSMS-0431	HSMS-0431-0002	Juan de Mena	Proemio al rey don Juan el segundo	SIH
+HSMS-0431	HSMS-0431-0003	Homero	Sumas de la Ilíada de Homero	SIH
+HSMS-0432	HSMS-0432-0120	Rodrigo Cota	Diálogo entre el Amor y un viejo	CDA
+HSMS-0432	HSMS-0432-0121	Rodrigo Cota	Esparza en que descubre las propiedades del amor	CDA
+HSMS-0433	HSMS-0433-0001	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUH
+HSMS-0434	HSMS-0434-0004	Honoré d’Autun	Lucidario romanceado	LUR
+HSMS-0435	HSMS-0435-0001	Pedro Manuel Jiménez de Urrea	Penitencia de amor	PDA
+HSMS-0435	HSMS-0435-0002	Pedro Manuel Jiménez de Urrea	Otras coplas suyas sobre la vida de este mundo	PDA
+HSMS-0435	HSMS-0435-0003	Pedro Manuel Jiménez de Urrea	Una música que hace a su amiga	PDA
+HSMS-0435	HSMS-0435-0004	Pedro Manuel Jiménez de Urrea	Otra obra suya llamada desesperación de amor	PDA
+HSMS-0435	HSMS-0435-0005	Pedro Manuel Jiménez de Urrea	Sobre las siete palabras que dijo Nuestro señor en la cruz	PDA
+HSMS-0435	HSMS-0435-0006	Pedro Manuel Jiménez de Urrea	Otras suyas a una hermita de Nuestra Señora	PDA
+HSMS-0436	HSMS-0436-0001	Pedro López de Ayala, canciller mayor de Castilla y León	Rimado de palacio	RIM
+HSMS-0437	HSMS-0437-0002	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUG
+HSMS-0438	HSMS-0438-0001	Diego Rodríguez de Almela	Valerio de las estorias escolásticas y de España	VHE
+HSMS-0438	HSMS-0438-0002	Diego Rodríguez de Almela	Tabla de los capítulos	VHE
+HSMS-0438	HSMS-0438-0003	Diego Rodríguez de Almela	Prólogo a don Juan Manrique, protonotario de la Santa Fe	VHE
+HSMS-0438	HSMS-0438-0004	Juan Manrique, protonotario de la Santa Fe	Carta de don Juan Manrique, protonotario de la Santa Fe	VHE
+HSMS-0438	HSMS-0438-0005	Juan Manrique, protonotario de la Santa Fe	Coplas de don Juan Manrique, protonotario de la Santa Fe	VHE
+HSMS-0438	HSMS-0438-0006	Diego Rodríguez de Almela	Respuesta de Diego Rodríguez de Almela	VHE
+HSMS-0439	HSMS-0439-0001	Diego Rodríguez de Almela	Compilación de las batallas campales	CBC
+HSMS-0439	HSMS-0439-0002	Diego Rodríguez de Almela	Letra sobre los matrimonios y casamientos	CBC
+HSMS-0439	HSMS-0439-0003	Diego Rodríguez de Almela	Escritura de cómo y por qué razón no se debe dividir los reinos y señoríos de España	CBC
+HSMS-0440	HSMS-0440-0001	Iñigo López de Mendoza, marqués de Santillana	Carta consolatoria al conde de Alba	BCF
+HSMS-0440	HSMS-0440-0002	Iñigo López de Mendoza, marqués de Santillana	Bías contra Fortuna	BCF
+HSMS-0441	HSMS-0441-0001	Alonso de Cartagena, obispo de Burgos	Oracional de Fernán Pérez	ORA
+HSMS-0441	HSMS-0441-0002	Fernán Pérez de Guzmán, señor de Batres	Letra mensajera a Alfonso de Cartagena	ORA
+HSMS-0441	HSMS-0441-0003	Alonso de Cartagena, obispo de Burgos	Apología sobre el salmo “Judicame Deus”	ORA
+HSMS-0441	HSMS-0441-0004	Johannes Chrysostomus	Tratado que demuestra y concluye que ninguna persona se daña o es dañada sino por sí misma, 1.1-55	ORA
+HSMS-0441	HSMS-0441-0005	Alonso de Cartagena, obispo de Burgos	Glosa y declaración sobre el dicho comienzo y prefacio de san Juan Crisóstomo	ORA
+HSMS-0441	HSMS-0441-0006	Fernán Pérez de Guzmán, señor de Batres	Coplas sobre Cartagena	ORA
+HSMS-0442	HSMS-0442-0001	Marco Polo	Libro de Marco Polo	LMP
+HSMS-0442	HSMS-0442-0002	Poggio Bracciolini	Tratado de micer Poggio florentino	LMP
+HSMS-0443	HSMS-0443-0001	Jean de Bourgogne	Viajes de Juan de Mandevilla	LMM
+HSMS-0444	HSMS-0444-0001	Bernhard von Breydenbach	Viaje de la Tierra Santa	VTS
+HSMS-0444	HSMS-0444-0002	Martín Martínez de Ampiés	Tratado de Roma	VTS
+HSMS-0445	HSMS-0445-0001	Fernando Mejía	Nobiliario vero	NOB
+HSMS-0446	HSMS-0446-0003	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUE
+HSMS-0447	HSMS-0447-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	MN6
+HSMS-0448	HSMS-0448-0001	Alvar Gómez de Castro	Obras que hay en este libro	VII
+HSMS-0448	HSMS-0448-0002	Alfonso Martínez de Toledo, arcipreste de Talavera de la Reina	Vida de san Isidoro, arzobispo de Sevilla	VII
+HSMS-0448	HSMS-0448-0003	Alfonso Martínez de Toledo, arcipreste de Talavera de la Reina	Vida del bienaventurado san Ildefonso	VII
+HSMS-0449	HSMS-0449-0001	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión primitiva	EEQ
+HSMS-0450	HSMS-0450-0001	Sancho IV el Bravo, rey de Castilla y León	Lucidario	CLU
+HSMS-0451	HSMS-0451-0001	Diego de Valera	Crónica de España	CDE
+HSMS-0452	HSMS-0452-0001	Gauberte Fabricio de Vagad	Crónica de Aragón	CVA
+HSMS-0453	HSMS-0453-0001	Alfonso de la Torre	Visión deleitable	VID
+HSMS-0454	HSMS-0454-0001	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión primitiva	EEM
+HSMS-0455	HSMS-0455-0001	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión primitiva	EET
+HSMS-0456	HSMS-0456-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Leyes hechas por la brevedad y orden de los pleitos	BPS
+HSMS-0457	HSMS-0457-0001	Alfonso X el Sabio, rey de Castilla y León	Estoria de España, versión crítica	EES
+HSMS-0458	HSMS-0458-0001	Lope de Moros	Razón de amor con los denuestos del agua y el vino	RDM
+HSMS-0458	HSMS-0458-0002	desconocido	Los diez mandamientos	RDM
+HSMS-0459	HSMS-0459-0001	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUA
+HSMS-0460	HSMS-0460-0001	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUI
+HSMS-0461	HSMS-0461-0001	Flavius Renatus Vegetius	Libro de Vegecio de la caballería y del arte de las batallas	VGP
+HSMS-0462	HSMS-0462-0002	desconocido	Historia de la doncella Teodor	HDT
+HSMS-0463	HSMS-0463-0001	Sancho IV el Bravo, rey de Castilla y León	Lucidario	LUB
+HSMS-0463	HSMS-0463-0002	desconocido	Vida de San Amaro	LUB
+HSMS-0464	HSMS-0464-0001	Manuel Dies, barón de Andilla	Libro de albeitería	ABM
+HSMS-0465	HSMS-0465-0001	Alonso de Cartagena, obispo de Burgos	Doctrinal de los caballeros	C87
+HSMS-0466	HSMS-0466-0001	desconocido	Refranes glosados	RFG
+HSMS-0467	HSMS-0467-0001	Diego Calleja, S.J.	Vida de la Madre Juana Inés de la Cruz	SJI
+HSMS-0468	HSMS-0468-0001	Diego de San Pedro	Tratado de amores de Arnalte y Lucenda	AYL
+HSMS-0468	HSMS-0468-0002	Diego de San Pedro	Esta es la triste morada	AYL
+HSMS-0468	HSMS-0468-0003	Diego de San Pedro	Vedes aquí la memoria	AYL
+HSMS-0468	HSMS-0468-0004	Diego de San Pedro	La más alta maravilla	AYL
+HSMS-0468	HSMS-0468-0005	Diego de San Pedro	Canción	AYL
+HSMS-0468	HSMS-0468-0006	Diego de San Pedro	En lo poco que esperanza pesa	AYL
+HSMS-0468	HSMS-0468-0007	Diego de San Pedro	Este triste más que hombre	AYL
+HSMS-0469	HSMS-0469-0001	Alfonso Buenhombre, obispo de Marruecos	Prólogo del trasladador	ERI
+HSMS-0469	HSMS-0469-0002	Samuel Abu Nasr Ibn Abbas	Carta de rabí Samuel a rabí Isaac	ERI
+HSMS-0469	HSMS-0469-0003	pseudo-Poncio Pilato	Carta que envió Poncio Pilato al emperador Tiberio sobre la muerte de Cristo	ERI
+HSMS-0470	HSMS-0470-0001	desconocido	Estatutos del cabildo de la iglesia de Santa María de Lequeitio	LEQ
+HSMS-0471	HSMS-0471-0001	Alfonso VIII, rey de Castilla	Fuero de Alcaraz	ALC
+HSMS-0472	HSMS-0472-0001	Andrés de Li	Repertorio de los tiempos	REP
+HSMS-0472	HSMS-0472-0002	Bernat de Granollacs, maestro en artes de Barcelona	Lunario	REP
+HSMS-0473	HSMS-0473-0001	Juan Arias Dávila, Obispo de Segovia	Sinodal de Aguilafuente	SAF
+HSMS-0474	HSMS-0474-0001	Francisco de Morais Cabral	Palmerín de Inglaterra - libro primero	PM1
+HSMS-0475	HSMS-0475-0001	Luis Hurtado de Toledo; Francisco de Morais Cabral	Palmerín de Inglaterra - libro segundo	PM2
+HSMS-0476	HSMS-0476-0001	Pedro de Luján	Silves de la Selva	SDS
+HSMS-0477	HSMS-0477-0001	Francisco Vázquez	Primaleón	PRM
+HSMS-0478	HSMS-0478-0001	Francisco de Enciso Zárate	La crónica del muy valiente y esforzado caballero Platir	PLT
+HSMS-0479	HSMS-0479-0001	Feliciano de Silva	Amadís de Grecia, libro IX de Amadís	AG9
+HSMS-0480	HSMS-0480-0003	Jacobo	Vida de Santa Pelagia	PLG
+HSMS-0481	HSMS-0481-0001	desconocido	Cronicón romanceado de Cardeña	CRD
+HSMS-0481	HSMS-0481-0002	desconocido	Anales de Cardeña	CRD
+HSMS-0481	HSMS-0481-0003	desconocido	Cronicón de historia de Roma	CRD
+HSMS-0482	HSMS-0482-0001	Alfonso XI, rey de Castilla y León	Ordenamiento de Madrid	OMD
+HSMS-0483	HSMS-0483-0001	Francisco Jiménez de Cisneros 	Constituciones del arzobispado de Toledo	CAT
+HSMS-0483	HSMS-0483-0002	Francisco Jiménez de Cisneros 	La tabla de lo que han de enseñar alos niños	CAT
+HSMS-0484	HSMS-0484-0001	Alonso Fernández de Madrigal, el Tostado, obispo de Ávila	Breve forma de confesión	BFC
+HSMS-0484	HSMS-0484-0002	Hernando de Talavera, arzobispo de Granada	Confesión general	BFC
+HSMS-0484	HSMS-0484-0003	Alonso de Córdoba	Adoración al crucifijo	BFC
+HSMS-0485	HSMS-0485-0001	desconocido	Capítulos de las leyes de la hermandad en el reino de Aragón	CSH
+HSMS-0486	HSMS-0486-0001	Jean Gerson	Pasión del eterno príncipe Jesucristo	PEP
+HSMS-0486	HSMS-0486-0002	pseudo-Poncio Pilato	Carta que envió Poncio Pilato al emperador Tiberio sobre la muerte de Cristo	PEP
+HSMS-0486	HSMS-0486-0003	pseudo-Publio Léntulo	Letra al senado y pueblo romano	PEP
+HSMS-0487	HSMS-0487-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Ordenanzas reales sobre los escribanos de la ciudad de Sevilla	OES
+HSMS-0488	HSMS-0488-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Ordenanzas reales de la ciudad de Sevilla	OSE
+HSMS-0489	HSMS-0489-0001	Antonio de Nebrija	Las introducciones latinas	ILC
+HSMS-0490	HSMS-0490-0001	Enrique de Aragón, marqués de Villena	Los doce trabajos de Hércules	THC
+HSMS-0491	HSMS-0491-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Declaración de la pragmática de las mulas	OMU
+HSMS-0492	HSMS-0492-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Ordenanza de la manera que han de vender los brocados y sedas y paños	OBS
+HSMS-0492	HSMS-0492-0002	desconocido	Coplas a la Virgen María	OBS
+HSMS-0493	HSMS-0493-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Ordenanzas reales sobre los paños	OPA
+HSMS-0494	HSMS-0494-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Capítulos de gobernadores, asistentes y corregidores	CGC
+HSMS-0495	HSMS-0495-0001	Fernando V, rey de Aragón e Isabel I, reina de Castilla y León	Cuaderno de las leyes nuevas de la hermandad	LNH
+HSMS-0496	HSMS-0496-0001	Alfonso de Palencia	Batalla campal de los lobos y los perros	BLP
+HSMS-0497	HSMS-0497-0001	Girolamo Savonarola	Exposición sobre el salmo miserere mei Deus	EPM
+HSMS-0498	HSMS-0498-0001	Pedro de Gracia Dei	La crianza y virtuosa doctrina	CVD
+HSMS-0499	HSMS-0499-0001	Diego de Muros III, obispo de Oviedo	Exhortación a los reyes nuestros señores sobre el caso acaecido	EXR
+HSMS-0500	HSMS-0500-0001	Íñigo de Mendoza	De las ceremonias de la misa	CDM
+HSMS-0501	HSMS-0501-0001	Fernando Álvarez	Regimiento contra la peste	RPS
+HSMS-0502	HSMS-0502-0001	Antonio de Urrea	Proemio a las Coplas de contemptu mundi	CMU
+HSMS-0502	HSMS-0502-0002	Pedro de Portugal condestable	Coplas de contemptu mundi	CMU
+HSMS-0502	HSMS-0502-0003	Pedro de Portugal condestable	Glosa a las Coplas de contemptu mundi	CMU
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP1
+HSMS-0503	HSMS-0503-0002	Carlos I	Privilegio	LOP1
+HSMS-0503	HSMS-0503-0003	Carlos I	Privilegio	LOP1
+HSMS-0503	HSMS-0503-0004	Alfonso X el Sabio, rey de Castilla y León	Prólogo de las Siete partidas	LOP1
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP2
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP3
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP4
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP5
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP6
+HSMS-0503	HSMS-0503-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	LOP7
+HSMS-0504	HSMS-0504-0001	desconocido	Crónica del Cid	CCW
+HSMS-0505	HSMS-0505-0001	Pedro de Gracia Dei	Blasón general de todas las insignias del universo	BGI
+HSMS-0506	HSMS-0506-0001	Carlos I	Ordenanzas de buen gobierno de la villa de Valladolid	OVA
+HSMS-0507	HSMS-0507-0001	Petrus Hispanus	Tesoro de los pobres	TP24
+HSMS-0507	HSMS-0507-0002	Arnau de Vilanova	Regimiento de sanidad	TP24
+HSMS-0508	HSMS-0508-0001	Carlos I	Perdón general	PG22
+HSMS-0509	HSMS-0509-0001	Carlos I	Tasa de las mercaderías	CJP
+HSMS-0509	HSMS-0509-0002	desconocido	Coplas a Juan de Padilla	CJP
+HSMS-0510	HSMS-0510-0001	Carlos I	Carta de Carlos I a Valladolid, 1520-06-24	CCVA
+HSMS-0510	HSMS-0510-0002	Carlos I	Carta de Carlos I a Valladolid, 1520-06-24	CCVA
+HSMS-0510	HSMS-0510-0003	Concejo de Valladolid	Carta del Concejo de Valladolid a Carlos I, 1520-07-08	CCVA
+HSMS-0510	HSMS-0510-0004	Concejo de Valladolid	Carta del Concejo de Valladolid a Carlos I, 1520-07-08	CCVA
+HSMS-0511	HSMS-0511-0001	Alfonso X el Sabio, rey de Castilla y León	Fuero real	FRS
+HSMS-0512	HSMS-0512-0001	Petrus Hispanus	Tesoro de los pobres	TP52
+HSMS-0512	HSMS-0512-0002	Arnau de Vilanova	Regimiento de sanidad	TP52
+HSMS-0513	HSMS-0513-0001	Cofradía de Santiago	Primera regla de la Cofradía de Santiago	LCS
+HSMS-0513	HSMS-0513-0002	Cofradía de Santiago	Lista de cofrades de la Cofradía de Santiago, 1370-1385	LCS
+HSMS-0513	HSMS-0513-0003	Cofradía de Santiago	Armorial de la Cofradía de Santiago, 1370-1501	LCS
+HSMS-0513	HSMS-0513-0004	Cofradía de Santiago	Regla reformada de la Cofradía de Santiago	LCS
+HSMS-0513	HSMS-0513-0005	Cofradía de Santiago	Lista de cofrades de la Cofradía de Santiago, 1501	LCS
+HSMS-0513	HSMS-0513-0006	Cofradía de Santiago	Lista de cofrades de la Cofradía de Santiago, 1531	LCS
+HSMS-0513	HSMS-0513-0007	Cofradía de Santiago	Armorial de la Cofradía de Santiago, 1501-1650	LCS
+HSMS-0514	HSMS-0514-0001	Felipe II	Pragmática del precio del pan	PPP
+HSMS-0515	HSMS-0515-0001	Carlos I	Licencia de impresión	P57
+HSMS-0515	HSMS-0515-0002	Carlos I	Pragmática para remedio de las grandes carestías y desórdenes	P57
+HSMS-0515	HSMS-0515-0003	Carlos I	Pragmática sobre el precio de la carne	P57
+HSMS-0515	HSMS-0515-0004	Carlos I	Resoluciones de las cortes de Madrid de 1548	P57
+HSMS-0515	HSMS-0515-0005	Carlos I	Pragmática sobre los intereses en los préstamos	P57
+HSMS-0515	HSMS-0515-0006	Carlos I	Pragmática sobre la moneda de vellón	P57
+HSMS-0515	HSMS-0515-0007	Carlos I	Tabla de los capítulos que hay eneste volumen de pragmáticas	P57
+HSMS-0516	HSMS-0516-0001	Felipe II	Pragmática sobre la impresión y libros	P58
+HSMS-0517	HSMS-0517-0001	Felipe II	Suspensión dela pragmática sobre el revender de la lana	P59
+HSMS-0517	HSMS-0517-0002	Felipe II	Suspensión de la pragmática cerca del traer lienzos y paños	P59
+HSMS-0517	HSMS-0517-0003	Felipe II	Suspensión de la pragmática sobre el pasar paños a Portogal	P59
+HSMS-0517	HSMS-0517-0004	Felipe II	Suspensión de la pragmática sobre los revendedores de los ganados	P59
+HSMS-0517	HSMS-0517-0005	Felipe II	Pragmática sobre la parte que han de tener los jueces en las condenaciones que hicieren	P59
+HSMS-0517	HSMS-0517-0006	Felipe II	Pragmática sobre la impresión y libros	P59
+HSMS-0518	HSMS-0518-0001	Diego Montes	Instrucción y regimiento de guerra	IRG
+HSMS-0519	HSMS-0519-0001	desconocido	Libro del abad don Juan, señor de Montemayor	ADJ
+HSMS-0520	HSMS-0520-0001	desconocido	Libro del abad don Juan, señor de Montemayor	ADJ2
+HSMS-0521	HSMS-0521-0001	Fadrique Enríquez de Velasco	Carta que el Almirante de Castilla envió a la ciudad de Sevilla, en la cual da entera relación de las cosas sucedidas con la junta de las comunidades 	CAC
+HSMS-0521	HSMS-0521-0002	Junta de las Comunidades	Carta de la Junta de las Comunidades al Almirante de Castilla	CAC
+HSMS-0521	HSMS-0521-0003	Fadrique Enríquez de Velasco	Respuesta del Almirante de Castilla a la Junta de Comunidades	CAC
+HSMS-0521	HSMS-0521-0004	Fadrique Enríquez de Velasco	Carta del Almirante de Castilla a la ciudad de Toledo	CAC
+HSMS-0521	HSMS-0521-0005	Fadrique Enríquez de Velasco	Requerimiento que el Almirante hizo a la Junta de Comunidades	CAC
+HSMS-0521	HSMS-0521-0006	Fadrique Enríquez de Velasco	Carta que el Almirante, gobernador y virrey de estos reinos, envió a Sevilla 	CAC
+HSMS-0522	HSMS-0522-0001	Fray Juan de Plasencia	Doctrina cristiana en lengua española y tagala	TAG
+HSMS-0523	HSMS-0523-0001	desconocido	Carta y requerimiento de la ciudad de Sevilla	CRS
+HSMS-0524	HSMS-0524-0001	desconocido	Ordenanzas de la cofradía de Nuestra Señora de Gracia de Montilla	OCM
+HSMS-0525	HSMS-0525-0001	desconocido	Flores romanas	FRO
+HSMS-0526	HSMS-0526-0001	Bartolomé de las Casas	Brevísima relación de la destrucción de las Indias	CBR
+HSMS-0526	HSMS-0526-0002	desconocido	Carta y relación de los hechos de un capitán	CBR
+HSMS-0527	HSMS-0527-0001	Alfonso Ortiz, canónigo de Toledo	Tratado de la herida del rey	TDO
+HSMS-0527	HSMS-0527-0002	Alfonso Ortiz, canónigo de Toledo	Carta dirigida a la ínclita reina nuestra señora	TDO
+HSMS-0527	HSMS-0527-0003	Alfonso Ortiz, canónigo de Toledo	Tratado consolatorio a la princesa de Portugal	TDO
+HSMS-0527	HSMS-0527-0004	Alfonso Ortiz, canónigo de Toledo	Oración a los reyes en latín	TDO
+HSMS-0527	HSMS-0527-0005	Alfonso Ortiz, canónigo de Toledo	Oración a los reyes en romance	TDO
+HSMS-0527	HSMS-0527-0006	Alfonso Ortiz, canónigo de Toledo	Carta mensajera de la ciudad de Toledo a los reyes	TDO
+HSMS-0527	HSMS-0527-0007	Alfonso Ortiz, canónigo de Toledo	Carta mensajera del cabildo de la iglesia de Toledo a los reyes	TDO
+HSMS-0527	HSMS-0527-0008	Alfonso Ortiz, canónigo de Toledo	Tratado contra los errores del protonotario Juan de Lucena	TDO
+HSMS-0528	HSMS-0528-0001	Alonso de Alcaudete	Glosa sobre el romance «Ya se salía el rey moro de Granada	GA1
+HSMS-0528	HSMS-0528-0002	Alonso de Alcaudete	Glosa sobre el romance «Yo me adamara una amiga»	GA1
+HSMS-0528	HSMS-0528-0003	Alonso de Alcaudete	Glosa sobre el romance «Nuño vero, Nuño vero»	GA1
+HSMS-0528	HSMS-0528-0004	Alonso de Alcaudete	Canción «Oidme vos señora»	GA1
+HSMS-0528	HSMS-0528-0005	Alonso de Alcaudete	Canción «Esperanza mía»	GA1
+HSMS-0528	HSMS-0528-0006	Alonso de Alcaudete	Villancico «Tus ojos sanan señora»	GA1
+HSMS-0529	HSMS-0529-0001	Alonso de Alcaudete	Glosa sobre el romance «Tres cortes armara el rey»	GA2
+HSMS-0529	HSMS-0529-0002	Alonso de Alcaudete	Coplas sobre la toma de One	GA2
+HSMS-0529	HSMS-0529-0003	Alonso de Alcaudete	Glosa sobre el romance «Yo me levantara madre mañana de San Juan»	GA2
+HSMS-0529	HSMS-0529-0004	Alonso de Alcaudete	Villancico «De mi dicha no se espera»	GA2
+HSMS-0529	HSMS-0529-0005	Alonso de Alcaudete	Coplas sobre el cantar «Aquel caballero madre»	GA2
+HSMS-0529	HSMS-0529-0006	Alonso de Alcaudete	Coplas sobre el cantar «Llamávalo la doncella»	GA2
+HSMS-0530	HSMS-0530-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	T16
+HSMS-0531	HSMS-0531-0001	Alfonso X el Sabio, rey de Castilla y León	Siete partidas	T13
+HSMS-0531	HSMS-0531-0002	desconocido	Los diez mandamientos	T13
+HSMS-0532	HSMS-0532-0001	Pedro Alfonso de Portugal, conde de Barcelos	Crónica de 1344 (segunda redacción)	BQ1
+HSMS-0532	HSMS-0532-0002	Jacobo de Vitriaco, patriarca de Jerusalén	Historia de Jerusalén abreviada	BQ1
+HSMS-0533	HSMS-0533-0001	Hernán Cortés	Segunda carta de relación	2CR
+HSMS-0534	HSMS-0534-0001	Hernán Cortés	Tercera carta de relación	3CR
+HSMS-0535	HSMS-0535-0001	Hernán Cortés	Cuarta carta de relación	4CR
+HSMS-0535	HSMS-0535-0002	Pedro de Alvarado	Relación de Pedro de Alvarado a Hernán Cortés	4CR
+HSMS-0535	HSMS-0535-0003	Pedro de Alvarado	Otra relación de Pedro de Alvarado a Hernán Cortés	4CR
+HSMS-0535	HSMS-0535-0004	Diego Godoy	Relación de Diego Godoy a Hernán Cortés	4CR
+HSMS-0536	HSMS-0536-0001	Francisco Vázquez de Coronado	Residencia de Francisco Vázquez de Coronado	RVC
+HSMS-0536	HSMS-0536-0002	Francisco Vázquez de Coronado	Apelación de Francisco Vázquez de Coronado	AVC
+HSMS-0537	HSMS-0537-0001	Pedro de Castañeda de Nájera	Relación de la jornada de Cíbola	CIB
+HSMS-0538	HSMS-0538-0001	Bartolomé de las Casas	Tratado sobre la materia de los indios que se han hecho esclavos	CMI
+HSMS-0539	HSMS-0539-0001	Dionisio Cartujano	Compendio breve que trata de la manera de cómo se han de hacer las procesiones	CPR
+HSMS-0539	HSMS-0539-0002	Juan de Zumárraga	Argumentos contra la sobredicha doctrina	CPR
+HSMS-0540	HSMS-0540-0001	Álvar Núñez Cabeza de Vaca	Naufragios de Álvar Núñez Cabeza de Vaca	CVR
+HSMS-0540	HSMS-0540-0002	Pedro Hernández, escribano	Comentarios de Álvar Núñez Cabeza de Vaca	CVC
+HSMS-0541	HSMS-0541-0001	Juan Alemán, secretario de su magestad	Desafío de los reyes de Francia e Inglaterra	DFI
+HSMS-0542	HSMS-0542-0001	Gonzalo Fernández de Oviedo	Sumario de la natural historia de las Indias	NHI
+HSMS-0543	HSMS-0543-0001	Vicente de Zaldívar	Probanza de méritos de Vicente de Zaldívar	PMZ
+HSMS-0544	HSMS-0544-0001	Álvar Núñez Cabeza de Vaca	La relación que dio Álvar Núñez Cabeza de Vaca	RCV
+HSMS-0545	HSMS-0545-0001	Francisco Vázquez; Pedrarias de Almesto	Relación verdadera de la jornada de Omagua y Dorado	RJO
+HSMS-0546	HSMS-0546-0001	Francisco López de Mendoza Grajales	Relación de la jornada de Pedro Menéndez	RPM
+HSMS-0547	HSMS-0547-0001	Juan Rodríguez, escribano	Relación del espantable terremoto acontecido en Guatemala	RTG
+HSMS-0548	HSMS-0548-0001	Nicolás de Zaldívar y Oñate	Servicios de Vicente de Zaldívar	SVZ
+HSMS-0549	HSMS-0549-0001	Bartolomé de las Casas	Treinta proposiciones muy jurídicas	TPJ
+HSMS-0550	HSMS-0550-0001	Bartolomé de las Casas	Primer viaje de Cristóbal Colón	VCC
+HSMS-0550	HSMS-0550-0002	Bartolomé de las Casas	Tercer viaje de Cristóbal Colón	VCC
+HSMS-0551	HSMS-0551-0001	Francisco de Jerez	Verdadera relación de la conquista del Perú	VRP
+HSMS-0551	HSMS-0551-0002	Francisco de Jerez	Versos al Emperador	VRP
+HSMS-0552	HSMS-0552-0001	Pedro de Córdoba	Doctrina cristiana para instrucción e información de los indios	DCI
+HSMS-0553	HSMS-0553-0001	Álvar Núñez Cabeza de Vaca	Historia de las Indias del Nuovo Mondo	HIN
+HSMS-0554	HSMS-0554-0001	Eusebio Cremonensis	Vida y tránsito de San Jerónimo	SJ90
+HSMS-0555	HSMS-0555-0001	Juan del Encina	Égloga de tres pastores	ETP
+HSMS-0556	HSMS-0556-0001	Juan del Encina	Coplas de memento homo	CMH
+HSMS-0556	HSMS-0556-0002	Ambrosio Montesino	Coplas hechas por la pasión de Jesucristo	CMH
+HSMS-0556	HSMS-0556-0003	Juan del Encina	Villancico nuevo sobre el perdón de Santa María Magdalena	CMH
+HSMS-0557	HSMS-0557-0001	Ambrosio Montesino	Coplas hechas por la pasión de Jesucristo	CHP
+HSMS-0558	HSMS-0558-0001	Juan de Padilla	Prohemio al Laberinto del duque de Cádiz	LDC
+HSMS-0558	HSMS-0558-0002	Juan de Padilla	Laberinto del duque de Cádiz	LDC
+HSMS-0559	HSMS-0559-0001	desconocido	Relación de una carta enviada de Melilla a Sevilla	RTM
+HSMS-0559	HSMS-0559-0002	desconocido	Villancico «Que de burlas ni de veras con vuestro amo no partays peras»	RTM
+HSMS-0560	HSMS-0560-0001	Juana, reina de Castilla y León	Leyes de Toro	LTOP
+HSMS-0561	HSMS-0561-0001	Fadrique Enríquez de Ribera, Marqués de Tarifa	Relación del terremoto de Lisboa	RTL
+HSMS-0561	HSMS-0561-0002	desconocido	Canción «Vaya fuera la herejía»	RTL
+HSMS-0562	HSMS-0562-0001	Isabel de Portugal, reina consorte de Carlos I	Relación de la entrada en La Goleta	GOL
+HSMS-0563	HSMS-0563-0001	Joan Jofré	Relación de un castigo a luteranos de Oxford	OXF
+HSMS-0564	HSMS-0564-0001	Andrés de Burgos	Relación del rebato que dieron los turcos en la almadraba de Zahara	AZA
+HSMS-0565	HSMS-0565-0001	desconocido	Relación al prior de San Pablo de Córdoba	RTO
+HSMS-0565	HSMS-0565-0002	desconocido	Coplas en loor de Nuestra Señora la Virgen María	RTO
+HSMS-0566	HSMS-0566-0001	Hernando de Talavera, arzobispo de Granada	Breve doctrina y enseñanza	BDE
+HSMS-0567	HSMS-0567-0001	desconocido	Refranes glosados	RFG
+HSMS-0568	HSMS-0568-0001	Alonso de Fuentidueña	Título virginal de Nuestra Señora	VNS
+HSMS-0569	HSMS-0569-0001	Alfonso X el Sabio, rey de Castilla y León	Fuero Real	S77
+HSMS-0569	HSMS-0569-0002	desconocido	Vida de Barlaam y Josafat	S77
+HSMS-0569	HSMS-0569-0003	desconocido	De la mesquindad de la condición humana	S77
+HSMS-0569	HSMS-0569-0004	Johannes de Rupescissa	Ven amigo, no te partes de mí en el tiempo de la tribulación	S77
+HSMS-0569	HSMS-0569-0005	desconocido	Libro de José Abarimatía	S77
+HSMS-0569	HSMS-0569-0006	desconocido	Baladro del sabio Merlín con sus profecías	S77
+HSMS-0569	HSMS-0569-0007	desconocido	Título de la sante fe y creencia de los fieles	S77
+HSMS-0569	HSMS-0569-0008	desconocido	Demanda del Santo Grial	S77
+HSMS-0570	HSMS-0570-0001	León III, papa	Oración de las ordenanzas de la iglesia	OOI
+HSMS-0571	HSMS-0571-0002	pseudo-Aristóteles	Poridat de las poridades	PPL
+HSMS-0572	HSMS-0572-0001	Pedro Jiménez de Préjano	Lucero de la vida cristiana	VC99
+HSMS-0573	HSMS-0573-0001	Martín de Córdoba	Jardín de nobles doncellas	ND00
+HSMS-0574	HSMS-0574-0001	Diego de Torres	Pronóstico o juicio	PJN
+HSMS-0574	HSMS-0574-0002	Bartolomé de Torres Naharro	Romance del nacimiento de nuestro señor Jesucristo	PJN
+HSMS-0575	HSMS-0575-0001	Hernando de Talavera, arzobispo de Granada	Breve doctrina y enseñanza	CDR
+HSMS-0576	HSMS-0576-0001	Ramón de Llaviá	Prólogo hecho a la señora doña Francisquina de Bardají	CRL
+HSMS-0576	HSMS-0576-0002	Fernán Pérez de Guzmán, señor de Batres	Coplas de vicios e virtudes	CRL
+HSMS-0576	HSMS-0576-0003	Juan de Mena	Coplas contra los pecados mortales	CRL
+HSMS-0576	HSMS-0576-0004	Gómez Manrique, corregidor de Toledo	Coplas por la muerte de Mena	CRL
+HSMS-0576	HSMS-0576-0005	Fernán Pérez de Guzmán, señor de Batres	Confesión rimada	CRL
+HSMS-0576	HSMS-0576-0006	Fernán Pérez de Guzmán, señor de Batres	Contra los que dicen que Dios en este mundo ni da bien por bien ni mal por mal	CRL
+HSMS-0576	HSMS-0576-0007	Fernán Pérez de Guzmán, señor de Batres	Coplas a las nobles mujeres para su doctrina	CRL
+HSMS-0576	HSMS-0576-0008	Fray Iñigo de Mendoza	Dechado a la muy excelente reina doña Isabel	CRL
+HSMS-0576	HSMS-0576-0009	Jorge Manrique	Coplas por la muerte de su padre	CRL
+HSMS-0576	HSMS-0576-0010	Fray Iñigo de Mendoza	Coplas en vituperio de las malas mujeres y en loor de las buenas	CRL
+HSMS-0576	HSMS-0576-0011	Jorge Manrique	Coplas sobre qué es amor	CRL
+HSMS-0576	HSMS-0576-0012	Juan Alvarez Gato	Esparza de Juan Álvarez que se despide del mundo	CRL
+HSMS-0576	HSMS-0576-0013	Juan Alvarez Gato	Esparza a los compases que trae por divisa el duque de Alba	CRL
+HSMS-0576	HSMS-0576-0014	Juan de Mena	La flaca barquilla	CRL
+HSMS-0576	HSMS-0576-0015	Fernán Pérez de Guzmán, señor de Batres	Coronación de las cuatro virtudes cardinales	CRL
+HSMS-0576	HSMS-0576-0016	Ervías	Coplas de nuestra señora	CRL
+HSMS-0576	HSMS-0576-0017	Gómez Manrique, corregidor de Toledo	Los cuchillos de dolor de Nuestra Señora	CRL
+HSMS-0576	HSMS-0576-0018	Bachiller Fernán Ruiz de Sevilla	Coronación de nuestra señora	CRL
+HSMS-0576	HSMS-0576-0019	Gonzalo Martínez de Medina	Decir «Quién eres tú grande Aníbal»	CRL
+HSMS-0576	HSMS-0576-0020	Gonzalo Martínez de Medina	Decir «Por desconocencia se perdió la luz»	CRL
+HSMS-0576	HSMS-0576-0021	Fernán Sánchez Calavera	Decir «Señora muy linda sabed que os amo»	CRL
+HSMS-0576	HSMS-0576-0022	Gauberte Fabricio de Vagad	Razonamiento del monje con el caballero	CRL
+HSMS-0577	HSMS-0577-0001	desconocido	Libro de horas de Nuestra Señora	OP99
+HSMS-0578	HSMS-0578-0001	desconocido	Libro de horas de Nuestra Señora	OP02
+HSMS-0579	HSMS-0579-0001	Carlos I	Ejecutoria de hidalguía de Johan Garcia y la Puente	EH53
+HSMS-0580	HSMS-0580-0001	Francisco de Vitoria	Confesionario útil y provechoso	CUP
+HSMS-0581	HSMS-0581-0001	Diego del Castillo de Villasante	Tratado de cuentas	TCU
+HSMS-0582	HSMS-0582-0001	Luis de Alcalá	Tratado en que se determinan las maneras de los préstamos	TPR
+HSMS-0583	HSMS-0583-0001	Diego del Castillo de Villasante	Tratado muy útil y provechoso en reprobación de los juegos	TJU
+HSMS-0583	HSMS-0583-0002	Diego del Castillo de Villasante	Adición breve por manera de exclamación	TJU
+HSMS-0584	HSMS-0584-0001	desconocido	Cartas y coplas para requerir nuevos amores	CRA
+HSMS-0585	HSMS-0585-0001	Juana, reina de Castilla y León	Leyes de Toro	LTOV
+HSMS-0586	HSMS-0586-0001	Juan Núñez de Toledo	Tratado sobre la guerra de Francia	TGF
+HSMS-0587	HSMS-0587-0001	Juan de Segura	Proceso de cartas de amores	PCA
+HSMS-0587	HSMS-0587-0002	Juan de Segura	Queja y aviso contra amor	PCA
+HSMS-0588	HSMS-0588-0001	desconocido	Ordenanzas de la Universidad de Salamanca para los bachilleres pupilos	OBP
+HSMS-0589	HSMS-0589-0001	desconocido	Coplas de vnos compañeros de buena boya	CBB
+HSMS-0589	HSMS-0589-0002	desconocido	Villancico "Digas pastorcico que guardas ganado si eres enamorado"	CBB
+HSMS-0589	HSMS-0589-0003	desconocido	Coplas del torbellino	CBB
+HSMS-0590	HSMS-0590-0001	Carlos I	Ordenanzas para visitar las cárceles de Sevilla	OCS
+HSMS-0591	HSMS-0591-0001	desconocido	Crónica del Cid	CCN
+HSMS-0592	HSMS-0592-0001	Carlos I	Pragmática del precio del pan	PP39
+HSMS-0593	HSMS-0593-0001	desconocido	Coplas hechas sobre la pragmática del precio del pan	CPA
+HSMS-0594	HSMS-0594-0001	Francisco Hurtado Pinciano	Relación verdadera de la creciente del río Pisuerga	RCP
+HSMS-0595	HSMS-0595-0001	Felipe II	Ejecutoria de hidalguía de Alonso de Montalbán	EH89
+HSMS-0596	HSMS-0596-0001	Alonso Hernández Campo	La muy lamentable destrucción y espantoso fuego que se encendió en el Guadalquiuir	EFG
+HSMS-0596	HSMS-0596-0002	Alonso Hernández Campo	Romance sobre el fuego que se encendió en el Guadalquiuir	EFG
+HSMS-0597	HSMS-0597-0001	Bartolomé de Flores	La victoria de Pedro Meléndez contra Jean Ribault	VPM
+HSMS-0597	HSMS-0597-0002	Bartolomé de Flores	Villancico	VPM
+HSMS-0598	HSMS-0598-0001	desconocido	Resuene por las Españas mi verso aunque mal limado	ARA
+HSMS-0598	HSMS-0598-0002	desconocido	Don Felipe gran monarca de nuestro cristiano bando	ARA
+HSMS-0598	HSMS-0598-0003	desconocido	De colera y rabia ardiendo de la gran Canaria parte	ARA
+HSMS-0598	HSMS-0598-0004	desconocido	En el palacio de Londres estaba la reina inglesa	ARA
+HSMS-0599	HSMS-0599-0001	Alfonso de Valdés	Diálogo de las cosas acaecidas en Roma	VCR
+HSMS-0600	HSMS-0600-0001	desconocido	Venturoso descubrimiento que los Mexicanos han hecho navegando con la armada	MP66
+HSMS-0601	HSMS-0601-0001	desconocido	Venturoso descubrimiento que los Mexicanos han hecho navegando con la armada	MP68
+HSMS-0602	HSMS-0602-0001		Ejecutoria de hidalguía …	EH68
+HSMS-0603	HSMS-0603-0001	Alfonso X el Sabio, rey de Castilla y León	General estoria 3: Prólogo	G3S
+HSMS-0604	HSMS-0604-0001	Alfonso Fernández de Madrigal, el Tostado, obispo de Ávila	Respuesta a una petición del Conde Don Álvaro de Zúñiga sobre la exposición de la Misa	REM
+HSMS-0605	HSMS-0605-0001	Juan Agüero de Trasmiera	Pleito de los judios con el perro de Alba	PJA2
+HSMS-0606	HSMS-0606-0001	Juan Agüero de Trasmiera	Pleito de los judios con el perro de Alba	PJA6

@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Buscador de Códices y Obras (Old Spanish Textual Archive)</title>
+    <!-- Scoped Styles for HSMS Search Component -->
+    <style>
+      .hsms-search-widget {
+        font-family: sans-serif;
+        max-width: 1200px;
+        margin: 20px auto;
+        color: #222;
+        box-sizing: border-box;
+      }
+      .hsms-search-widget * {
+        box-sizing: border-box;
+      }
+      .hsms-title {
+        font-family: inherit;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #343a40;
+        margin: 0 0 14px 0;
+        padding: 0;
+        text-align: left;
+      }
+      .hsms-filter-panel {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-radius: 6px;
+        padding: 16px;
+        margin-bottom: 20px;
+      }
+      /* 3 columnas exactas: fila 1 (Autor, Título, Biblioteca) y fila 2 (Lugar, Productor, Formato) */
+      .hsms-filter-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+      @media (max-width: 768px) {
+        .hsms-filter-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .hsms-field {
+        display: flex;
+        flex-direction: column;
+      }
+      .hsms-field label {
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: #495057;
+      }
+      .hsms-field input,
+      .hsms-field select {
+        width: 100%;
+        padding: 8px 10px;
+        border: 1px solid #ced4da;
+        border-radius: 4px;
+        font-size: 0.95rem;
+        background: #fff;
+      }
+      .hsms-field input:focus,
+      .hsms-field select:focus {
+        outline: none;
+        border-color: #6c757d;
+        box-shadow: 0 0 0 2px rgba(108, 117, 125, 0.15);
+      }
+      .hsms-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 16px;
+        padding-top: 12px;
+        border-top: 1px solid #e9ecef;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .hsms-count {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #495057;
+      }
+      .hsms-btn-reset {
+        background: #6c757d;
+        color: #fff;
+        border: none;
+        padding: 7px 14px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 0.9rem;
+      }
+      .hsms-btn-reset:hover {
+        background: #5a6268;
+      }
+      /* Contenedor con barras de desplazamiento vertical y horizontal (cabecera + ~10 filas) */
+      .hsms-table-wrapper {
+        max-height: 460px;
+        overflow-y: auto;
+        overflow-x: auto;
+        border: 1px solid #dee2e6;
+        border-radius: 6px;
+        background: #fff;
+      }
+      .hsms-table {
+        width: 100%;
+        min-width: 1050px;
+        border-collapse: separate;
+        border-spacing: 0;
+        font-size: 0.9rem;
+        background: #fff;
+        text-align: left;
+      }
+      .hsms-table th,
+      .hsms-table td {
+        padding: 10px 12px;
+        border-bottom: 1px solid #dee2e6;
+        vertical-align: top;
+      }
+      .hsms-table th {
+        background: #e9ecef;
+        font-weight: 600;
+        color: #343a40;
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        cursor: pointer;
+        user-select: none;
+        white-space: nowrap;
+        transition: background-color 0.15s ease;
+      }
+      .hsms-table th:hover {
+        background: #dde2e6;
+      }
+      .hsms-sort-icon {
+        display: inline-block;
+        margin-left: 5px;
+        font-size: 0.75rem;
+        color: #6c757d;
+        width: 12px;
+      }
+      .hsms-table th.hsms-sorted .hsms-sort-icon {
+        color: #212529;
+      }
+      .hsms-table tbody tr:hover {
+        background-color: #f1f3f5;
+      }
+      .hsms-nowrap {
+        white-space: nowrap;
+      }
+      .hsms-link {
+        color: #0d6efd;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .hsms-link:hover {
+        text-decoration: underline;
+      }
+      .hsms-empty {
+        text-align: center;
+        padding: 25px;
+        color: #6c757d;
+        font-style: italic;
+      }
+      .hsms-error {
+        text-align: center;
+        padding: 25px;
+        color: #842029;
+        background-color: #f8d7da;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hsms-search-widget">
+      <!-- Título alineado con el buscador y la tabla -->
+      <h2 class="hsms-title">Catálogo de Códices y Obras (Old Spanish Textual Archive)</h2>
+
+      <!-- Panel de filtros en 2 filas de 3 columnas -->
+      <div class="hsms-filter-panel">
+        <div class="hsms-filter-grid">
+          <!-- Fila 1: Autor, Título, Biblioteca -->
+          <div class="hsms-field">
+            <label for="hsms-autor">Autor</label>
+            <input type="text" id="hsms-autor" list="list-autor" placeholder="Ej. Alfonso X, Antonio de Nebrija...">
+            <datalist id="list-autor"></datalist>
+          </div>
+
+          <div class="hsms-field">
+            <label for="hsms-titulo">Título</label>
+            <input type="text" id="hsms-titulo" list="list-titulo" placeholder="Ej. Fuero, Libro de la azafea...">
+            <datalist id="list-titulo"></datalist>
+          </div>
+
+          <div class="hsms-field">
+            <label for="hsms-biblioteca">Biblioteca</label>
+            <input type="text" id="hsms-biblioteca" list="list-biblioteca" placeholder="Ej. Biblioteca Nacional de España...">
+            <datalist id="list-biblioteca"></datalist>
+          </div>
+
+          <!-- Fila 2: Lugar de producción, Productor específico, Formato -->
+          <div class="hsms-field">
+            <label for="hsms-lugar">Lugar de producción</label>
+            <input type="text" id="hsms-lugar" list="list-lugar" placeholder="Ej. Sevilla, Burgos, Salamanca...">
+            <datalist id="list-lugar"></datalist>
+          </div>
+
+          <div class="hsms-field">
+            <label for="hsms-productor">Productor específico</label>
+            <input type="text" id="hsms-productor" list="list-productor" placeholder="Ej. Cromberger, Pablo Hurus...">
+            <datalist id="list-productor"></datalist>
+          </div>
+
+          <div class="hsms-field">
+            <label for="hsms-formato">Formato</label>
+            <select id="hsms-formato">
+              <option value="">Todos los formatos</option>
+              <option value="manuscrito">manuscrito</option>
+              <option value="incunable">incunable</option>
+              <option value="post-incunable">post-incunable</option>
+              <option value="raro">raro</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="hsms-actions">
+          <span id="hsms-results-count" class="hsms-count">Cargando datos...</span>
+          <button type="button" id="hsms-reset" class="hsms-btn-reset">Limpiar filtros</button>
+        </div>
+      </div>
+
+      <!-- Tabla de resultados (Cabecera fija + ~10 filas visibles con scroll) -->
+      <div class="hsms-table-wrapper">
+        <table class="hsms-table">
+          <thead>
+            <tr>
+              <th data-sort="autor" title="Ordenar por Autor">Autor <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="titulo" title="Ordenar por Título">Título <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="biblioteca" title="Ordenar por Biblioteca">Biblioteca <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="signatura" title="Ordenar por Signatura">Signatura <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="lugar" title="Ordenar por Lugar de producción">Lugar de producción <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="productor" title="Ordenar por Productor específico">Productor específico <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="spdt_inicio" title="Ordenar por SPDT_inicio">SPDT_inicio <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="spdt_fin" title="Ordenar por SPDT_fin">SPDT_fin <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="formato" title="Ordenar por Formato">Formato <span class="hsms-sort-icon">⇅</span></th>
+              <th data-sort="abreviatura" title="Ordenar por Abreviatura">Abreviatura <span class="hsms-sort-icon">⇅</span></th>
+            </tr>
+          </thead>
+          <tbody id="hsms-results-body">
+            <tr>
+              <td colspan="10" class="hsms-empty">Cargando catálogo de códices y obras...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Lógica de carga mediante fetch, búsqueda, cruce de datos y ordenación -->
+    <script>
+    (function() {
+      // =========================================================================
+      // CONFIGURACIÓN DE RUTAS DE LOS ARCHIVOS TSV Y ENLACES A TRANSCRIPCIONES
+      // =========================================================================
+      const CODICES_URLS = [
+        'codices.tsv',
+        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/codices.tsv'
+      ];
+      const OBRAS_URLS = [
+        'obras.tsv',
+        'https://raw.githubusercontent.com/hispanicseminary/OSTA/main/obras.tsv'
+      ];
+      const GITHUB_TEXT_BASE_URL = 'https://github.com/hispanicseminary/OSTA/blob/main/transcriptions/TEXT.';
+
+      let combinedData = [];
+      let currentSort = {
+        column: null,
+        asc: true
+      };
+
+      // Normalizar texto (minúsculas y sin tildes para búsqueda flexible)
+      function normalize(str) {
+        return (str || '')
+          .toString()
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .trim();
+      }
+
+      // Convertir texto TSV en array de objetos
+      function parseTSV(tsvText) {
+        const cleanText = tsvText.replace(/^\uFEFF/, '').trim();
+        const lines = cleanText.split(/\r?\n/);
+        if (lines.length < 2) return [];
+        const headers = lines[0].split('\t').map(h => h.trim());
+        const rows = [];
+
+        for (let i = 1; i < lines.length; i++) {
+          if (!lines[i].trim()) continue;
+          const values = lines[i].split('\t');
+          const obj = {};
+          headers.forEach((h, idx) => {
+            obj[h] = (values[idx] || '').trim();
+          });
+          rows.push(obj);
+        }
+        return rows;
+      }
+
+      // Cargar un archivo probando la ruta local y, si falla, la ruta de respaldo en GitHub
+      async function fetchWithFallback(urls) {
+        let lastError = null;
+        for (const url of urls) {
+          try {
+            const response = await fetch(url);
+            if (response.ok) {
+              return await response.text();
+            }
+            lastError = new Error(`HTTP ${response.status} al cargar ${url}`);
+          } catch (err) {
+            lastError = err;
+          }
+        }
+        throw lastError || new Error('No se pudo cargar el archivo TSV.');
+      }
+
+      // Poblar listas de autocompletado (datalists)
+      function populateOptions() {
+        const sets = {
+          autor: new Set(),
+          titulo: new Set(),
+          biblioteca: new Set(),
+          lugar: new Set(),
+          productor: new Set()
+        };
+
+        combinedData.forEach(d => {
+          if (d.autor) sets.autor.add(d.autor);
+          if (d.titulo) sets.titulo.add(d.titulo);
+          if (d.biblioteca) sets.biblioteca.add(d.biblioteca);
+          if (d.lugar) sets.lugar.add(d.lugar);
+          if (d.productor) sets.productor.add(d.productor);
+        });
+
+        function fillDatalist(id, valuesSet) {
+          const dl = document.getElementById(id);
+          if (!dl) return;
+          const sorted = Array.from(valuesSet).sort((a, b) => a.localeCompare(b, 'es'));
+          dl.innerHTML = sorted.map(v => `<option value="${v.replace(/"/g, '&quot;')}"></option>`).join('');
+        }
+
+        fillDatalist('list-autor', sets.autor);
+        fillDatalist('list-titulo', sets.titulo);
+        fillDatalist('list-biblioteca', sets.biblioteca);
+        fillDatalist('list-lugar', sets.lugar);
+        fillDatalist('list-productor', sets.productor);
+      }
+
+      // Escapar HTML por seguridad
+      function escapeHTML(str) {
+        return (str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      // Generar celda de abreviatura con enlace a GitHub
+      function renderAbreviatura(abrev) {
+        if (!abrev) return '';
+        const safeAbrev = escapeHTML(abrev);
+        const url = `${GITHUB_TEXT_BASE_URL}${encodeURIComponent(abrev)}.txt`;
+        return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="hsms-link" title="Ver transcripción ${safeAbrev} en GitHub">${safeAbrev}</a>`;
+      }
+
+      // Comparador para ordenar filas (con desempate inteligente y valores vacíos al final)
+      function compareValues(valA, valB, asc) {
+        const emptyA = !valA || valA.trim() === '';
+        const emptyB = !valB || valB.trim() === '';
+        if (emptyA && emptyB) return 0;
+        if (emptyA) return 1;
+        if (emptyB) return -1;
+
+        const cmp = valA.localeCompare(valB, 'es', { numeric: true, sensitivity: 'base' });
+        return asc ? cmp : -cmp;
+      }
+
+      // Elementos del DOM
+      const inputs = {
+        autor: document.getElementById('hsms-autor'),
+        titulo: document.getElementById('hsms-titulo'),
+        biblioteca: document.getElementById('hsms-biblioteca'),
+        lugar: document.getElementById('hsms-lugar'),
+        productor: document.getElementById('hsms-productor'),
+        formato: document.getElementById('hsms-formato')
+      };
+      const resultsBody = document.getElementById('hsms-results-body');
+      const resultsCount = document.getElementById('hsms-results-count');
+      const resetBtn = document.getElementById('hsms-reset');
+      const sortHeaders = document.querySelectorAll('.hsms-table th[data-sort]');
+
+      // Actualizar iconos visuales de ordenación en las cabeceras
+      function updateSortHeadersUI() {
+        sortHeaders.forEach(th => {
+          const col = th.getAttribute('data-sort');
+          const icon = th.querySelector('.hsms-sort-icon');
+          if (col === currentSort.column) {
+            th.classList.add('hsms-sorted');
+            icon.textContent = currentSort.asc ? '▲' : '▼';
+          } else {
+            th.classList.remove('hsms-sorted');
+            icon.textContent = '⇅';
+          }
+        });
+      }
+
+      // Filtrar, ordenar y renderizar la tabla
+      function filterData() {
+        const q = {
+          autor: normalize(inputs.autor.value),
+          titulo: normalize(inputs.titulo.value),
+          biblioteca: normalize(inputs.biblioteca.value),
+          lugar: normalize(inputs.lugar.value),
+          productor: normalize(inputs.productor.value),
+          formato: normalize(inputs.formato.value)
+        };
+
+        const filtered = combinedData.filter(item => {
+          if (q.autor && !item._norm.autor.includes(q.autor)) return false;
+          if (q.titulo && !item._norm.titulo.includes(q.titulo)) return false;
+          if (q.biblioteca && !item._norm.biblioteca.includes(q.biblioteca)) return false;
+          if (q.lugar && !item._norm.lugar.includes(q.lugar)) return false;
+          if (q.productor && !item._norm.productor.includes(q.productor)) return false;
+          if (q.formato && item._norm.formato !== q.formato) return false;
+          return true;
+        });
+
+        // Aplicar ordenación si hay una columna seleccionada
+        if (currentSort.column) {
+          const col = currentSort.column;
+          const asc = currentSort.asc;
+          filtered.sort((a, b) => {
+            let res = compareValues(a[col], b[col], asc);
+            if (res === 0 && col === 'autor') {
+              res = compareValues(a.titulo, b.titulo, true);
+            } else if (res === 0 && col === 'biblioteca') {
+              res = compareValues(a.signatura, b.signatura, true) || compareValues(a.titulo, b.titulo, true);
+            } else if (res === 0) {
+              res = compareValues(a.autor, b.autor, true) || compareValues(a.titulo, b.titulo, true);
+            }
+            return res;
+          });
+        }
+
+        resultsCount.textContent = `Mostrando ${filtered.length} de ${combinedData.length} obras`;
+
+        if (filtered.length === 0) {
+          resultsBody.innerHTML = `<tr><td colspan="10" class="hsms-empty">No se encontraron resultados para los criterios seleccionados.</td></tr>`;
+          return;
+        }
+
+        resultsBody.innerHTML = filtered.map(item => `
+          <tr>
+            <td>${escapeHTML(item.autor)}</td>
+            <td>${escapeHTML(item.titulo)}</td>
+            <td>${escapeHTML(item.biblioteca)}</td>
+            <td class="hsms-nowrap">${escapeHTML(item.signatura)}</td>
+            <td>${escapeHTML(item.lugar)}</td>
+            <td>${escapeHTML(item.productor)}</td>
+            <td class="hsms-nowrap">${escapeHTML(item.spdt_inicio)}</td>
+            <td class="hsms-nowrap">${escapeHTML(item.spdt_fin)}</td>
+            <td class="hsms-nowrap">${escapeHTML(item.formato)}</td>
+            <td class="hsms-nowrap">${renderAbreviatura(item.abreviatura)}</td>
+          </tr>
+        `).join('');
+      }
+
+      // Cargar datos TSV con fetch e inicializar buscador
+      async function init() {
+        try {
+          const [codicesRaw, obrasRaw] = await Promise.all([
+            fetchWithFallback(CODICES_URLS),
+            fetchWithFallback(OBRAS_URLS)
+          ]);
+
+          const codicesList = parseTSV(codicesRaw);
+          const obrasList = parseTSV(obrasRaw);
+
+          // Indexar códices por HSMS_ID
+          const codicesMap = {};
+          codicesList.forEach(c => {
+            codicesMap[c['HSMS_ID']] = c;
+          });
+
+          // Unir cada obra con los datos de su códice correspondiente
+          combinedData = obrasList.map(obra => {
+            const codex = codicesMap[obra['HSMS_ID']] || {};
+            const item = {
+              hsms_id: obra['HSMS_ID'] || '',
+              obra_id: obra['Obra ID'] || '',
+              autor: obra['Autor'] || '',
+              titulo: obra['Título'] || '',
+              abreviatura: obra['Abreviatura'] || '',
+              biblioteca: codex['Biblioteca'] || '',
+              signatura: codex['Signatura'] || '',
+              spdt_inicio: codex['SPDT_inicio'] || '',
+              spdt_fin: codex['SPDT_fin'] || '',
+              lugar: codex['Lugar_de_producción'] || '',
+              productor: codex['productor_específico'] || '',
+              formato: codex['formato'] || ''
+            };
+            item._norm = {
+              autor: normalize(item.autor),
+              titulo: normalize(item.titulo),
+              biblioteca: normalize(item.biblioteca),
+              lugar: normalize(item.lugar),
+              productor: normalize(item.productor),
+              formato: normalize(item.formato)
+            };
+            return item;
+          });
+
+          populateOptions();
+          filterData();
+        } catch (err) {
+          console.error('Error al cargar los archivos TSV:', err);
+          resultsCount.textContent = 'Error al cargar los datos';
+          resultsBody.innerHTML = `
+            <tr>
+              <td colspan="10" class="hsms-error">
+                No se pudieron cargar los archivos <strong>codices.tsv</strong> y <strong>obras.tsv</strong>.<br>
+                Asegúrate de que estén en la misma carpeta que esta página web o de abrir la página desde un servidor web (no con doble clic local <code>file://</code>).
+              </td>
+            </tr>`;
+        }
+      }
+
+      // Eventos de búsqueda
+      Object.values(inputs).forEach(input => {
+        input.addEventListener('input', filterData);
+        input.addEventListener('change', filterData);
+      });
+
+      // Eventos de ordenación al hacer clic en cabeceras
+      sortHeaders.forEach(th => {
+        th.addEventListener('click', () => {
+          const col = th.getAttribute('data-sort');
+          if (currentSort.column === col) {
+            currentSort.asc = !currentSort.asc;
+          } else {
+            currentSort.column = col;
+            currentSort.asc = true;
+          }
+          updateSortHeadersUI();
+          filterData();
+        });
+      });
+
+      // Botón limpiar filtros y ordenación
+      resetBtn.addEventListener('click', () => {
+        Object.values(inputs).forEach(input => { input.value = ''; });
+        currentSort = { column: null, asc: true };
+        updateSortHeadersUI();
+        filterData();
+      });
+
+      // Arrancar carga de datos
+      init();
+    })();
+    </script>
+  </body>
+</html>
