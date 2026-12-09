@@ -1,7 +1,7 @@
 {RMK: HSMS-0607.}
 {RMK: desconocido.}
 {RMK: [CBP] Coplas de la batalla de Pavía.}
-{RMK:.}
+{RMK: s.l. | s.n. | 1525-02-24 a quo.}
 {RMK: Madrid | Biblioteca Nacional de España | VE/133/12.}
 {RMK: Francisco Gago Jover.}
 [fol. 1r]
@@ -36,8 +36,8 @@ possibilidad: mas como enlo supremo este predestinado / assi el verda-
 dero fin como gloria / o pena: assi muchas vezes se vee q<ue> los principios
 dan causa: a q<ue> por ellos los fines sea<n> judicados: para q<ue> por ellos se al-
 cance aq<ue>llo que justame<n>te se meresce: assi enesta vida donde biuimos:
-como enla otra / do sie<n>pre moramos: otras vezes vemos q<ue> los bienes
-te<n>porales dan occasion a q<ue> se pierdan los esp<irit>uales: y ta<n>bien los te<n>po-
+como enla otra / do sie<m>pre moramos: otras vezes vemos q<ue> los bienes
+te<m>porales dan occasion a q<ue> se pierdan los esp<irit>uales: y ta<n>bien los te<m>po-
 rales. Como agora clarame<n>te se ha visto y parecido en el poderoso rey
 de Francia: q<ue> no co<n>tento conlo q<ue> natura le doto: quiso adquirir y ga-
 nar aq<ue>llo que no estaua en lo co<n>signado desu corona: y por lo adquirir
@@ -57,7 +57,7 @@ de fue preso: segun q<ue> la obra siguiente lo declara donde los leyentes}
 {CB1.
 veran parescer les hauer sido impossible: la victoria q<ue> la gente de n<uest>ro
 emp<er>ador: y prision del rey de Francia alcanço: segun el co<n>stantissimo
-poder con q<ue> de Francia salio: y n<uest>ra poca gente en co<n>paracion dela su-
+poder con q<ue> de Francia salio: y n<uest>ra poca gente en co<m>paracion dela su-
 ya Mas viendo n<uest>ro redemptor la justicia & razon con q<ue> caminaua: &
 la humildad del q<ue> aca quedaua: por ymitar alo arriba declarado / se-
 gun la vida: quiso mostrar tal milagro: porq<ue> preso & vencido el impi-
@@ -197,7 +197,7 @@ como era muy fuerte yuierno
 por lo mucho que neuaua
 la gente nuestra penaua
 descansando la de dentro.
-¶ Pues seys mil ho<n>bres tenian
+¶ Pues seys mil ho<m>bres tenian
 que la estauan defendiendo
 con las fuerças que podian
 algun daño nos hazian
@@ -321,7 +321,7 @@ porque yo le alcançare
 como a trayte bujarron
 y el exercito que va
 deste mi poder huyendo
-tan( )poco no se me yra
+tan poco no se me yra
 desta vez me pagara
 los daños que va haziendo
 ¶ Estas razones hablando
@@ -333,7 +333,7 @@ que ya es su valedor
 contra todos sus tiranos
 & que luego le embiara
 el socorro que vera
-& tan( )bien los venecianos.
+& tan bien los venecianos.
 ¶ Quando vido tal fauor
 que del papa le venia
 le crescio tanto furor
