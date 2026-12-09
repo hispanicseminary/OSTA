@@ -572,7 +572,7 @@ dece<n>die<n>t porel iudicio de la qual
 la suma del sieglo passado sia co-
 nocida. {RUB. Comjença el prime-
 ro libro}
-{IN7.} [^2#D][^3#D]Jos los formo todas
+{IN7.} [^2#D]([^3#D])Jos los formo todas
 las criaturas
 del mu<n>do en
 .vi. dias. El
@@ -8351,7 +8351,7 @@ t<iem>po hauje<n> obs<er>uada / e r(^o)[^e]uoco los
 al cultiuamje<n>to de la de<re>cha fe.
 E depues ajusto sinodo de bis-
 pos de muchas partidas de es-
-pannya e de gallia aco<n>de<m>pnar}
+pannya e de gallia a[ ]co<n>de<m>pnar}
 {CB2.
 la eregia arriana. en<e>l qual co<n>-
 silio fue aq<ue>l mismo prjncep
