@@ -1,7 +1,7 @@
 {RMK: HSMS-0168.}
 {RMK: desconocido.}
 {RMK: [HFG] Historia del conde Fernán González, con la muerte de los siete infantes de Lara.}
-{RMK: Toledo | Sucesor a Hagenbach | 1511.}
+{RMK: Toledo | Sucesor a Hagenbach | 1511-01-11.}
 {RMK: Madrid | Biblioteca Nacional de España | R/6605.}
 {RMK: Ivy A Corfis.}
 [fol. 1r]
@@ -372,7 +372,7 @@ epifania: del año del señor de nueuecie<n>tos & veynte años.
 te nombre.}
 {IN2.} MUer(r)[t]o el rey don (t)ramiro reyno su fijo do<n> ordoño q<ue> era
 casado con doña Urraca fija del conde ferna<n> gonçalez
-E come<n>ço a riynar enel año d<e>l señor de nueuecie<n>tos & viynte
+E come<n>ço a r(i)[e]ynar enel año d<e>l señor de nueuecie<n>tos & v(i)[e]ynte
 años & reyno cinco años & seys meses. Ento<n>ce el infante do<n>
 sancho su herma<n>o que su padre hauia hauido enla reyna do-
 ña Teresa: hermana del rey do<n> garcia de nauarra fuesse pa-
@@ -799,7 +799,7 @@ en vn dia el co<n>de Garci ferna<n>dez su tio & este Ruy velasques}
 {CB1.
 q<u><<a>>ndo caso con doña Lanbria fizo sus bodas enla cibdad de
 Burgos: & viniero<n> ay d<e> castilla & de Leon & de Portugal & d<e>
-Nurueña & d<e> estre( )madara & de Gascueña & de Arago<n> & de
+Nurueña & d<e> estre( )mad(a)[u]ra & de Gascueña & de Arago<n> & de
 Nauarra todos sus amigos: & otras ge<n>tes muchas enestas
 bodas fue[ ]go<n>çalo gustos con su muger doña Sancha & con
 sus siete hijos los infantes & co<n> don Nuño salido el aya q<ue> los
